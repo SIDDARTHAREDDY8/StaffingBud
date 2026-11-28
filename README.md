@@ -27,26 +27,9 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 3140 tracked total · updated `2026-11-28T15:21:10+00:00`
+### 🟢 No new roles this update · **3140** roles open total · updated `2026-11-28T23:33:02+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| TEKsystems | 6 |
-| Kforce | 1 |
-| Agility Connect | 1 |
-| Harnham | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Senior Power Apps Developer](http://www.kforce.com/Jobs/1696~TVT~2195203T1~99/) | Kforce | Redmond, WA | 2026-11-28 |
-| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006444477/Power-Platform-Developer) | TEKsystems | Charlotte, North Carolina | 2026-11-28 |
-| [Senior Software Developer](https://careers.teksystems.com/us/en/job/JP-006446086/Senior-Software-Developer) | TEKsystems | Hanover, Maryland | 2026-11-28 |
-| [Senior Software Engineer AI/ML](https://careers.teksystems.com/us/en/job/JP-006445397/Senior-Software-Engineer-AI-ML) | TEKsystems | Baltimore, Maryland | 2026-11-28 |
-| [Senior Developer](https://careers.teksystems.com/us/en/job/JP-006444779/Senior-Developer) | TEKsystems | Columbia, South Carolina | 2026-11-28 |
-| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006444486/Power-Platform-Developer) | TEKsystems | Kennesaw, Georgia | 2026-11-28 |
-| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006444642/Power-Platform-Developer) | TEKsystems | Kennesaw, Georgia | 2026-11-28 |
-| [Senior Back End Developer](https://agilityconnect.io/jobs/8649) | Agility Connect | Columbus, Ohio | 2026-11-28 |
-| [DATA ANALYST](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-data-analyst-bath-somerset-2/) | Harnham | Bath, Somerset | 2026-11-28 |
+Nothing new since the last run — [browse all 3140 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
 
 ## How it works
