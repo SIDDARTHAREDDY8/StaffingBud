@@ -27,9 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **3049** roles open total · updated `2026-11-29T17:35:01+00:00`
+### 🆕 1 new roles this update · 3050 tracked total · updated `2026-11-29T23:53:59+00:00`
 
-Nothing new since the last run — [browse all 3049 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
+| Firm | New roles |
+| --- | ---: |
+| Robert Half | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Data Analyst 126Ana002](https://www.roberthalf.com/us/en/job/torrance-ca/data-analyst-126ana002/04838-0013545479-usen) | Robert Half | Torrance, 04710 | 2026-11-29 |
 <!-- JOBS:END -->
 
 ## How it works
