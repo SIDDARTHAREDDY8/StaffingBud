@@ -27,15 +27,9 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 3049 tracked total · updated `2026-11-29T06:33:46+00:00`
+### 🟢 No new roles this update · **3049** roles open total · updated `2026-11-29T17:35:01+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Kforce | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [NetSuite Developer](http://www.kforce.com/Jobs/1696~EQG~2194666T1~99/) | Kforce | Saint Louis, MO | 2026-11-29 |
+Nothing new since the last run — [browse all 3049 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
 
 ## How it works
