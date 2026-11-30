@@ -27,15 +27,17 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 3050 tracked total · updated `2026-11-29T23:53:59+00:00`
+### 🆕 2 new roles this update · 2997 tracked total · updated `2026-11-30T07:16:33+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
+| Kforce | 1 |
+| Compunnel | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Analyst 126Ana002](https://www.roberthalf.com/us/en/job/torrance-ca/data-analyst-126ana002/04838-0013545479-usen) | Robert Half | Torrance, 04710 | 2026-11-29 |
+| [Full Stack Developer- Java/Angular + AI](http://www.kforce.com/Jobs/1696~EQG~2194870T1~99/) | Kforce | Charlotte, NC | 2026-11-30 |
+| [Software Engineer](https://jobs.compunnel.com/jobs/6193674) | Compunnel | Atlanta, Georgia, United States | 2026-11-30 |
 <!-- JOBS:END -->
 
 ## How it works
