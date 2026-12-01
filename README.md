@@ -27,43 +27,32 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 23 new roles this update · 3015 tracked total · updated `2026-11-30T22:13:26+00:00`
+### 🆕 16 new roles this update · 2949 tracked total · updated `2026-12-01T15:14:24+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 8 |
-| TEKsystems | 5 |
-| Kforce | 4 |
-| Motion Recruitment | 2 |
-| Harnham | 2 |
-| Alldus | 1 |
-| Compunnel | 1 |
+| Compunnel | 11 |
+| Robert Half | 3 |
+| Apex Systems | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Architect](http://www.kforce.com/Jobs/1696~TVT~2195411T1~99/) | Kforce | Arlington, VA | 2026-11-30 |
-| [Data Visualization / Power BI Developer](http://www.kforce.com/Jobs/1696~EQG~2195374T1~99/) | Kforce | Palm Beach Gardens, FL | 2026-11-30 |
-| [Director of AI & Analytics](http://www.kforce.com/Jobs/1696~EQG~2195364P1~99/) | Kforce | Orlando, FL | 2026-11-30 |
-| [Cloud Engineer](http://www.kforce.com/Jobs/1696~TVT~2195360T1~99/) | Kforce | San Francisco, CA | 2026-11-30 |
-| [Sr. Business Objects Developer](https://careers.teksystems.com/us/en/job/JP-006448996/Sr-Business-Objects-Developer) | TEKsystems | Charlotte, North Carolina | 2026-11-30 |
-| [Java Developer](https://careers.teksystems.com/us/en/job/JP-006450105/Java-Developer) | TEKsystems | Charlotte, North Carolina | 2026-11-30 |
-| [DBT Analytics Engineer (FULL TIME)](https://careers.teksystems.com/us/en/job/JP-006448281/DBT-Analytics-Engineer-FULL-TIME) | TEKsystems | New York, New York | 2026-11-30 |
-| [Data Engineer](https://careers.teksystems.com/us/en/job/JP-006449263/Data-Engineer) | TEKsystems | Atlanta, Georgia | 2026-11-30 |
-| [Medical Biller Enrollment Specialist](https://careers.teksystems.com/us/en/job/JP-006448022/Medical-Biller-Enrollment-Specialist) | TEKsystems | Rochester, New York | 2026-11-30 |
-| [Wordpress Developer Fullstack](https://www.roberthalf.com/us/en/job/charlotte-nc/wordpress-developer-fullstack/03200-0013530960-usen) | Robert Half | Charlotte, 03200 | 2026-11-30 |
-| [Fund Accounting Manager Great Base Bonus Vc Ai](https://www.roberthalf.com/us/en/job/san-mateo-ca/fund-accounting-manager-great-base-bonus-vc-ai/00412-9504433117-usen) | Robert Half | San Mateo, 00412 | 2026-11-30 |
-| [Fund Accounting Manager Great Base Bonus Vc Ai](https://www.roberthalf.com/us/en/job/san-jose-ca/fund-accounting-manager-great-base-bonus-vc-ai/00412-9504433118-usen) | Robert Half | San Jose, 00412 | 2026-11-30 |
-| [Fund Accounting Manager Great Base Bonus Vc Ai](https://www.roberthalf.com/us/en/job/san-mateo-ca/fund-accounting-manager-great-base-bonus-vc-ai/00412-9504433116-usen) | Robert Half | San Mateo, 00412 | 2026-11-30 |
-| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/brookfield-wi/cyber-security-engineer/04600-0013515466-usen) | Robert Half | Brookfield, 04600 | 2026-11-30 |
-| [Ai Data Resource](https://www.roberthalf.com/us/en/job/cincinnati-oh/ai-data-resource/03863-0013528923-usen) | Robert Half | Cincinnati, 03730 | 2026-11-30 |
-| [Programmerdeveloper](https://www.roberthalf.com/us/en/job/alexandria-va/programmerdeveloper/00700-0013530099-usen) | Robert Half | Alexandria, 00700 | 2026-11-30 |
-| [Business Analyticsdata Analyst](https://www.roberthalf.com/us/en/job/los-angeles-ca/business-analyticsdata-analyst/00490-0013544595-usen) | Robert Half | Los Angeles, 00490 | 2026-11-30 |
-| [Forward Deployed Engineer New York New York](https://alldus.com/job/58992-forward-deployed-engineer-new-york-new-york/) | Alldus | New York, New York | 2026-11-30 |
-| [Full Stack Developer](https://motionrecruitment.com/tech-jobs/irving/contract/full-stack-developer/892803) | Motion Recruitment | Irving, Texas | 2026-11-30 |
-| [Site Reliability Engineer II](https://motionrecruitment.com/tech-jobs/arlington/direct-hire/site-reliability-engineer-ii/892505) | Motion Recruitment | ARLINGTON, Texas | 2026-11-30 |
-| [AWS Data Engineer](https://jobs.compunnel.com/jobs/6198475) | Compunnel | Newark, New Jersey, United States | 2026-11-30 |
-| [CUSTOMER DATA ANALYST](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-customer-data-analyst-bath-somerset/) | Harnham | Bath, Somerset | 2026-11-30 |
-| [SENIOR DATA SCIENTIST](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-senior-data-scientist-liverpool-merseyside/) | Harnham | Liverpool, Merseyside | 2026-11-30 |
+| [AI Engineer/Developer](https://www.apexsystems.com/job/3060680_usa/ai-engineerdeveloper) | Apex Systems | Richmond, VA | 2026-12-01 |
+| [AI Security Engineer](https://www.apexsystems.com/job/3060704_usa/ai-security-engineer) | Apex Systems | Hoover, AL | 2026-12-01 |
+| [Sr Security Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/sr-security-engineer/02310-0013542461-usen) | Robert Half | St. Paul, 02310 | 2026-12-01 |
+| [Firmware Engineer](https://www.roberthalf.com/us/en/job/brookfield-wi/firmware-engineer/04600-0013541677-usen) | Robert Half | Brookfield, 04600 | 2026-12-01 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/norton-shores-mi/software-developer/02220-0013515862-usen) | Robert Half | Norton Shores, 02220 | 2026-12-01 |
+| [Full Stack Engineer](https://jobs.compunnel.com/jobs/6203939) | Compunnel | Westlake, Texas, United States | 2026-12-01 |
+| [DevOps Engineer](https://jobs.compunnel.com/jobs/6205948) | Compunnel | Irving, Texas, United States | 2026-12-01 |
+| [Software Architect II](https://jobs.compunnel.com/jobs/6222879) | Compunnel | Atlanta, Georgia, United States | 2026-12-01 |
+| [Duck Creek Billing Developer](https://jobs.compunnel.com/jobs/6204646) | Compunnel | Irvine, California, United States | 2026-12-01 |
+| [Senior Microsoft Fabric Data Engineer/Lead/SME/Architect](https://jobs.compunnel.com/jobs/6206020) | Compunnel | Montvale, New Jersey, United States | 2026-12-01 |
+| [Senior Data Engineer](https://jobs.compunnel.com/jobs/6207180) | Compunnel | Parsippany, New Jersey, United States | 2026-12-01 |
+| [Senior Data Engineer](https://jobs.compunnel.com/jobs/6227613) | Compunnel | Des Plaines, Illinois, United States | 2026-12-01 |
+| [Database Developer](https://jobs.compunnel.com/jobs/6207651) | Compunnel | Durham, North Carolina, United States | 2026-12-01 |
+| [Senior Android Developer](https://jobs.compunnel.com/jobs/6207506) | Compunnel | Irving, Texas, United States | 2026-12-01 |
+| [Data Engineer](https://jobs.compunnel.com/jobs/6207035) | Compunnel | Westlake, Texas, United States | 2026-12-01 |
+| [Senior Frontend Developer](https://jobs.compunnel.com/jobs/6273062) | Compunnel | Issaquah, Washington, United States | 2026-12-01 |
 <!-- JOBS:END -->
 
 ## How it works
