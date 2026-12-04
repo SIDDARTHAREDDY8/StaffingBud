@@ -27,80 +27,38 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 54 new roles this update · 2972 tracked total · updated `2026-12-03T17:14:51+00:00`
+### 🆕 18 new roles this update · 2973 tracked total · updated `2026-12-04T09:37:14+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| TEKsystems | 13 |
-| Apex Systems | 8 |
-| Kforce | 6 |
-| Beacon Hill | 6 |
-| Robert Half | 5 |
-| Alldus | 5 |
-| Motion Recruitment | 3 |
-| Harnham | 2 |
-| Brooksource | 2 |
-| CRG | 1 |
-| Compunnel | 1 |
-| Agility Connect | 1 |
-| KellyMitchell | 1 |
+| Robert Half | 6 |
+| Compunnel | 5 |
+| Kforce | 2 |
+| TEKsystems | 2 |
+| Motion Recruitment | 1 |
+| Brooksource | 1 |
+| Fast Switch | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Senior Snowflake Data Engineer](http://www.kforce.com/Jobs/1696~AQG~2195621T1~99/) | Kforce | Boston, MA | 2026-12-03 |
-| [Data Analyst II](http://www.kforce.com/Jobs/1696~WQG~2195761T1~99/) | Kforce | Houston, TX | 2026-12-03 |
-| [Data Scientist III](http://www.kforce.com/Jobs/1696~WQG~2195719T1~99/) | Kforce | Mountain View, CA | 2026-12-03 |
-| [Data Scientist IV](http://www.kforce.com/Jobs/1696~WQG~2195706T1~99/) | Kforce | Mountain View, CA | 2026-12-03 |
-| [Senior Supply Chain Solutions Architect](http://www.kforce.com/Jobs/1696~EQG~2195694P1~99/) | Kforce | Nashville, TN | 2026-12-03 |
-| [Senior ML Engineer](http://www.kforce.com/Jobs/1696~EQG~2195743T1~99/) | Kforce | Atlanta, GA | 2026-12-03 |
-| [Forward Deployed Engineer](https://careers.teksystems.com/us/en/job/JP-006452541/Forward-Deployed-Engineer) | TEKsystems | Mountain View, California | 2026-12-03 |
-| [C# .Net Developer](https://careers.teksystems.com/us/en/job/JP-006455375/C-Net-Developer) | TEKsystems | Westminster, Colorado | 2026-12-03 |
-| [Proxy Engineer/Cybersecurity Engineer](https://careers.teksystems.com/us/en/job/JP-006452998/Proxy-Engineer-Cybersecurity-Engineer) | TEKsystems | Denver, Colorado | 2026-12-03 |
-| [Engineer Embedded Software 3 (Link 16)](https://careers.teksystems.com/us/en/job/JP-006453010/Engineer-Embedded-Software-3-Link-16) | TEKsystems | San Diego, California | 2026-12-03 |
-| [AI Governance Analyst](https://careers.teksystems.com/us/en/job/JP-006456330/AI-Governance-Analyst) | TEKsystems | San Diego, California | 2026-12-03 |
-| [Data Analyst](https://careers.teksystems.com/us/en/job/JP-006457965/Data-Analyst) | TEKsystems | Tempe, Arizona | 2026-12-03 |
-| [Service Manager - Cloud And Infrastructure Engineering](https://careers.teksystems.com/us/en/job/JP-006454520/Service-Manager-Cloud-And-Infrastructure-Engineering) | TEKsystems | Merrill, Wisconsin | 2026-12-03 |
-| [Service Manager - Cloud And Infrastructure Engineering](https://careers.teksystems.com/us/en/job/JP-006454483/Service-Manager-Cloud-And-Infrastructure-Engineering) | TEKsystems | Madison, Wisconsin | 2026-12-03 |
-| [Service Manager - Cloud And Infrastructure Engineering](https://careers.teksystems.com/us/en/job/JP-006454514/Service-Manager-Cloud-And-Infrastructure-Engineering) | TEKsystems | Madison, Wisconsin | 2026-12-03 |
-| [Data Entry Specialist - Open Enrollment](https://careers.teksystems.com/us/en/job/JP-006453143/Data-Entry-Specialist-Open-Enrollment) | TEKsystems | Menasha, Wisconsin | 2026-12-03 |
-| [Security Engineer](https://careers.teksystems.com/us/en/job/JP-006453391/Security-Engineer) | TEKsystems | McKinney, Texas | 2026-12-03 |
-| [Sr. Cloud Engineering](https://careers.teksystems.com/us/en/job/JP-006452116/Sr-Cloud-Engineering) | TEKsystems | Carrollton, Texas | 2026-12-03 |
-| [5308 - Lead Data Engineer](https://careers.teksystems.com/us/en/job/JP-006451688/5308-Lead-Data-Engineer) | TEKsystems | Milwaukee, Wisconsin | 2026-12-03 |
-| [Lead Software Engineer](https://www.apexsystems.com/job/3059778_usa/lead-software-engineer) | Apex Systems | Amarillo, TX | 2026-12-03 |
-| [Sr. Fullstack Engineer](https://www.apexsystems.com/job/3060801_usa/sr-fullstack-engineer) | Apex Systems | New Hope, PA | 2026-12-03 |
-| [Coupa API Developer](https://www.apexsystems.com/job/3055168_usa/coupa-api-developer) | Apex Systems | Chicago, IL | 2026-12-03 |
-| [Sr Backend .Net Developer X2](https://www.apexsystems.com/job/3058144_usa/sr-backend-net-developer-x2) | Apex Systems | Minneapolis, MN | 2026-12-03 |
-| [Sr Backend .Net Dev W/Automation](https://www.apexsystems.com/job/3057551_usa/sr-backend-net-dev-wautomation) | Apex Systems | Minneapolis, MN | 2026-12-03 |
-| [Data Engineer-PL/SQl](https://www.apexsystems.com/job/3059771_usa/data-engineer-plsql) | Apex Systems | Boston, MA | 2026-12-03 |
-| [Sr. Privacy & AI Risk Analyst / Securiti.ai Specialist](https://www.apexsystems.com/job/3059939_usa/sr-privacy--ai-risk-analyst--securitiai-specialist) | Apex Systems | Chicago, IL | 2026-12-03 |
-| [Sr Software Engineer- Security and AI](https://www.apexsystems.com/job/3059595_usa/sr-software-engineer--security-and-ai) | Apex Systems | Minneapolis, MN | 2026-12-03 |
-| [Full Stack Software Engineer](https://www.roberthalf.com/us/en/job/mount-arlington-nj/full-stack-software-engineer/02710-0013521622-usen) | Robert Half | Mount Arlington, 02710 | 2026-12-03 |
-| [Senior Technical Discovery Solutions Analyst Ai Emergi](https://www.roberthalf.com/us/en/job/hartford-ct/senior-technical-discovery-solutions-analyst-ai-emergi/00720-0013538603-usen) | Robert Half | Hartford, 00720 | 2026-12-03 |
-| [Onestream Developer](https://www.roberthalf.com/us/en/job/houston-tx/onestream-developer/04130-9504434568-usen) | Robert Half | Houston, 04130 | 2026-12-03 |
-| [Servicenow Platform Engineer](https://www.roberthalf.com/us/en/job/san-antonio-tx/servicenow-platform-engineer/04080-0013543117-usen) | Robert Half | San Antonio, 04080 | 2026-12-03 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/franklin-tn/software-developer/03930-0013545838-usen) | Robert Half | Franklin, 03930 | 2026-12-03 |
-| [Portfolio Product Lead Ai Cork](https://alldus.com/job/59136-portfolio-product-lead-ai-cork/) | Alldus | Cork | 2026-12-03 |
-| [Spm Developer X2 New York New York](https://alldus.com/job/59774-spm-developer-x2-new-york-new-york/) | Alldus | New York, New York | 2026-12-03 |
-| [Servicenow Developer Wsd India Chicago Virginia](https://alldus.com/job/59095-servicenow-developer-wsd-india-chicago-virginia/) | Alldus | Chicago, Virginia | 2026-12-03 |
-| [Servicenow Developer Irm Scops New York New York](https://alldus.com/job/60007-servicenow-developer-irm-scops-new-york-new-york/) | Alldus | New York, New York | 2026-12-03 |
-| [Servicenow Architect Ai New York New York](https://alldus.com/job/60000-servicenow-architect-ai-new-york-new-york/) | Alldus | New York, New York | 2026-12-03 |
-| [Senior Data Engineer](https://jobs.getcrg.com/jobs/16904) | CRG | Charlotte, North Carolina | 2026-12-03 |
-| [Lead Security Engineer, Exposure Management - Honolulu, HI](https://motionrecruitment.com/tech-jobs/honolulu/contract/lead-security-engineer-exposure-management-honolulu-hi/895965) | Motion Recruitment | Honolulu, Hawaii | 2026-12-03 |
-| [Senior ML Platform Engineer (Home Technology)](https://motionrecruitment.com/tech-jobs/germantown/direct-hire/senior-ml-platform-engineer-home-technology/895738) | Motion Recruitment | Germantown, Maryland | 2026-12-03 |
-| [Data Analyst / Contract / Hybrid / San Francisco, CA](https://motionrecruitment.com/tech-jobs/san-francisco/contract/data-analyst-contract-hybrid-san-francisco-ca/895870) | Motion Recruitment | San Francisco, CA | 2026-12-03 |
-| [SeniorData Engineer](https://jobs.compunnel.com/jobs/6222697) | Compunnel | Farmington Hills, Michigan, United States | 2026-12-03 |
-| [Android Engineer](https://agilityconnect.io/jobs/8662) | Agility Connect | Cincinnati, OH | 2026-12-03 |
-| [Data Analyst (143925)](https://www.careers.kellymitchell.com/jobs/143925) | KellyMitchell | Houston, Texas, 77001 | 2026-12-03 |
-| [DATA ANALYTICS MANAGER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-data-analytics-manager-nottinghamshire/) | Harnham | Nottinghamshire | 2026-12-03 |
-| [DATA ENGINEER – HEALTHCARE](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-data-engineer-healthcare-noord-brabant/) | Harnham | Noord-Brabant | 2026-12-03 |
-| [Software Development Engineer in Test](https://jobs.brooksource.com/jobs/job/a1wcv000001rcvfea0-software-development-engineer-in-test-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-03 |
-| [Sr Cloud Architect](https://jobs.brooksource.com/jobs/job/a1wcv000001ruqxea0-sr-cloud-architect-atlanta-georgia/) | Brooksource | Atlanta, Georgia | 2026-12-03 |
-| [Research Scientist](https://bhsg.com/jobs/job/p1468340jbbos_1796309039-research-scientist-cambridge-massachusetts/) | Beacon Hill | — | 2026-12-03 |
-| [Embedded Software Engineer](https://bhsg.com/jobs/job/t1481733sjlee_1796307502-embedded-software-engineer-nashua-new-hampshire/) | Beacon Hill | — | 2026-12-03 |
-| [Remote-Senior SailPoint Developer (ISC/IIQ)](https://bhsg.com/jobs/job/ns-iamca-ns_1796306909-remote-senior-sailpoint-developer-isc-iiq-phoenix-arizona/) | Beacon Hill | — | 2026-12-03 |
-| [RightAngle Developer](https://bhsg.com/jobs/job/1481633_1796305177-rightangle-developer-calgary-alberta/) | Beacon Hill | — | 2026-12-03 |
-| [Software Developer (#180567)](https://bhsg.com/jobs/job/software-developer-180567/) | Beacon Hill | — | 2026-12-03 |
-| [Software Developer (#180500E)](https://bhsg.com/jobs/job/software-developer-180500e/) | Beacon Hill | — | 2026-12-03 |
+| [Principal AI/ML Engineer (Remote)](http://www.kforce.com/Jobs/1696~WQG~2195856T1~99/) | Kforce | Dallas, TX | 2026-12-04 |
+| [Machine Learning Developer V](http://www.kforce.com/Jobs/1696~WQG~2195830T1~99/) | Kforce | San Diego, CA | 2026-12-04 |
+| [Proxy Engineer/Cybersecurity Engineer](https://careers.teksystems.com/us/en/job/JP-006453289/Proxy-Engineer-Cybersecurity-Engineer) | TEKsystems | Chicago, Illinois | 2026-12-04 |
+| [IAM Cloud Engineer](https://careers.teksystems.com/us/en/job/JP-006454395/IAM-Cloud-Engineer) | TEKsystems | Chicago, Illinois | 2026-12-04 |
+| [Senior Microsoft Security Engineer](https://www.roberthalf.com/us/en/job/troy-mi/senior-microsoft-security-engineer/02210-0013540222-usen) | Robert Half | Troy, 02210 | 2026-12-04 |
+| [Senior Data Engineer](https://www.roberthalf.com/us/en/job/santa-monica-ca/senior-data-engineer/04838-0013540293-usen) | Robert Half | Santa Monica, 04838 | 2026-12-04 |
+| [Ai Consultant](https://www.roberthalf.com/us/en/job/lansdale-pa/ai-consultant/03720-0013539810-usen) | Robert Half | Lansdale, 03720 | 2026-12-04 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/orlando-fl/software-engineer/04838-0013538763-usen) | Robert Half | Orlando, 04838 | 2026-12-04 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/oklahoma-city-ok/data-engineer/03500-0013380490-usen) | Robert Half | Oklahoma City, 03500 | 2026-12-04 |
+| [Senior Servicenow Developer](https://www.roberthalf.com/us/en/job/san-gabriel-valley-ca/senior-servicenow-developer/00320-0013499937-usen) | Robert Half | San Gabriel Valley, 00320 | 2026-12-04 |
+| [Data Analyst – LIMS Migration Readiness](https://motionrecruitment.com/tech-jobs/pleasanton/contract/data-analyst-lims-migration-readiness/895927) | Motion Recruitment | Pleasanton, California | 2026-12-04 |
+| [Java Developers with UI and Java backend and react or angular](https://jobs.compunnel.com/jobs/6232936) | Compunnel | Whippany, New Jersey, United States | 2026-12-04 |
+| [Senior C++/Python Full Stack Engineer](https://jobs.compunnel.com/jobs/6235069) | Compunnel | Jersey City, New Jersey, United States | 2026-12-04 |
+| [Workday Developer](https://jobs.compunnel.com/jobs/6237061) | Compunnel | Greenbelt, Maryland, United States | 2026-12-04 |
+| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6292096) | Compunnel | Mountlake Terrace, Washington, United States | 2026-12-04 |
+| [Lead Unqork Developer](https://jobs.compunnel.com/jobs/6293007) | Compunnel | Des Plaines, Illinois, United States | 2026-12-04 |
+| [Ruby on Rails Developer](https://jobs.brooksource.com/jobs/job/a1wcv000001dshxeac-ruby-on-rails-developer-sunrise-florida/) | Brooksource | Sunrise, Florida | 2026-12-04 |
+| [Developer](https://fastswitch.com/jobs/developer-61937/) | Fast Switch | Location: Springfield, Massachusetts | 2026-12-04 |
 <!-- JOBS:END -->
 
 ## How it works
