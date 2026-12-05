@@ -27,32 +27,22 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 16 new roles this update · 2963 tracked total · updated `2026-12-05T11:44:01+00:00`
+### 🆕 7 new roles this update · 2970 tracked total · updated `2026-12-05T20:11:31+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| TEKsystems | 8 |
-| Harnham | 7 |
-| Brooksource | 1 |
+| Agility Connect | 6 |
+| Robert Half | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Database Developer](https://careers.teksystems.com/us/en/job/JP-006459386/Database-Developer) | TEKsystems | Ellicott City, Maryland | 2026-12-05 |
-| [Database Developer](https://careers.teksystems.com/us/en/job/JP-006459440/Database-Developer) | TEKsystems | Ellicott City, Maryland | 2026-12-05 |
-| [Senior Software Developer-Python](https://careers.teksystems.com/us/en/job/JP-006456580/Senior-Software-Developer-Python) | TEKsystems | Hanover, Maryland | 2026-12-05 |
-| [Data Scientist](https://careers.teksystems.com/us/en/job/JP-006461362/Data-Scientist) | TEKsystems | Ithaca, New York | 2026-12-05 |
-| [Senior Software Developer-Python](https://careers.teksystems.com/us/en/job/JP-006462451/Senior-Software-Developer-Python) | TEKsystems | Raleigh, North Carolina | 2026-12-05 |
-| [Software Engineer II](https://careers.teksystems.com/us/en/job/JP-006460046/Software-Engineer-II) | TEKsystems | Buffalo, New York | 2026-12-05 |
-| [.Net Developer](https://careers.teksystems.com/us/en/job/JP-006458568/Net-Developer) | TEKsystems | Charlotte, North Carolina | 2026-12-05 |
-| [Ansible Automation Platform Engineer](https://careers.teksystems.com/us/en/job/JP-006454902/Ansible-Automation-Platform-Engineer) | TEKsystems | Charlotte, North Carolina | 2026-12-05 |
-| [ADTECH DATA SCIENTIST](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-adtech-data-scientist-new-york/) | Harnham | New York | 2026-12-05 |
-| [SENIOR DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-data-engineer-houston-texas/) | Harnham | Houston, Texas | 2026-12-05 |
-| [SENIOR MACHINE LEARNING ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-machine-learning-engineer-united-states-virgin-island/) | Harnham | United States Virgin Island | 2026-12-05 |
-| [PRINCIPAL MEMBER OF TECHNICAL STAFF](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-principal-member-of-technical-staff-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-05 |
-| [SR MACHINE LEARNING ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-sr-machine-learning-engineer-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-05 |
-| [HEAD OF DATA/LEAD DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-head-of-data-lead-data-engineer-los-angeles-california/) | Harnham | Los Angeles, California | 2026-12-05 |
-| [SENIOR DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-data-engineer-houston-texas-2/) | Harnham | Houston, Texas | 2026-12-05 |
-| [Agentic AI Product Lead](https://jobs.brooksource.com/jobs/job/a1wcv000001s8wjeak-agentic-ai-product-lead-houston-texas/) | Brooksource | Houston, Texas | 2026-12-05 |
+| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/brookfield-wi/cyber-security-engineer/04600-0013515466-usen) | Robert Half | — | 2026-12-05 |
+| [Android Engineer](https://agilityconnect.io/jobs/8680) | Agility Connect | Cincinnati, OH | 2026-12-05 |
+| [Senior Cloud Linux Infrastructure Engineer](https://agilityconnect.io/jobs/8672) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Senior Data Analyst](https://agilityconnect.io/jobs/8673) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Senior Full Stack Developer](https://agilityconnect.io/jobs/8671) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Forward Deployed Engineer](https://agilityconnect.io/jobs/8681) | Agility Connect | Cincinnati, OH | 2026-12-05 |
+| [Software Developer](https://agilityconnect.io/jobs/8674) | Agility Connect | Columbus, OH | 2026-12-05 |
 <!-- JOBS:END -->
 
 ## How it works
