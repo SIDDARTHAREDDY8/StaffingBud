@@ -27,21 +27,32 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 2947 tracked total · updated `2026-12-05T02:53:25+00:00`
+### 🆕 16 new roles this update · 2963 tracked total · updated `2026-12-05T11:44:01+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Kforce | 1 |
-| TEKsystems | 1 |
-| Robert Half | 1 |
-| Beacon Hill | 1 |
+| TEKsystems | 8 |
+| Harnham | 7 |
+| Brooksource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [.Net/WPF Developer](http://www.kforce.com/Jobs/1696~WQG~2195985T1~99/) | Kforce | Houston, TX | 2026-12-05 |
-| [Forward Deployed Engineer](https://careers.teksystems.com/us/en/job/JP-006460769/Forward-Deployed-Engineer) | TEKsystems | San Francisco, California | 2026-12-05 |
-| [Backend Software Engineer](https://www.roberthalf.com/us/en/job/fort-lauderdale-fl/backend-software-engineer/01000-9504436257-usen) | Robert Half | Fort Lauderdale, 01000 | 2026-12-05 |
-| [Data Engineer (Contract to hire, hybrid local)](https://bhsg.com/jobs/job/1483962_1796419355-data-engineer-contract-to-hire-hybrid-local-charlotte-north-carolina/) | Beacon Hill | — | 2026-12-05 |
+| [Database Developer](https://careers.teksystems.com/us/en/job/JP-006459386/Database-Developer) | TEKsystems | Ellicott City, Maryland | 2026-12-05 |
+| [Database Developer](https://careers.teksystems.com/us/en/job/JP-006459440/Database-Developer) | TEKsystems | Ellicott City, Maryland | 2026-12-05 |
+| [Senior Software Developer-Python](https://careers.teksystems.com/us/en/job/JP-006456580/Senior-Software-Developer-Python) | TEKsystems | Hanover, Maryland | 2026-12-05 |
+| [Data Scientist](https://careers.teksystems.com/us/en/job/JP-006461362/Data-Scientist) | TEKsystems | Ithaca, New York | 2026-12-05 |
+| [Senior Software Developer-Python](https://careers.teksystems.com/us/en/job/JP-006462451/Senior-Software-Developer-Python) | TEKsystems | Raleigh, North Carolina | 2026-12-05 |
+| [Software Engineer II](https://careers.teksystems.com/us/en/job/JP-006460046/Software-Engineer-II) | TEKsystems | Buffalo, New York | 2026-12-05 |
+| [.Net Developer](https://careers.teksystems.com/us/en/job/JP-006458568/Net-Developer) | TEKsystems | Charlotte, North Carolina | 2026-12-05 |
+| [Ansible Automation Platform Engineer](https://careers.teksystems.com/us/en/job/JP-006454902/Ansible-Automation-Platform-Engineer) | TEKsystems | Charlotte, North Carolina | 2026-12-05 |
+| [ADTECH DATA SCIENTIST](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-adtech-data-scientist-new-york/) | Harnham | New York | 2026-12-05 |
+| [SENIOR DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-data-engineer-houston-texas/) | Harnham | Houston, Texas | 2026-12-05 |
+| [SENIOR MACHINE LEARNING ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-machine-learning-engineer-united-states-virgin-island/) | Harnham | United States Virgin Island | 2026-12-05 |
+| [PRINCIPAL MEMBER OF TECHNICAL STAFF](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-principal-member-of-technical-staff-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-05 |
+| [SR MACHINE LEARNING ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-sr-machine-learning-engineer-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-05 |
+| [HEAD OF DATA/LEAD DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-head-of-data-lead-data-engineer-los-angeles-california/) | Harnham | Los Angeles, California | 2026-12-05 |
+| [SENIOR DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-data-engineer-houston-texas-2/) | Harnham | Houston, Texas | 2026-12-05 |
+| [Agentic AI Product Lead](https://jobs.brooksource.com/jobs/job/a1wcv000001s8wjeak-agentic-ai-product-lead-houston-texas/) | Brooksource | Houston, Texas | 2026-12-05 |
 <!-- JOBS:END -->
 
 ## How it works
