@@ -27,15 +27,9 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2899 tracked total · updated `2026-12-06T02:14:53+00:00`
+### 🟢 No new roles this update · **2899** roles open total · updated `2026-12-06T11:38:21+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| KellyMitchell | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Data Engineer \| Databricks, Python & SQL (143951)](https://www.careers.kellymitchell.com/jobs/143951) | KellyMitchell | Spring, Texas, 77389 | 2026-12-06 |
+Nothing new since the last run — [browse all 2899 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
 
 ## How it works
