@@ -27,9 +27,20 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **2899** roles open total · updated `2026-12-06T11:38:21+00:00`
+### 🆕 5 new roles this update · 2904 tracked total · updated `2026-12-06T20:09:38+00:00`
 
-Nothing new since the last run — [browse all 2899 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
+| Firm | New roles |
+| --- | ---: |
+| Mondo | 4 |
+| TEKsystems | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Lead .Net Developer (W2 ONLY And LOCAL)](https://careers.teksystems.com/us/en/job/JP-006463172/Lead-Net-Developer-W2-ONLY-And-LOCAL) | TEKsystems | Phoenix, Arizona | 2026-12-06 |
+| [Adobe Experience Platform & Snowflake Solutions Architect](https://mondo.com/jobs/job/adobe-experience-platform-snowflake-solutions-architect-alexandria-va-22314-33210727/90fc8eb9-c287-11f1-a385-024201c20d84) | Mondo | Alexandria, VA, 22314 | 2026-12-06 |
+| [Sr. Platform Engineer](https://mondo.com/jobs/job/sr-platform-engineer-boulder-co-80302-33225821/16b9db9f-c421-11f1-ab76-02420a6c7775) | Mondo | Boulder, CO, 80302 | 2026-12-06 |
+| [Software Engineer](https://mondo.com/jobs/job/software-engineer-new-york-ny-10154-33251208/4450cf58-d3af-11f1-910c-0242663b9cdc) | Mondo | New York, NY, 10154 | 2026-12-06 |
+| [GTMM AI Solutions Engineer](https://mondo.com/jobs/job/gtmm-ai-solutions-engineer-boston-ma-02110-33599108/24b9dc1d-d94f-11f1-9170-0242db9b5dbc) | Mondo | Boston, MA, 02110 | 2026-12-06 |
 <!-- JOBS:END -->
 
 ## How it works
