@@ -27,22 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 7 new roles this update · 2970 tracked total · updated `2026-12-05T20:11:31+00:00`
+### 🆕 1 new roles this update · 2899 tracked total · updated `2026-12-06T02:14:53+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 6 |
-| Robert Half | 1 |
+| KellyMitchell | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/brookfield-wi/cyber-security-engineer/04600-0013515466-usen) | Robert Half | — | 2026-12-05 |
-| [Android Engineer](https://agilityconnect.io/jobs/8680) | Agility Connect | Cincinnati, OH | 2026-12-05 |
-| [Senior Cloud Linux Infrastructure Engineer](https://agilityconnect.io/jobs/8672) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Senior Data Analyst](https://agilityconnect.io/jobs/8673) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Senior Full Stack Developer](https://agilityconnect.io/jobs/8671) | Agility Connect | Columbus, OH | 2026-12-05 |
-| [Forward Deployed Engineer](https://agilityconnect.io/jobs/8681) | Agility Connect | Cincinnati, OH | 2026-12-05 |
-| [Software Developer](https://agilityconnect.io/jobs/8674) | Agility Connect | Columbus, OH | 2026-12-05 |
+| [Data Engineer \| Databricks, Python & SQL (143951)](https://www.careers.kellymitchell.com/jobs/143951) | KellyMitchell | Spring, Texas, 77389 | 2026-12-06 |
 <!-- JOBS:END -->
 
 ## How it works
