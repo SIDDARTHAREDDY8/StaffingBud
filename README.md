@@ -27,18 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 2819 tracked total · updated `2026-12-07T02:25:15+00:00`
+### 🆕 1 new roles this update · 2820 tracked total · updated `2026-12-07T12:58:06+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| TEKsystems | 4 |
+| Goodwin Recruiting | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [IT Principal Application Security Engineer](https://careers.teksystems.com/us/en/job/JP-006462509/IT-Principal-Application-Security-Engineer) | TEKsystems | Live Oak, Texas | 2026-12-07 |
-| [Databricks Solutions Architect](https://careers.teksystems.com/us/en/job/JP-006451291/Databricks-Solutions-Architect) | TEKsystems | Austin, Texas | 2026-12-07 |
-| [Senior Data EngineerAzure](https://careers.teksystems.com/us/en/job/JP-006463295/Senior-Data-EngineerAzure) | TEKsystems | Dallas, Texas | 2026-12-07 |
-| [Senior Data Engineer Azure](https://careers.teksystems.com/us/en/job/JP-006463299/Senior-Data-Engineer-Azure) | TEKsystems | Dallas, Texas | 2026-12-07 |
+| [Forward Deployed Engineering (FDE) Advisor – AI Startup](https://www.goodwinrecruiting.com/job/a0wr7000003kgz3mac-forward-deployed-engineering-fde-advisor-ai-startup-san-francisco-california) | Goodwin Recruiting | — | 2026-12-07 |
 <!-- JOBS:END -->
 
 ## How it works
