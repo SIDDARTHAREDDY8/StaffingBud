@@ -27,15 +27,47 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2820 tracked total · updated `2026-12-07T12:58:06+00:00`
+### 🆕 25 new roles this update · 2744 tracked total · updated `2026-12-08T04:10:19+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Goodwin Recruiting | 1 |
+| Kforce | 6 |
+| TEKsystems | 6 |
+| Motion Recruitment | 4 |
+| Robert Half | 3 |
+| Beacon Hill | 2 |
+| Apex Systems | 1 |
+| Compunnel | 1 |
+| Next Step Systems | 1 |
+| Brooksource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Forward Deployed Engineering (FDE) Advisor – AI Startup](https://www.goodwinrecruiting.com/job/a0wr7000003kgz3mac-forward-deployed-engineering-fde-advisor-ai-startup-san-francisco-california) | Goodwin Recruiting | — | 2026-12-07 |
+| [Business Data Analyst III](http://www.kforce.com/Jobs/1696~WQG~2196108T1~99/) | Kforce | San Diego, CA | 2026-12-08 |
+| [Data Scientist III](http://www.kforce.com/Jobs/1696~WQG~2196055T1~99/) | Kforce | Mountain View, CA | 2026-12-08 |
+| [Learning & Dev Data Analytics Reporting Mgr](http://www.kforce.com/Jobs/1696~NRC~2188648T1~99/) | Kforce | Tampa, FL | 2026-12-08 |
+| [Principal Solutions Arch - AI](http://www.kforce.com/Jobs/1696~EQG~2195936T1~99/) | Kforce | Baltimore, MD | 2026-12-08 |
+| [Android Mobile Developer](http://www.kforce.com/Jobs/1696~AQG~2196094T1~99/) | Kforce | Westlake, TX | 2026-12-08 |
+| [Senior Java Developer](http://www.kforce.com/Jobs/1696~EQG~2196033T1~99/) | Kforce | Atlanta, GA | 2026-12-08 |
+| [Data Analyst (Business & Analytics & Financial Modeling](https://careers.teksystems.com/us/en/job/JP-006466699/Data-Analyst-Business-Analytics-Financial-Modeling) | TEKsystems | Alameda, California | 2026-12-08 |
+| [Junior Applications Developer](https://careers.teksystems.com/us/en/job/JP-006464538/Junior-Applications-Developer) | TEKsystems | Omaha, Nebraska | 2026-12-08 |
+| [GCP - AI/ML Engineer II (Fulltime Remote)](https://careers.teksystems.com/us/en/job/JP-006466703/GCP-AI-ML-Engineer-II-Fulltime-Remote) | TEKsystems | Dallas, Texas | 2026-12-08 |
+| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464155/Power-Platform-Developer) | TEKsystems | Dallas, Texas | 2026-12-08 |
+| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464422/Power-Platform-Developer) | TEKsystems | Dallas, Texas | 2026-12-08 |
+| [Senior Data Engineer-AWS](https://careers.teksystems.com/us/en/job/JP-006466512/Senior-Data-Engineer-AWS) | TEKsystems | Austin, Texas | 2026-12-08 |
+| [Cloud Engineer - Senior](https://www.apexsystems.com/job/3060628_usa/cloud-engineer---senior) | Apex Systems | Atlanta, GA | 2026-12-08 |
+| [Agentic Ai Orchestration Architect](https://www.roberthalf.com/us/en/job/corte-madera-ca/agentic-ai-orchestration-architect/00410-0013518349-usen) | Robert Half | Corte Madera, 00410 | 2026-12-08 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/jacksonville-fl/data-analyst/01120-9504436988-usen) | Robert Half | Jacksonville, 01120 | 2026-12-08 |
+| [Data Ai Architect](https://www.roberthalf.com/us/en/job/kalamazoo-mi/data-ai-architect/02220-0013547610-usen) | Robert Half | Kalamazoo, 02220 | 2026-12-08 |
+| [Software Engineer - Kotlin / Java](https://motionrecruitment.com/tech-jobs/fort-worth/contract/software-engineer-kotlin-java/894635) | Motion Recruitment | Fort Worth, Texas | 2026-12-08 |
+| [Forward Deployed Java Engineer](https://motionrecruitment.com/tech-jobs/irving/contract/forward-deployed-java-engineer/896184) | Motion Recruitment | Irving, Texas | 2026-12-08 |
+| [Senior AI Engineer / Chicago Hybrid](https://motionrecruitment.com/tech-jobs/downers-grove/direct-hire/senior-ai-engineer-chicago-hybrid/896182) | Motion Recruitment | Downers Grove, Illinois | 2026-12-08 |
+| [Director of AI Risk and Governance](https://motionrecruitment.com/tech-jobs/princeton/direct-hire/director-of-ai-risk-and-governance/896174) | Motion Recruitment | Princeton, New Jersey | 2026-12-08 |
+| [Lead Site Reliability Engineer](https://jobs.compunnel.com/jobs/6233263) | Compunnel | Des Plaines, Illinois, United States | 2026-12-08 |
+| [Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home](https://www.nextstepsystems.com/job/chief-technology-officer-cto-artificial-intelligence-ai-required-work-from-home/) | Next Step Systems | San Francisco, CA, USA (Remote) | 2026-12-08 |
+| [AI Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001f1xheac-ai-engineer-atlanta-georgia/) | Brooksource | Atlanta, Georgia | 2026-12-08 |
+| [Engineer, AI and Automation](https://bhsg.com/jobs/job/t1483785tpa-kab_1796679732-engineer-ai-and-automation-altamonte-springs-florida/) | Beacon Hill | — | 2026-12-08 |
+| [AI Creative 3D Designer, Corporate Events](https://bhsg.com/jobs/job/a1483869rdu_1796656572-ai-creative-3d-designer-corporate-events-raleigh-north-carolina/) | Beacon Hill | — | 2026-12-08 |
 <!-- JOBS:END -->
 
 ## How it works
