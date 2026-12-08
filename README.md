@@ -27,47 +27,49 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 25 new roles this update · 2744 tracked total · updated `2026-12-08T04:10:19+00:00`
+### 🆕 27 new roles this update · 2771 tracked total · updated `2026-12-08T18:02:22+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Kforce | 6 |
-| TEKsystems | 6 |
-| Motion Recruitment | 4 |
-| Robert Half | 3 |
-| Beacon Hill | 2 |
-| Apex Systems | 1 |
-| Compunnel | 1 |
-| Next Step Systems | 1 |
-| Brooksource | 1 |
+| TEKsystems | 9 |
+| Robert Half | 8 |
+| CornerStone TTS | 3 |
+| Motion Recruitment | 2 |
+| Kforce | 1 |
+| Alldus | 1 |
+| Strategic Staffing Solutions | 1 |
+| Pinnacle Group | 1 |
+| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Business Data Analyst III](http://www.kforce.com/Jobs/1696~WQG~2196108T1~99/) | Kforce | San Diego, CA | 2026-12-08 |
-| [Data Scientist III](http://www.kforce.com/Jobs/1696~WQG~2196055T1~99/) | Kforce | Mountain View, CA | 2026-12-08 |
-| [Learning & Dev Data Analytics Reporting Mgr](http://www.kforce.com/Jobs/1696~NRC~2188648T1~99/) | Kforce | Tampa, FL | 2026-12-08 |
-| [Principal Solutions Arch - AI](http://www.kforce.com/Jobs/1696~EQG~2195936T1~99/) | Kforce | Baltimore, MD | 2026-12-08 |
-| [Android Mobile Developer](http://www.kforce.com/Jobs/1696~AQG~2196094T1~99/) | Kforce | Westlake, TX | 2026-12-08 |
-| [Senior Java Developer](http://www.kforce.com/Jobs/1696~EQG~2196033T1~99/) | Kforce | Atlanta, GA | 2026-12-08 |
-| [Data Analyst (Business & Analytics & Financial Modeling](https://careers.teksystems.com/us/en/job/JP-006466699/Data-Analyst-Business-Analytics-Financial-Modeling) | TEKsystems | Alameda, California | 2026-12-08 |
-| [Junior Applications Developer](https://careers.teksystems.com/us/en/job/JP-006464538/Junior-Applications-Developer) | TEKsystems | Omaha, Nebraska | 2026-12-08 |
-| [GCP - AI/ML Engineer II (Fulltime Remote)](https://careers.teksystems.com/us/en/job/JP-006466703/GCP-AI-ML-Engineer-II-Fulltime-Remote) | TEKsystems | Dallas, Texas | 2026-12-08 |
-| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464155/Power-Platform-Developer) | TEKsystems | Dallas, Texas | 2026-12-08 |
-| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464422/Power-Platform-Developer) | TEKsystems | Dallas, Texas | 2026-12-08 |
-| [Senior Data Engineer-AWS](https://careers.teksystems.com/us/en/job/JP-006466512/Senior-Data-Engineer-AWS) | TEKsystems | Austin, Texas | 2026-12-08 |
-| [Cloud Engineer - Senior](https://www.apexsystems.com/job/3060628_usa/cloud-engineer---senior) | Apex Systems | Atlanta, GA | 2026-12-08 |
-| [Agentic Ai Orchestration Architect](https://www.roberthalf.com/us/en/job/corte-madera-ca/agentic-ai-orchestration-architect/00410-0013518349-usen) | Robert Half | Corte Madera, 00410 | 2026-12-08 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/jacksonville-fl/data-analyst/01120-9504436988-usen) | Robert Half | Jacksonville, 01120 | 2026-12-08 |
-| [Data Ai Architect](https://www.roberthalf.com/us/en/job/kalamazoo-mi/data-ai-architect/02220-0013547610-usen) | Robert Half | Kalamazoo, 02220 | 2026-12-08 |
-| [Software Engineer - Kotlin / Java](https://motionrecruitment.com/tech-jobs/fort-worth/contract/software-engineer-kotlin-java/894635) | Motion Recruitment | Fort Worth, Texas | 2026-12-08 |
-| [Forward Deployed Java Engineer](https://motionrecruitment.com/tech-jobs/irving/contract/forward-deployed-java-engineer/896184) | Motion Recruitment | Irving, Texas | 2026-12-08 |
-| [Senior AI Engineer / Chicago Hybrid](https://motionrecruitment.com/tech-jobs/downers-grove/direct-hire/senior-ai-engineer-chicago-hybrid/896182) | Motion Recruitment | Downers Grove, Illinois | 2026-12-08 |
-| [Director of AI Risk and Governance](https://motionrecruitment.com/tech-jobs/princeton/direct-hire/director-of-ai-risk-and-governance/896174) | Motion Recruitment | Princeton, New Jersey | 2026-12-08 |
-| [Lead Site Reliability Engineer](https://jobs.compunnel.com/jobs/6233263) | Compunnel | Des Plaines, Illinois, United States | 2026-12-08 |
-| [Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home](https://www.nextstepsystems.com/job/chief-technology-officer-cto-artificial-intelligence-ai-required-work-from-home/) | Next Step Systems | San Francisco, CA, USA (Remote) | 2026-12-08 |
-| [AI Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001f1xheac-ai-engineer-atlanta-georgia/) | Brooksource | Atlanta, Georgia | 2026-12-08 |
-| [Engineer, AI and Automation](https://bhsg.com/jobs/job/t1483785tpa-kab_1796679732-engineer-ai-and-automation-altamonte-springs-florida/) | Beacon Hill | — | 2026-12-08 |
-| [AI Creative 3D Designer, Corporate Events](https://bhsg.com/jobs/job/a1483869rdu_1796656572-ai-creative-3d-designer-corporate-events-raleigh-north-carolina/) | Beacon Hill | — | 2026-12-08 |
+| [Senior Data Engineer](http://www.kforce.com/Jobs/1696~WQG~2193487T1~99/) | Kforce | Anaheim, CA | 2026-12-08 |
+| [Senior Software Engineer](https://careers.teksystems.com/us/en/job/JP-006465892/Senior-Software-Engineer) | TEKsystems | Charlotte, North Carolina | 2026-12-08 |
+| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464135/Power-Platform-Developer) | TEKsystems | Charlotte, North Carolina | 2026-12-08 |
+| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464125/Power-Platform-Developer) | TEKsystems | Charlotte, North Carolina | 2026-12-08 |
+| [Senior Full Stack Engineer](https://careers.teksystems.com/us/en/job/JP-006466189/Senior-Full-Stack-Engineer) | TEKsystems | Knoxville, Tennessee | 2026-12-08 |
+| [Director Artificial Intelligence - GenAI Platform](https://careers.teksystems.com/us/en/job/JP-006467698/Director-Artificial-Intelligence-GenAI-Platform) | TEKsystems | Kennesaw, Georgia | 2026-12-08 |
+| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464121/Power-Platform-Developer) | TEKsystems | Kennesaw, Georgia | 2026-12-08 |
+| [Power Platform Developer](https://careers.teksystems.com/us/en/job/JP-006464103/Power-Platform-Developer) | TEKsystems | Kennesaw, Georgia | 2026-12-08 |
+| [GenAI Solution Architect (Corporate)](https://careers.teksystems.com/us/en/job/JP-006467910/GenAI-Solution-Architect-Corporate) | TEKsystems | Calhoun, Georgia | 2026-12-08 |
+| [Medical Biller Enrollment Specialist](https://careers.teksystems.com/us/en/job/JP-006464433/Medical-Biller-Enrollment-Specialist) | TEKsystems | Irondequoit, New York | 2026-12-08 |
+| [Systems Security Engineer](https://www.roberthalf.com/us/en/job/west-valley-city-ut/systems-security-engineer/04820-0013517448-usen) | Robert Half | West Valley City, 04820 | 2026-12-08 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013511415-usen) | Robert Half | St. Paul, 02310 | 2026-12-08 |
+| [Solutions Architect](https://www.roberthalf.com/us/en/job/poughkeepsie-ny/solutions-architect/00720-0013536507-usen) | Robert Half | Poughkeepsie, 00720 | 2026-12-08 |
+| [Ai Orchestrator](https://www.roberthalf.com/us/en/job/raleigh-nc/ai-orchestrator/03220-9504437372-usen) | Robert Half | Raleigh, 03220 | 2026-12-08 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/commerce-ca/data-engineer/00320-0013526498-usen) | Robert Half | Commerce, 00320 | 2026-12-08 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/cedar-rapids-ia/software-engineer/01520-0013546129-usen) | Robert Half | Cedar Rapids, 01520 | 2026-12-08 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/mcallen-tx/cloud-engineer/04080-0013519202-usen) | Robert Half | Mcallen, 04080 | 2026-12-08 |
+| [Plc Developer](https://www.roberthalf.com/us/en/job/norwood-nc/plc-developer/03861-9504435945-usen) | Robert Half | Norwood, 03861 | 2026-12-08 |
+| [Servicenow Junior Developer New York New York](https://alldus.com/job/60060-servicenow-junior-developer-new-york-new-york/) | Alldus | New York, New York | 2026-12-08 |
+| [Senior Software Developer \| C#/.NET, Azure & React](https://jobs.cornerstonetechtalent.com/jb/Senior-Software-Developer-C-NET-Azure-React-Jobs-in-/14454910) | CornerStone TTS | — | 2026-12-08 |
+| [Enterprise AI Solutions Architect - Generative AI, Cloud & AI Strategy](https://jobs.cornerstonetechtalent.com/jb/Enterprise-AI-Solutions-Architect-Generative-AI-Cloud-AI-Strategy-Jobs-in-Columbia-South-Carolina/14454322) | CornerStone TTS | Columbia South Carolina | 2026-12-08 |
+| [Senior Snowflake Data Engineer - Data Modernization & Analytics](https://jobs.cornerstonetechtalent.com/jb/Senior-Snowflake-Data-Engineer-Data-Modernization-Analytics-Jobs-in-Austin-Texas/14452224) | CornerStone TTS | Austin Texas | 2026-12-08 |
+| [Cybersecurity Engineer](https://jobs.strategicstaff.com/jobs/cybersecurity-engineer-170607/) | Strategic Staffing Solutions | Kaunas, Hybrid | 2026-12-08 |
+| [AI Engineer](https://motionrecruitment.com/tech-jobs/houston/contract/ai-engineer/896231) | Motion Recruitment | HOUSTON, Texas | 2026-12-08 |
+| [Mainframe Software Developer](https://motionrecruitment.com/tech-jobs/charlotte/contract/mainframe-software-developer/896230) | Motion Recruitment | Charlotte, North Carolina | 2026-12-08 |
+| [Manager, Enterprise AI Strategy & Transformation](https://pinnaclegroup.wd1.myworkdayjobs.com/en-US/PinnacleGroup/job/Remote-NJ/Manager--Enterprise-AI-Strategy---Transformation_JR1317) | Pinnacle Group | Remote NJ | 2026-12-08 |
+| [AI CONSULTANT](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-consultant-atlanta-georgia/) | Harnham | Atlanta, Georgia | 2026-12-08 |
 <!-- JOBS:END -->
 
 ## How it works
