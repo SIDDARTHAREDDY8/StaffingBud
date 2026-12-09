@@ -27,51 +27,45 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 29 new roles this update · 2725 tracked total · updated `2026-12-09T03:33:45+00:00`
+### 🆕 24 new roles this update · 2745 tracked total · updated `2026-12-09T20:21:40+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 7 |
-| Beacon Hill | 7 |
-| Motion Recruitment | 4 |
-| Brooksource | 4 |
+| TEKsystems | 6 |
+| Robert Half | 6 |
+| Harnham | 3 |
 | Kforce | 2 |
-| Harnham | 2 |
+| CRG | 2 |
+| Motion Recruitment | 2 |
+| Agility Connect | 2 |
 | Talent Groups | 1 |
-| Vernovis | 1 |
-| Nesco Resource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Analyst](http://www.kforce.com/Jobs/1696~AQG~2196189T1~99/) | Kforce | Westlake, TX | 2026-12-09 |
-| [Senior M365 & AI Engineer](http://www.kforce.com/Jobs/1696~EQG~2196227T1~99/) | Kforce | Nashville, TN | 2026-12-09 |
-| [Devops Engineer](https://www.roberthalf.com/us/en/job/austin-tx/devops-engineer/04160-9504437779-usen) | Robert Half | Austin, 04160 | 2026-12-09 |
-| [Security Engineer](https://www.roberthalf.com/us/en/job/austin-tx/security-engineer/04160-9504437808-usen) | Robert Half | Austin, 04160 | 2026-12-09 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/jacksonville-fl/data-analyst/01120-9504437630-usen) | Robert Half | Jacksonville, 01120 | 2026-12-09 |
-| [Ai Engineer](https://www.roberthalf.com/us/en/job/austin-tx/ai-engineer/04160-9504437805-usen) | Robert Half | Austin, 04160 | 2026-12-09 |
-| [Iamcloud Security Engineer](https://www.roberthalf.com/us/en/job/austin-tx/iamcloud-security-engineer/04160-9504437826-usen) | Robert Half | Austin, 04160 | 2026-12-09 |
-| [Full Stack Engineer](https://www.roberthalf.com/us/en/job/jacksonville-fl/full-stack-engineer/01120-9504437623-usen) | Robert Half | Jacksonville, 01120 | 2026-12-09 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/bellevue-wa/data-engineer/04410-0013542052-usen) | Robert Half | Bellevue, 04410 | 2026-12-09 |
-| [Senior Data Analyst](https://www.talentgroups.com/job-details/senior-data-analyst-in-data-science-and-analytics-jobs-1826484) | Talent Groups | — | 2026-12-09 |
-| [Staff Backend Engineer // Chicago, IL // Hybrid](https://motionrecruitment.com/tech-jobs/chicago/direct-hire/staff-backend-engineer-chicago-il-hybrid/896301) | Motion Recruitment | Chicago, Illinois | 2026-12-09 |
-| [Software Architect / Typescript and AI / North of Boston](https://motionrecruitment.com/tech-jobs/portsmouth/contract/software-architect-typescript-and-ai-north-of-boston/896298) | Motion Recruitment | Portsmouth, New Hampshire | 2026-12-09 |
-| [Senior Cybersecurity Engineer](https://motionrecruitment.com/tech-jobs/fort-worth/contract/senior-cybersecurity-engineer/896041) | Motion Recruitment | Fort Worth, Texas | 2026-12-09 |
-| [Senior Fullstack Engineer / ReactJS / NodeJS](https://motionrecruitment.com/tech-jobs/chicago/direct-hire/senior-fullstack-engineer-reactjs-nodejs/896000) | Motion Recruitment | Chicago, Illinois | 2026-12-09 |
-| [AI/Machine Learning Engineer](https://vernovis.com/blog/jobs/12367/) | Vernovis | Union, | 2026-12-09 |
-| [SENIOR DATA SCIENTIST](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-data-scientist-dallas-texas/) | Harnham | Dallas, Texas | 2026-12-09 |
-| [DATA SCIENTIST (ADVERTISING MEASUREMENT & EXPERIMENTATION)](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-data-scientist-advertising-measurement-experimentation-new-york/) | Harnham | New York | 2026-12-09 |
-| [Senior Software Engineer – AI Platform Reliability](https://jobs.brooksource.com/jobs/job/a1wcv000001sagneao-senior-software-engineer-ai-platform-reliability-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-09 |
-| [Data Analyst](https://jobs.brooksource.com/jobs/job/a1wcv000001sni9eak-data-analyst-morris-plains-new-jersey/) | Brooksource | Morris Plains, New Jersey | 2026-12-09 |
-| [Principal Software Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001stijeak-principal-software-engineer-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-09 |
-| [AI Developer](https://jobs.brooksource.com/jobs/job/a1wcv000001rvt3eak-ai-developer-birmingham-alabama/) | Brooksource | Birmingham, Alabama | 2026-12-09 |
-| [DevOps Infrastructure Engineer](https://www.nescoresource.com/job-details/devops-infrastructure-engineer-in-information-technology-jobs-1826875) | Nesco Resource | Round Rock, TX | 2026-12-09 |
-| [Team Lead – .Net Developer](https://bhsg.com/jobs/job/t1484141-phi_1796755010-team-lead-net-developer-cherry-hill-new-jersey/) | Beacon Hill | — | 2026-12-09 |
-| [Quant Developer](https://bhsg.com/jobs/job/1460381_1796746301-quant-developer-jersey-city-new-jersey/) | Beacon Hill | — | 2026-12-09 |
-| [Data Scientist](https://bhsg.com/jobs/job/tftl1447690-mr_1796737145-data-scientist-miami-florida/) | Beacon Hill | — | 2026-12-09 |
-| [Sr Lead Data Scientist](https://bhsg.com/jobs/job/tftl-1462315_1796737023-sr-lead-data-scientist-miami-florida/) | Beacon Hill | — | 2026-12-09 |
-| [Data Analyst](https://bhsg.com/jobs/job/tftl-1464307zm_1796736504-data-analyst-miami-florida/) | Beacon Hill | — | 2026-12-09 |
-| [Network Security Engineer](https://bhsg.com/jobs/job/tftl-1474033_1796736500-network-security-engineer-fort-lauderdale-florida/) | Beacon Hill | — | 2026-12-09 |
-| [Principal Software Engineer](https://bhsg.com/jobs/job/tftl-1478166zm_1796736272-principal-software-engineer-miami-florida/) | Beacon Hill | — | 2026-12-09 |
+| [Senior Analytics Engineer - Customer Data](http://www.kforce.com/Jobs/1696~WQG~2194648T1~99/) | Kforce | Sausalito, CA | 2026-12-09 |
+| [Senior Integration Developer](http://www.kforce.com/Jobs/1696~WQG~2196295T1~99/) | Kforce | Irving, TX | 2026-12-09 |
+| [Cyber Security Engineer](https://careers.teksystems.com/us/en/job/JP-006465335/Cyber-Security-Engineer) | TEKsystems | Chicago, Illinois | 2026-12-09 |
+| [Cyber Security Engineer](https://careers.teksystems.com/us/en/job/JP-006467478/Cyber-Security-Engineer) | TEKsystems | Chicago, Illinois | 2026-12-09 |
+| [AI Annotator](https://careers.teksystems.com/us/en/job/JP-006469683/AI-Annotator) | TEKsystems | Dearborn, Michigan | 2026-12-09 |
+| [Lead Data Scientist](https://careers.teksystems.com/us/en/job/JP-006469792/Lead-Data-Scientist) | TEKsystems | Denver, Colorado | 2026-12-09 |
+| [Software Engineer Artificial Intelligence](https://careers.teksystems.com/us/en/job/JP-006464238/Software-Engineer-Artificial-Intelligence) | TEKsystems | Huntsville, Alabama | 2026-12-09 |
+| [Lead AI/ML Engineer](https://careers.teksystems.com/us/en/job/JP-006467656/Lead-AI-ML-Engineer) | TEKsystems | Dallas, Texas | 2026-12-09 |
+| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/knoxville-tn/artificial-intelligence-ai-engineer/03230-0013529172-usen) | Robert Half | Knoxville, TN | 2026-12-09 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/stamford-ct/data-analyst/00720-9504437930-usen) | Robert Half | Stamford, CT | 2026-12-09 |
+| [Forwarddeployed Software Engineer](https://www.roberthalf.com/us/en/job/king-prussia-pa/forwarddeployed-software-engineer/03720-0013443424-usen) | Robert Half | King of Prussia, 03720 | 2026-12-09 |
+| [Financial Data Analyst Entry Level](https://www.roberthalf.com/us/en/job/princeton-nj/financial-data-analyst-entry-level/02760-0013542848-usen) | Robert Half | Princeton, 02760 | 2026-12-09 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/richfield-oh/cloud-engineer/03340-0013548486-usen) | Robert Half | Richfield, 03340 | 2026-12-09 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013546897-usen) | Robert Half | St. Paul, 02310 | 2026-12-09 |
+| [Senior Epic Data Analyst](https://www.talentgroups.com/job-details/senior-epic-data-analyst-in-data-science-and-analytics-jobs-1826484) | Talent Groups | — | 2026-12-09 |
+| [Manager of Data Engineering](https://jobs.getcrg.com/jobs/16919) | CRG | Thomasville | 2026-12-09 |
+| [SQL Developer / Data Analyst](https://jobs.getcrg.com/jobs/16912) | CRG | Quincy, Massachusetts | 2026-12-09 |
+| [Senior AI Engineer / Hybrid / Atlanta, GA / Python](https://motionrecruitment.com/tech-jobs/x/direct-hire/senior-ai-engineer-hybrid-atlanta-ga-python/896357) | Motion Recruitment | Georgia | 2026-12-09 |
+| [Senior Site Reliability Engineer / Hybrid / SF OR AZ](https://motionrecruitment.com/tech-jobs/san-francisco/direct-hire/senior-site-reliability-engineer-hybrid-sf-or-az/896351) | Motion Recruitment | San Francisco, California | 2026-12-09 |
+| [Python Software Developer](https://agilityconnect.io/jobs/8691) | Agility Connect | Carmel, IN | 2026-12-09 |
+| [UX/UI Developer 3](https://agilityconnect.io/jobs/8689) | Agility Connect | Redmond, WA | 2026-12-09 |
+| [CAMPAIGN DATA ANALYST](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-campaign-data-analyst-west-yorkshire/) | Harnham | West Yorkshire | 2026-12-09 |
+| [CAMPAIGN DATA ANALYST (CONTRACT)](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-campaign-data-analyst-contract-west-yorkshire/) | Harnham | West Yorkshire | 2026-12-09 |
+| [SENIOR DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-database-engineer-virginia-beach-virginia/) | Harnham | Virginia Beach, Virginia | 2026-12-09 |
 <!-- JOBS:END -->
 
 ## How it works
