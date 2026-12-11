@@ -27,54 +27,82 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 31 new roles this update · 2756 tracked total · updated `2026-12-11T05:38:53+00:00`
+### 🆕 60 new roles this update · 2801 tracked total · updated `2026-12-11T23:08:13+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 7 |
-| Kforce | 6 |
-| TEKsystems | 3 |
-| Robert Half | 3 |
-| Agility Connect | 3 |
-| Harnham | 3 |
-| Motion Recruitment | 2 |
-| Brooksource | 2 |
-| Scion Staffing | 1 |
-| Nesco Resource | 1 |
+| Robert Half | 25 |
+| Compunnel | 17 |
+| Motion Recruitment | 6 |
+| TEKsystems | 4 |
+| Kforce | 3 |
+| Beacon Hill | 2 |
+| Agility Connect | 1 |
+| Pinnacle Group | 1 |
+| Brooksource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Engineer](http://www.kforce.com/Jobs/1696~EQG~2196382T1~99/) | Kforce | Saint Louis, MO | 2026-12-11 |
-| [BI Developer](http://www.kforce.com/Jobs/1696~WQG~2196029T1~99/) | Kforce | San Antonio, TX | 2026-12-11 |
-| [EOES Database Engineer](http://www.kforce.com/Jobs/1696~AQG~2196407T1~99/) | Kforce | McLean, VA | 2026-12-11 |
-| [AI Engineer](http://www.kforce.com/Jobs/1696~NRC~2196448T1~99/) | Kforce | San Francisco, CA | 2026-12-11 |
-| [AI Architect](http://www.kforce.com/Jobs/1696~NRC~2196381T1~99/) | Kforce | San Francisco, CA | 2026-12-11 |
-| [Sr. Embedded/Application Software Engineer (C++)](http://www.kforce.com/Jobs/1696~WQG~2196398P1~99/) | Kforce | Orem, UT | 2026-12-11 |
-| [Senior Full Stack Engineer](https://careers.teksystems.com/us/en/job/JP-006470026/Senior-Full-Stack-Engineer) | TEKsystems | Charlotte, North Carolina | 2026-12-11 |
-| [Fulfillment Technician](https://careers.teksystems.com/us/en/job/JP-006472270/Fulfillment-Technician) | TEKsystems | New Albany, Ohio | 2026-12-11 |
-| [Data Architect](https://careers.teksystems.com/us/en/job/JP-006473460/Data-Architect) | TEKsystems | Cincinnati, Ohio | 2026-12-11 |
-| [Aws Senior Data Engineer](https://www.roberthalf.com/us/en/job/torrance-ca/aws-senior-data-engineer/04837-0013541205-usen) | Robert Half | Torrance, CA | 2026-12-11 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/philadelphia-pa/data-engineer/03720-0013542351-usen) | Robert Half | Philadelphia, PA | 2026-12-11 |
-| [Data Analytics Data Science Consultant](https://www.roberthalf.com/us/en/job/new-york-ny/data-analytics-data-science-consultant/02940-0013547017-usen) | Robert Half | New York, NY | 2026-12-11 |
-| [AI Deployment Engineer](https://motionrecruitment.com/tech-jobs/irving/contract/ai-deployment-engineer/896184) | Motion Recruitment | Irving, Texas | 2026-12-11 |
-| [Data Analyst II](https://motionrecruitment.com/tech-jobs/allentown/contract/data-analyst-ii/896033) | Motion Recruitment | Allentown, PA | 2026-12-11 |
-| [Senior Integration Developer](https://jobs.compunnel.com/jobs/6338018) | Compunnel | Irving, Texas, United States | 2026-12-11 |
-| [Senior Engineer, DevOps](https://jobs.compunnel.com/jobs/6285952) | Compunnel | Roseland, New Jersey, United States | 2026-12-11 |
-| [Senior Full Stack Javawith AI](https://jobs.compunnel.com/jobs/6286006) | Compunnel | Alpharetta, Georgia, United States | 2026-12-11 |
-| [Technical Curriculum Developer](https://jobs.compunnel.com/jobs/6285602) | Compunnel | Grand Rapids, Michigan, United States | 2026-12-11 |
-| [Data Engineer](https://jobs.compunnel.com/jobs/6286133) | Compunnel | Grand Rapids, Michigan, United States | 2026-12-11 |
-| [Data Engineer](https://jobs.compunnel.com/jobs/6285430) | Compunnel | Grand Rapids, Michigan, United States | 2026-12-11 |
-| [Full-stack Developer Sr / Lead Engineer](https://jobs.compunnel.com/jobs/6287183) | Compunnel | New York, New York, United States | 2026-12-11 |
-| [Data Engineer IV](https://agilityconnect.io/jobs/8696) | Agility Connect | Carmel, IN | 2026-12-11 |
-| [Lead ETL Developer](https://agilityconnect.io/jobs/8697) | Agility Connect | OH | 2026-12-11 |
-| [iOS Engineer](https://agilityconnect.io/jobs/8693) | Agility Connect | Cincinnati, OH | 2026-12-11 |
-| [DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-database-engineer-new-york/) | Harnham | New York | 2026-12-11 |
-| [MANAGER, AI ARCHITECT](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-manager-ai-architect-new-york/) | Harnham | New York | 2026-12-11 |
-| [DIRECTOR OF AI](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-director-of-ai-nashville-tennessee/) | Harnham | Nashville, Tennessee | 2026-12-11 |
-| [Data Analyst II](https://jobs.brooksource.com/jobs/job/a1wcv000001tmnxeao-data-analyst-ii-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-11 |
-| [Senior Software Engineer – Data Intelligence](https://jobs.brooksource.com/jobs/job/a1wcv000001txo1eag-senior-software-engineer-data-intelligence-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-11 |
-| [AI Data Collector](https://scionstaffing.com/job/16287/ai-data-collector-santa-clara-ca/) | Scion Staffing | Location: Santa Clara, CA | 2026-12-11 |
-| [Software Engineer](https://www.nescoresource.com/job-details/software-engineer-in-engineering-jobs-1829854) | Nesco Resource | Fort Worth, TX | 2026-12-11 |
+| [Software Engineer / System Analyst](http://www.kforce.com/Jobs/1696~AQG~2196431T1~99/) | Kforce | Durham, NC | 2026-12-11 |
+| [Solutions Architect - DB BI Cloud](http://www.kforce.com/Jobs/1696~EQG~2196453T1~99/) | Kforce | Saint Louis, MO | 2026-12-11 |
+| [Senior AI Security Engineer (IAM) Remote](http://www.kforce.com/Jobs/1696~WQG~2196525P1~99/) | Kforce | Draper, UT | 2026-12-11 |
+| [Software Engineer](https://careers.teksystems.com/us/en/job/JP-006476409/Software-Engineer) | TEKsystems | Palo Alto, California | 2026-12-11 |
+| [Software Development Engineer - Cellular](https://careers.teksystems.com/us/en/job/JP-006471419/Software-Development-Engineer-Cellular) | TEKsystems | Cupertino, California | 2026-12-11 |
+| [AI Data Center Server Technician](https://careers.teksystems.com/us/en/job/JP-006474688/AI-Data-Center-Server-Technician) | TEKsystems | Denton, Texas | 2026-12-11 |
+| [Senior Data Engineer Azure](https://careers.teksystems.com/us/en/job/JP-006476282/Senior-Data-Engineer-Azure) | TEKsystems | Dallas, Texas | 2026-12-11 |
+| [Business Analyticsdata Analyst](https://www.roberthalf.com/us/en/job/urbandale-ia/business-analyticsdata-analyst/01500-0013549075-usen) | Robert Half | Urbandale, IA | 2026-12-11 |
+| [Principal Software Engineer](https://www.roberthalf.com/us/en/job/burlington-ma/principal-software-engineer/02100-0013549017-usen) | Robert Half | Burlington, MA | 2026-12-11 |
+| [Sr Web Applications Engineer](https://www.roberthalf.com/us/en/job/burlington-ma/sr-web-applications-engineer/02100-0013549023-usen) | Robert Half | Burlington, MA | 2026-12-11 |
+| [Full Stack Engineer](https://www.roberthalf.com/us/en/job/irving-tx/full-stack-engineer/04030-0013550163-usen) | Robert Half | Irving, TX | 2026-12-11 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/philadelphia-pa/data-engineer/03720-0013523516-usen) | Robert Half | Philadelphia, PA | 2026-12-11 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/charlotte-nc/sr-software-engineer/03200-0013549098-usen) | Robert Half | Charlotte, NC | 2026-12-11 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/philadelphia-pa/data-engineer/03720-0013523514-usen) | Robert Half | Philadelphia, PA | 2026-12-11 |
+| [Artificial Intelligence Ai System Engineer](https://www.roberthalf.com/us/en/job/albuquerque-nm/artificial-intelligence-ai-system-engineer/02800-0013459777-usen) | Robert Half | Albuquerque, NM | 2026-12-11 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/morristown-nj/cloud-engineer/02720-0013530646-usen) | Robert Half | Morristown, NJ | 2026-12-11 |
+| [Devops Engineer](https://www.roberthalf.com/us/en/job/carmel-ny/devops-engineer/00720-0013550386-usen) | Robert Half | Carmel, NY | 2026-12-11 |
+| [Data Analyst Engineer](https://www.roberthalf.com/us/en/job/morrisville-nc/data-analyst-engineer/04838-0013550781-usen) | Robert Half | Morrisville, NC | 2026-12-11 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/knoxville-tn/sr-software-engineer/03230-0013550451-usen) | Robert Half | Knoxville, TN | 2026-12-11 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/diamond-bar-ca/data-analyst/00300-0013526499-usen) | Robert Half | Diamond Bar, CA | 2026-12-11 |
+| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/appleton-wi/cyber-security-engineer/04620-0013527493-usen) | Robert Half | Appleton, WI | 2026-12-11 |
+| [Full Stack Java Developer Senior](https://www.roberthalf.com/us/en/job/des-moines-ia/full-stack-java-developer-senior/01500-0013453815-usen) | Robert Half | Des Moines, IA | 2026-12-11 |
+| [Application Developer](https://www.roberthalf.com/us/en/job/irving-tx/application-developer/04030-0013550161-usen) | Robert Half | Irving, TX | 2026-12-11 |
+| [Power Bi Data Analyst](https://www.roberthalf.com/us/en/job/tampa-fl/power-bi-data-analyst/01070-0013550643-usen) | Robert Half | Tampa, FL | 2026-12-11 |
+| [Senior Front End Software Engineer](https://www.roberthalf.com/us/en/job/fort-washington-pa/senior-front-end-software-engineer/03720-0013460072-usen) | Robert Half | Fort Washington, PA | 2026-12-11 |
+| [Wordpress Developer](https://www.roberthalf.com/us/en/job/buckner-ky/wordpress-developer/03930-0013550288-usen) | Robert Half | Buckner, KY | 2026-12-11 |
+| [Ai Implementation Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/ai-implementation-engineer/00320-0013550501-usen) | Robert Half | Los Angeles, CA | 2026-12-11 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/dover-de/data-scientist/03720-0013529286-usen) | Robert Half | Dover, DE | 2026-12-11 |
+| [Full Stack Software Engineer](https://www.roberthalf.com/us/en/job/mount-arlington-nj/full-stack-software-engineer/02710-0013521622-usen) | Robert Half | Mount Arlington, NJ | 2026-12-11 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-11 |
+| [Workday Hcm Solutions Architect](https://www.roberthalf.com/us/en/job/saint-louis-mo/workday-hcm-solutions-architect/01300-0013549842-usen) | Robert Half | Saint Louis, MO | 2026-12-11 |
+| [Workday Time And Absence Solutions Architect](https://www.roberthalf.com/us/en/job/saint-louis-mo/workday-time-and-absence-solutions-architect/01300-0013549836-usen) | Robert Half | Saint Louis, MO | 2026-12-11 |
+| [Software Engineer - Typescript - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/software-engineer-typescript-boston-ma/896523) | Motion Recruitment | Boston, MA | 2026-12-11 |
+| [Software Engineer - Java - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/software-engineer-java-boston-ma/896522) | Motion Recruitment | Boston, MA | 2026-12-11 |
+| [Software Engineer - C#/.NET - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/software-engineer-c-sharp-dot-net-boston-ma/896521) | Motion Recruitment | Boston, MA | 2026-12-11 |
+| [Full Stack Software Engineer](https://motionrecruitment.com/tech-jobs/denver/direct-hire/full-stack-software-engineer/892290) | Motion Recruitment | Denver, DC | 2026-12-11 |
+| [Senior Cloud Architect](https://motionrecruitment.com/tech-jobs/boston/contract/senior-cloud-architect/896520) | Motion Recruitment | Boston, MA | 2026-12-11 |
+| [Software Architect / Typescript and AI / North of Boston](https://motionrecruitment.com/tech-jobs/salsbury/contract/software-architect-typescript-and-ai-north-of-boston/896298) | Motion Recruitment | Salsbury, Massachusetts | 2026-12-11 |
+| [RAKOF 475 PYTHON DEVELOPER](https://jobs.compunnel.com/jobs/6366908) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 477 AI/ML COMPUTER SYSTEMSENGINEERS/ARCHITECTS](https://jobs.compunnel.com/jobs/6366910) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 472 HYPERION DEVELOPER](https://jobs.compunnel.com/jobs/6366905) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 471 iOS DEVELOPER](https://jobs.compunnel.com/jobs/6366904) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 473 ANDROID DEVELOPER](https://jobs.compunnel.com/jobs/6366906) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 476 DEVOPS ENGINEER](https://jobs.compunnel.com/jobs/6366909) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 459 DATABASE DEVELOPER](https://jobs.compunnel.com/jobs/6366485) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 457 SOFTWARE DEVELOPER](https://jobs.compunnel.com/jobs/6366483) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 451 SOFTWARE DEVELOPER](https://jobs.compunnel.com/jobs/6366477) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 453 SOFTWARE DEVELOPER](https://jobs.compunnel.com/jobs/6366479) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 452 SOFTWARE DEVELOPER](https://jobs.compunnel.com/jobs/6366478) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 461 SHAREPOINT DEVELOPER](https://jobs.compunnel.com/jobs/6366694) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [RAKOF 467 AWS CLOUD ENGINEER](https://jobs.compunnel.com/jobs/6366700) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [VINOF 537 DEVOPS ENGINEER](https://jobs.compunnel.com/jobs/6367298) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [VINOF 538 PYTHON DEVELOPER](https://jobs.compunnel.com/jobs/6367319) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [VINOF 531 iOS DEVELOPER](https://jobs.compunnel.com/jobs/6367057) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [VINOF 532AWS CLOUD ENGINEER](https://jobs.compunnel.com/jobs/6367066) | Compunnel | Princeton, New Jersey, United States | 2026-12-11 |
+| [Software Engineer V](https://agilityconnect.io/jobs/8700) | Agility Connect | Carmel, IN | 2026-12-11 |
+| [Lead Internal Applications Developer](https://pinnaclegroup.wd1.myworkdayjobs.com/en-US/PinnacleGroup/job/Remote-TX/Lead-Internal-Applications-Developer_JR1310) | Pinnacle Group | Remote TX | 2026-12-11 |
+| [Senior .NET Core Developer](https://jobs.brooksource.com/jobs/job/a1wcv000001u5jrea0-senior-net-core-developer-louisville-kentucky/) | Brooksource | Louisville, Kentucky | 2026-12-11 |
+| [Data Analyst](https://bhsg.com/jobs/job/1484648-cb_1797020820-data-analyst-carmel-indiana/) | Beacon Hill | — | 2026-12-11 |
+| [OpenShift AI Senior Consultant](https://bhsg.com/jobs/job/1484377oa_1796912840-openshift-ai-senior-consultant-boston-massachusetts/) | Beacon Hill | — | 2026-12-11 |
 <!-- JOBS:END -->
 
 ## How it works
