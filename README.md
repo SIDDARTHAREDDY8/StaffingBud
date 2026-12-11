@@ -27,25 +27,54 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 2741 tracked total · updated `2026-12-10T09:20:00+00:00`
+### 🆕 31 new roles this update · 2756 tracked total · updated `2026-12-11T05:38:53+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 5 |
+| Compunnel | 7 |
+| Kforce | 6 |
 | TEKsystems | 3 |
-| Motion Recruitment | 1 |
+| Robert Half | 3 |
+| Agility Connect | 3 |
+| Harnham | 3 |
+| Motion Recruitment | 2 |
+| Brooksource | 2 |
+| Scion Staffing | 1 |
+| Nesco Resource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Service Manager - Cloud And Infrastructure Engineering](https://careers.teksystems.com/us/en/job/JP-006471499/Service-Manager-Cloud-And-Infrastructure-Engineering) | TEKsystems | Brookfield, Wisconsin | 2026-12-10 |
-| [Data Analyst](https://careers.teksystems.com/us/en/job/JP-006471822/Data-Analyst) | TEKsystems | Oklahoma City, Oklahoma | 2026-12-10 |
-| [Power BI Data Analyst](https://careers.teksystems.com/us/en/job/JP-006471397/Power-BI-Data-Analyst) | TEKsystems | Loveland, Colorado | 2026-12-10 |
-| [AI Analytics Specialist / Contract / Remote](https://motionrecruitment.com/tech-jobs/san-diego/contract/ai-analytics-specialist-contract-remote/896151) | Motion Recruitment | San Diego, California | 2026-12-10 |
-| [Senior Rust Developer with Cloud app exp](https://jobs.compunnel.com/jobs/6273193) | Compunnel | Minneapolis, Minnesota, United States | 2026-12-10 |
-| [Fabric Data Engineering Lead](https://jobs.compunnel.com/jobs/6275703) | Compunnel | Jacksonville, Florida, United States | 2026-12-10 |
-| [Senior Software Engineer](https://jobs.compunnel.com/jobs/6275619) | Compunnel | Boston, Massachusetts, United States | 2026-12-10 |
-| [AI Platform Engineer](https://jobs.compunnel.com/jobs/6272812) | Compunnel | Waltham, Massachusetts, United States | 2026-12-10 |
-| [Senior .NET Developer](https://jobs.compunnel.com/jobs/6275034) | Compunnel | Westchester, Illinois, United States | 2026-12-10 |
+| [Data Engineer](http://www.kforce.com/Jobs/1696~EQG~2196382T1~99/) | Kforce | Saint Louis, MO | 2026-12-11 |
+| [BI Developer](http://www.kforce.com/Jobs/1696~WQG~2196029T1~99/) | Kforce | San Antonio, TX | 2026-12-11 |
+| [EOES Database Engineer](http://www.kforce.com/Jobs/1696~AQG~2196407T1~99/) | Kforce | McLean, VA | 2026-12-11 |
+| [AI Engineer](http://www.kforce.com/Jobs/1696~NRC~2196448T1~99/) | Kforce | San Francisco, CA | 2026-12-11 |
+| [AI Architect](http://www.kforce.com/Jobs/1696~NRC~2196381T1~99/) | Kforce | San Francisco, CA | 2026-12-11 |
+| [Sr. Embedded/Application Software Engineer (C++)](http://www.kforce.com/Jobs/1696~WQG~2196398P1~99/) | Kforce | Orem, UT | 2026-12-11 |
+| [Senior Full Stack Engineer](https://careers.teksystems.com/us/en/job/JP-006470026/Senior-Full-Stack-Engineer) | TEKsystems | Charlotte, North Carolina | 2026-12-11 |
+| [Fulfillment Technician](https://careers.teksystems.com/us/en/job/JP-006472270/Fulfillment-Technician) | TEKsystems | New Albany, Ohio | 2026-12-11 |
+| [Data Architect](https://careers.teksystems.com/us/en/job/JP-006473460/Data-Architect) | TEKsystems | Cincinnati, Ohio | 2026-12-11 |
+| [Aws Senior Data Engineer](https://www.roberthalf.com/us/en/job/torrance-ca/aws-senior-data-engineer/04837-0013541205-usen) | Robert Half | Torrance, CA | 2026-12-11 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/philadelphia-pa/data-engineer/03720-0013542351-usen) | Robert Half | Philadelphia, PA | 2026-12-11 |
+| [Data Analytics Data Science Consultant](https://www.roberthalf.com/us/en/job/new-york-ny/data-analytics-data-science-consultant/02940-0013547017-usen) | Robert Half | New York, NY | 2026-12-11 |
+| [AI Deployment Engineer](https://motionrecruitment.com/tech-jobs/irving/contract/ai-deployment-engineer/896184) | Motion Recruitment | Irving, Texas | 2026-12-11 |
+| [Data Analyst II](https://motionrecruitment.com/tech-jobs/allentown/contract/data-analyst-ii/896033) | Motion Recruitment | Allentown, PA | 2026-12-11 |
+| [Senior Integration Developer](https://jobs.compunnel.com/jobs/6338018) | Compunnel | Irving, Texas, United States | 2026-12-11 |
+| [Senior Engineer, DevOps](https://jobs.compunnel.com/jobs/6285952) | Compunnel | Roseland, New Jersey, United States | 2026-12-11 |
+| [Senior Full Stack Javawith AI](https://jobs.compunnel.com/jobs/6286006) | Compunnel | Alpharetta, Georgia, United States | 2026-12-11 |
+| [Technical Curriculum Developer](https://jobs.compunnel.com/jobs/6285602) | Compunnel | Grand Rapids, Michigan, United States | 2026-12-11 |
+| [Data Engineer](https://jobs.compunnel.com/jobs/6286133) | Compunnel | Grand Rapids, Michigan, United States | 2026-12-11 |
+| [Data Engineer](https://jobs.compunnel.com/jobs/6285430) | Compunnel | Grand Rapids, Michigan, United States | 2026-12-11 |
+| [Full-stack Developer Sr / Lead Engineer](https://jobs.compunnel.com/jobs/6287183) | Compunnel | New York, New York, United States | 2026-12-11 |
+| [Data Engineer IV](https://agilityconnect.io/jobs/8696) | Agility Connect | Carmel, IN | 2026-12-11 |
+| [Lead ETL Developer](https://agilityconnect.io/jobs/8697) | Agility Connect | OH | 2026-12-11 |
+| [iOS Engineer](https://agilityconnect.io/jobs/8693) | Agility Connect | Cincinnati, OH | 2026-12-11 |
+| [DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-database-engineer-new-york/) | Harnham | New York | 2026-12-11 |
+| [MANAGER, AI ARCHITECT](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-manager-ai-architect-new-york/) | Harnham | New York | 2026-12-11 |
+| [DIRECTOR OF AI](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-director-of-ai-nashville-tennessee/) | Harnham | Nashville, Tennessee | 2026-12-11 |
+| [Data Analyst II](https://jobs.brooksource.com/jobs/job/a1wcv000001tmnxeao-data-analyst-ii-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-11 |
+| [Senior Software Engineer – Data Intelligence](https://jobs.brooksource.com/jobs/job/a1wcv000001txo1eag-senior-software-engineer-data-intelligence-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-11 |
+| [AI Data Collector](https://scionstaffing.com/job/16287/ai-data-collector-santa-clara-ca/) | Scion Staffing | Location: Santa Clara, CA | 2026-12-11 |
+| [Software Engineer](https://www.nescoresource.com/job-details/software-engineer-in-engineering-jobs-1829854) | Nesco Resource | Fort Worth, TX | 2026-12-11 |
 <!-- JOBS:END -->
 
 ## How it works
