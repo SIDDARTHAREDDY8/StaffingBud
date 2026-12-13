@@ -27,29 +27,19 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 11 new roles this update · 2739 tracked total · updated `2026-12-12T14:13:42+00:00`
+### 🆕 4 new roles this update · 2665 tracked total · updated `2026-12-13T05:55:40+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 6 |
-| Harnham | 2 |
-| TEKsystems | 1 |
-| CornerStone TTS | 1 |
-| Motion Recruitment | 1 |
+| TEKsystems | 3 |
+| Goodwin Recruiting | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI Data Center Server Technician](https://careers.teksystems.com/us/en/job/JP-006476117/AI-Data-Center-Server-Technician) | TEKsystems | Dalton, Georgia | 2026-12-12 |
-| [Senior Rhapsody Developer (Rhapsody Integration Engine / HL7 / Symphonia)](https://jobs.cornerstonetechtalent.com/jb/Senior-Rhapsody-Developer-Rhapsody-Integration-Engine-HL7-Symphonia-Jobs-in-Cayce-South-Carolina/14462961) | CornerStone TTS | Cayce South Carolina | 2026-12-12 |
-| [Senior Software Engineer - Typescript, AWS, AI](https://motionrecruitment.com/tech-jobs/boston/direct-hire/senior-software-engineer-typescript-aws-ai/896524) | Motion Recruitment | Boston, MA | 2026-12-12 |
-| [Data Analyst](https://agilityconnect.io/jobs/8709) | Agility Connect | Carmel, IN | 2026-12-12 |
-| [Power BI Developer](https://agilityconnect.io/jobs/8708) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [Senior Data Engineer](https://agilityconnect.io/jobs/8710) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [JDE Senior Developer](https://agilityconnect.io/jobs/8704) | Agility Connect | Charlotte, NC | 2026-12-12 |
-| [Senior Data Engineer](https://agilityconnect.io/jobs/8705) | Agility Connect | Cincinnati, OH | 2026-12-12 |
-| [Data Engineer IV](https://agilityconnect.io/jobs/8711) | Agility Connect | Carmel, IN | 2026-12-12 |
-| [AI ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york/) | Harnham | New York | 2026-12-12 |
-| [ML ENGINEER (REINFORCEMENT LEARNING)](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ml-engineer-reinforcement-learning-new-york/) | Harnham | New York | 2026-12-12 |
+| [Senior Data Engineer-AWS](https://careers.teksystems.com/us/en/job/JP-006476374/Senior-Data-Engineer-AWS) | TEKsystems | Austin, Texas | 2026-12-13 |
+| [Practice Architect AI/ML Test](https://careers.teksystems.com/us/en/job/JP-006471237/Practice-Architect-AI-ML-Test) | TEKsystems | Austin, Texas | 2026-12-13 |
+| [Senior Full Stack Engineer](https://careers.teksystems.com/us/en/job/JP-006466201/Senior-Full-Stack-Engineer) | TEKsystems | New Orleans, Louisiana | 2026-12-13 |
+| [Full Stack Developer](https://www.goodwinrecruiting.com/job/a0wr7000003lfojmag-full-stack-developer-philadelphia-pennsylvania) | Goodwin Recruiting | — | 2026-12-13 |
 <!-- JOBS:END -->
 
 ## How it works
