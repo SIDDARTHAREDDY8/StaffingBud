@@ -27,19 +27,9 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 2665 tracked total · updated `2026-12-13T05:55:40+00:00`
+### 🟢 No new roles this update · **2665** roles open total · updated `2026-12-13T21:10:10+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| TEKsystems | 3 |
-| Goodwin Recruiting | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Senior Data Engineer-AWS](https://careers.teksystems.com/us/en/job/JP-006476374/Senior-Data-Engineer-AWS) | TEKsystems | Austin, Texas | 2026-12-13 |
-| [Practice Architect AI/ML Test](https://careers.teksystems.com/us/en/job/JP-006471237/Practice-Architect-AI-ML-Test) | TEKsystems | Austin, Texas | 2026-12-13 |
-| [Senior Full Stack Engineer](https://careers.teksystems.com/us/en/job/JP-006466201/Senior-Full-Stack-Engineer) | TEKsystems | New Orleans, Louisiana | 2026-12-13 |
-| [Full Stack Developer](https://www.goodwinrecruiting.com/job/a0wr7000003lfojmag-full-stack-developer-philadelphia-pennsylvania) | Goodwin Recruiting | — | 2026-12-13 |
+Nothing new since the last run — [browse all 2665 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
 
 ## How it works
