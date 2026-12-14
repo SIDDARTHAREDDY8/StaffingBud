@@ -27,9 +27,18 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **2665** roles open total · updated `2026-12-13T21:10:10+00:00`
+### 🆕 4 new roles this update · 2578 tracked total · updated `2026-12-14T13:16:25+00:00`
 
-Nothing new since the last run — [browse all 2665 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
+| Firm | New roles |
+| --- | ---: |
+| Harnham | 4 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [STAFF DATA SCIENTIST](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-staff-data-scientist-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-14 |
+| [AI ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-3/) | Harnham | New York | 2026-12-14 |
+| [MACHINE LEARNING ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-machine-learning-engineer-new-york-2/) | Harnham | New York | 2026-12-14 |
+| [AI ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-2/) | Harnham | New York | 2026-12-14 |
 <!-- JOBS:END -->
 
 ## How it works
