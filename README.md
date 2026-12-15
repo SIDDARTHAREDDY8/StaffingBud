@@ -27,18 +27,49 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 2578 tracked total · updated `2026-12-14T13:16:25+00:00`
+### 🆕 27 new roles this update · 2518 tracked total · updated `2026-12-15T11:57:40+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Harnham | 4 |
+| Robert Half | 10 |
+| Compunnel | 7 |
+| TEKsystems | 3 |
+| Kforce | 2 |
+| CRG | 1 |
+| Motion Recruitment | 1 |
+| Harnham | 1 |
+| Scion Staffing | 1 |
+| Beacon Hill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [STAFF DATA SCIENTIST](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-staff-data-scientist-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-14 |
-| [AI ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-3/) | Harnham | New York | 2026-12-14 |
-| [MACHINE LEARNING ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-machine-learning-engineer-new-york-2/) | Harnham | New York | 2026-12-14 |
-| [AI ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-ai-engineer-new-york-2/) | Harnham | New York | 2026-12-14 |
+| [AI Architect](http://www.kforce.com/Jobs/1696~EQG~2196583P1~99/) | Kforce | Doral, FL | 2026-12-15 |
+| [Full Stack Software Engineer](http://www.kforce.com/Jobs/1696~WQG~2196568T1~99/) | Kforce | Foster City, CA | 2026-12-15 |
+| [Robotics Application Engineer](https://careers.teksystems.com/us/en/job/JP-006479273/Robotics-Application-Engineer) | TEKsystems | Mountain View, California | 2026-12-15 |
+| [Developer](https://careers.teksystems.com/us/en/job/JP-006477864/Developer) | TEKsystems | Westminster, Colorado | 2026-12-15 |
+| [Security Engineer](https://careers.teksystems.com/us/en/job/JP-006479545/Security-Engineer) | TEKsystems | McKinney, Texas | 2026-12-15 |
+| [Programmerdeveloper](https://www.roberthalf.com/us/en/job/alexandria-va/programmerdeveloper/00700-0013530099-usen) | Robert Half | Alexandria, VA | 2026-12-15 |
+| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/wall-nj/cyber-security-engineer/02760-0013545656-usen) | Robert Half | Wall, NJ | 2026-12-15 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/austin-tx/data-engineer/04160-9504439988-usen) | Robert Half | Austin, TX | 2026-12-15 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/austin-tx/software-engineer/04160-9504440023-usen) | Robert Half | Austin, TX | 2026-12-15 |
+| [Site Reliability Engineer](https://www.roberthalf.com/us/en/job/austin-tx/site-reliability-engineer/04160-9504440001-usen) | Robert Half | Austin, TX | 2026-12-15 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-15 |
+| [Workday Hcm Solutions Architect](https://www.roberthalf.com/us/en/job/saint-louis-mo/workday-hcm-solutions-architect/01300-0013549842-usen) | Robert Half | Saint Louis, MO | 2026-12-15 |
+| [Workday Time And Absence Solutions Architect](https://www.roberthalf.com/us/en/job/saint-louis-mo/workday-time-and-absence-solutions-architect/01300-0013549836-usen) | Robert Half | Saint Louis, MO | 2026-12-15 |
+| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-15 |
+| [Finance Manager Ai Centered Vc Firm](https://www.roberthalf.com/us/en/job/palo-alto-ca/finance-manager-ai-centered-vc-firm/00412-0013545189-usen) | Robert Half | Palo Alto, CA | 2026-12-15 |
+| [iOS Developer/ Software Engineer](https://jobs.getcrg.com/jobs/16921) | CRG | Fort Mill, South Carolina | 2026-12-15 |
+| [Staff Android Engineer / Kotlin / Jetpack Compose](https://motionrecruitment.com/tech-jobs/chicago/direct-hire/staff-android-engineer-kotlin-jetpack-compose/896599) | Motion Recruitment | Chicago, Illinois | 2026-12-15 |
+| [Frontend Developer](https://jobs.compunnel.com/jobs/6297485) | Compunnel | Westlake, Texas, United States | 2026-12-15 |
+| [Software Developer .NET/PHP/WordPress](https://jobs.compunnel.com/jobs/6298198) | Compunnel | Columbus, Ohio, United States | 2026-12-15 |
+| [Java Full Stack Developer](https://jobs.compunnel.com/jobs/6317290) | Compunnel | Des Plaines, Illinois, United States | 2026-12-15 |
+| [Duck Creek Developer](https://jobs.compunnel.com/jobs/6339840) | Compunnel | Des Plaines, Illinois, United States | 2026-12-15 |
+| [ServiceNow Moveworks Developer](https://jobs.compunnel.com/jobs/6298586) | Compunnel | Burbank, California, United States | 2026-12-15 |
+| [Senior Machine Learning Engineer](https://jobs.compunnel.com/jobs/6298728) | Compunnel | Raleigh, North Carolina, United States | 2026-12-15 |
+| [.NET Developer](https://jobs.compunnel.com/jobs/6298601) | Compunnel | Southlake, Texas, United States | 2026-12-15 |
+| [SENIOR DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-database-engineer-arlington-virginia/) | Harnham | Arlington, Virginia | 2026-12-15 |
+| [AI Applications Implementation Engineer](https://scionstaffing.com/job/16319/ai-applications-implementation-engineer-casper-wyoming/) | Scion Staffing | Location: Casper, Wyoming | 2026-12-15 |
+| [Remote-Sr Data Engineer \| Databricks & PySpark](https://bhsg.com/jobs/job/ns-ded-ns_1797278717-remote-sr-data-engineer-databricks-pyspark-los-angeles-california/) | Beacon Hill | — | 2026-12-15 |
 <!-- JOBS:END -->
 
 ## How it works
