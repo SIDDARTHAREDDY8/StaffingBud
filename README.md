@@ -27,38 +27,38 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 17 new roles this update · 2505 tracked total · updated `2026-12-16T16:56:10+00:00`
+### 🆕 20 new roles this update · 2524 tracked total · updated `2026-12-16T23:59:38+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Brooksource | 4 |
-| Kforce | 3 |
-| TEKsystems | 3 |
-| Robert Half | 2 |
-| Talent Groups | 2 |
+| Robert Half | 11 |
+| Kforce | 4 |
+| Brooksource | 3 |
+| TEKsystems | 1 |
 | Motion Recruitment | 1 |
-| Agility Connect | 1 |
-| Nesco Resource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Analyst](http://www.kforce.com/Jobs/1696~WQG~2196818T1~99/) | Kforce | Foster City, CA | 2026-12-16 |
-| [AI Engineer](http://www.kforce.com/Jobs/1696~WQG~2196822T1~99/) | Kforce | Spring, TX | 2026-12-16 |
-| [Senior Planisware Software Engineer](http://www.kforce.com/Jobs/1696~TVT~2192131T1~99/) | Kforce | Warren, MI | 2026-12-16 |
-| [Lead Data Engineer](https://careers.teksystems.com/us/en/job/JP-006480779/Lead-Data-Engineer) | TEKsystems | Milwaukee, Wisconsin | 2026-12-16 |
-| [Lead Data Engineer](https://careers.teksystems.com/us/en/job/JP-006482737/Lead-Data-Engineer) | TEKsystems | Milwaukee, Wisconsin | 2026-12-16 |
-| [Guidewire Developer (Jutro)](https://careers.teksystems.com/us/en/job/JP-006480699/Guidewire-Developer-Jutro) | TEKsystems | Chicago, Illinois | 2026-12-16 |
-| [Senior Infrastructure Engineer](https://www.roberthalf.com/us/en/job/santa-barbara-ca/senior-infrastructure-engineer/00320-0013419297-usen) | Robert Half | Santa Barbara, CA | 2026-12-16 |
-| [Senior Cloud Security Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/senior-cloud-security-engineer/00320-0013509833-usen) | Robert Half | Los Angeles, CA | 2026-12-16 |
-| [Senior Cloud Architect (Hybrid)](https://www.talentgroups.com/job-details/senior-cloud-architect-hybrid-in-cloud-computing-jobs-1835214) | Talent Groups | Boston, MA | 2026-12-16 |
-| [Senior Artificial Intelligence Developer (Hybrid)](https://www.talentgroups.com/job-details/senior-artificial-intelligence-developer-hybrid-in-artificial-intelligence-and-machine-learning-jobs-1835202) | Talent Groups | Boston, MA | 2026-12-16 |
-| [Staff Software Engineer, Robotics - Onsite or relocation to Metheun, MA](https://motionrecruitment.com/tech-jobs/methuen/direct-hire/staff-software-engineer-robotics-onsite-or-relocation-to-metheun-ma/896707) | Motion Recruitment | Methuen, MA | 2026-12-16 |
-| [Back End Developer](https://agilityconnect.io/jobs/8716) | Agility Connect | OH | 2026-12-16 |
-| [Security Data Analyst](https://jobs.brooksource.com/jobs/job/a1wcv000001ujnjea0-security-data-analyst-green-bay-wisconsin/) | Brooksource | Green Bay, Wisconsin | 2026-12-16 |
-| [Coca-Cola – Lead Data Engineer (via Infosys)](https://jobs.brooksource.com/jobs/job/a1wcv000001ultxeak-coca-cola-lead-data-engineer-via-infosys-atlanta-georgia/) | Brooksource | Atlanta, Georgia | 2026-12-16 |
-| [Sr. Software Engineer (GKE)](https://jobs.brooksource.com/jobs/job/a1wcv000001usnteag-sr-software-engineer-gke-grand-rapids-michigan/) | Brooksource | Grand Rapids, Michigan | 2026-12-16 |
-| [M365 Developer](https://jobs.brooksource.com/jobs/job/a1wcv000001uvchea4-m365-developer-washington-virginia/) | Brooksource | Washington, Virginia | 2026-12-16 |
-| [Sr. Fabric Data Engineer](https://www.nescoresource.com/job-details/sr-fabric-data-engineer-in-jobs-1834739) | Nesco Resource | Austin, TX | 2026-12-16 |
+| [Data Engineer](http://www.kforce.com/Jobs/1696~NRC~2196780T1~99/) | Kforce | New York, NY | 2026-12-16 |
+| [Data Architect](http://www.kforce.com/Jobs/1696~AQG~2196837T1~99/) | Kforce | Jersey City, NJ | 2026-12-16 |
+| [Senior AI/ML Data Engineer](http://www.kforce.com/Jobs/1696~WQG~2191035P1~99/) | Kforce | Frisco, TX | 2026-12-16 |
+| [Senior Principal Software Engineer](http://www.kforce.com/Jobs/1696~AQG~2175722P1~99/) | Kforce | New York, NY | 2026-12-16 |
+| [Full Stack Software Developer](https://careers.teksystems.com/us/en/job/JP-006483949/Full-Stack-Software-Developer) | TEKsystems | Cincinnati, Ohio | 2026-12-16 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/software-engineer/03930-9504441437-usen) | Robert Half | Nashville, TN | 2026-12-16 |
+| [Cybersecurity Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/cybersecurity-engineer/03930-9504441417-usen) | Robert Half | Nashville, TN | 2026-12-16 |
+| [Platform Engineer](https://www.roberthalf.com/us/en/job/glendale-ca/platform-engineer/00320-9504441606-usen) | Robert Half | Glendale, CA | 2026-12-16 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/jacksonville-fl/software-engineer/01120-9504441171-usen) | Robert Half | Jacksonville, FL | 2026-12-16 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/data-engineer/03930-9504441422-usen) | Robert Half | Nashville, TN | 2026-12-16 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/nashville-tn/data-analyst/03930-9504441429-usen) | Robert Half | Nashville, TN | 2026-12-16 |
+| [Ai Software Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/ai-software-engineer/03930-9504441416-usen) | Robert Half | Nashville, TN | 2026-12-16 |
+| [Security Engineer](https://www.roberthalf.com/us/en/job/north-hollywood-ca/security-engineer/00320-9504441472-usen) | Robert Half | North Hollywood, CA | 2026-12-16 |
+| [Nnet Et Developer](https://www.roberthalf.com/us/en/job/nashville-tn/nnet-et-developer/03930-9504441440-usen) | Robert Half | Nashville, TN | 2026-12-16 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/data-engineer/00320-9504441548-usen) | Robert Half | Los Angeles, CA | 2026-12-16 |
+| [Ai Operations Engineer](https://www.roberthalf.com/us/en/job/austin-tx/ai-operations-engineer/04160-9504441604-usen) | Robert Half | Austin, TX | 2026-12-16 |
+| [Senior Software Engineer / Law Firm / Remote](https://motionrecruitment.com/tech-jobs/new-york/direct-hire/senior-software-engineer-law-firm-remote/896775) | Motion Recruitment | New York, New York | 2026-12-16 |
+| [Senior Data Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001ultxeak-senior-data-engineer-atlanta-georgia/) | Brooksource | Atlanta, Georgia | 2026-12-16 |
+| [Snowflake Data Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001taifeac-snowflake-data-engineer-washington-dc/) | Brooksource | Washington, DC | 2026-12-16 |
+| [Software Engineer – Enterprise Architecture](https://jobs.brooksource.com/jobs/job/a1wcv000001ugxvea0-software-engineer-enterprise-architecture-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-16 |
 <!-- JOBS:END -->
 
 ## How it works
