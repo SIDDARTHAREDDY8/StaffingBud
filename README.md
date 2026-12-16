@@ -27,49 +27,48 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 27 new roles this update · 2518 tracked total · updated `2026-12-15T11:57:40+00:00`
+### 🆕 27 new roles this update · 2488 tracked total · updated `2026-12-16T05:47:45+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 10 |
-| Compunnel | 7 |
-| TEKsystems | 3 |
-| Kforce | 2 |
-| CRG | 1 |
+| Robert Half | 9 |
+| Compunnel | 6 |
+| TEKsystems | 4 |
+| Kforce | 3 |
+| Beacon Hill | 2 |
+| CornerStone TTS | 1 |
 | Motion Recruitment | 1 |
 | Harnham | 1 |
-| Scion Staffing | 1 |
-| Beacon Hill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI Architect](http://www.kforce.com/Jobs/1696~EQG~2196583P1~99/) | Kforce | Doral, FL | 2026-12-15 |
-| [Full Stack Software Engineer](http://www.kforce.com/Jobs/1696~WQG~2196568T1~99/) | Kforce | Foster City, CA | 2026-12-15 |
-| [Robotics Application Engineer](https://careers.teksystems.com/us/en/job/JP-006479273/Robotics-Application-Engineer) | TEKsystems | Mountain View, California | 2026-12-15 |
-| [Developer](https://careers.teksystems.com/us/en/job/JP-006477864/Developer) | TEKsystems | Westminster, Colorado | 2026-12-15 |
-| [Security Engineer](https://careers.teksystems.com/us/en/job/JP-006479545/Security-Engineer) | TEKsystems | McKinney, Texas | 2026-12-15 |
-| [Programmerdeveloper](https://www.roberthalf.com/us/en/job/alexandria-va/programmerdeveloper/00700-0013530099-usen) | Robert Half | Alexandria, VA | 2026-12-15 |
-| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/wall-nj/cyber-security-engineer/02760-0013545656-usen) | Robert Half | Wall, NJ | 2026-12-15 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/austin-tx/data-engineer/04160-9504439988-usen) | Robert Half | Austin, TX | 2026-12-15 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/austin-tx/software-engineer/04160-9504440023-usen) | Robert Half | Austin, TX | 2026-12-15 |
-| [Site Reliability Engineer](https://www.roberthalf.com/us/en/job/austin-tx/site-reliability-engineer/04160-9504440001-usen) | Robert Half | Austin, TX | 2026-12-15 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552182-usen) | Robert Half | Massillon, OH | 2026-12-15 |
-| [Workday Hcm Solutions Architect](https://www.roberthalf.com/us/en/job/saint-louis-mo/workday-hcm-solutions-architect/01300-0013549842-usen) | Robert Half | Saint Louis, MO | 2026-12-15 |
-| [Workday Time And Absence Solutions Architect](https://www.roberthalf.com/us/en/job/saint-louis-mo/workday-time-and-absence-solutions-architect/01300-0013549836-usen) | Robert Half | Saint Louis, MO | 2026-12-15 |
-| [Master Data Analyst](https://www.roberthalf.com/us/en/job/massillon-oh/master-data-analyst/03340-0013552195-usen) | Robert Half | Massillon, OH | 2026-12-15 |
-| [Finance Manager Ai Centered Vc Firm](https://www.roberthalf.com/us/en/job/palo-alto-ca/finance-manager-ai-centered-vc-firm/00412-0013545189-usen) | Robert Half | Palo Alto, CA | 2026-12-15 |
-| [iOS Developer/ Software Engineer](https://jobs.getcrg.com/jobs/16921) | CRG | Fort Mill, South Carolina | 2026-12-15 |
-| [Staff Android Engineer / Kotlin / Jetpack Compose](https://motionrecruitment.com/tech-jobs/chicago/direct-hire/staff-android-engineer-kotlin-jetpack-compose/896599) | Motion Recruitment | Chicago, Illinois | 2026-12-15 |
-| [Frontend Developer](https://jobs.compunnel.com/jobs/6297485) | Compunnel | Westlake, Texas, United States | 2026-12-15 |
-| [Software Developer .NET/PHP/WordPress](https://jobs.compunnel.com/jobs/6298198) | Compunnel | Columbus, Ohio, United States | 2026-12-15 |
-| [Java Full Stack Developer](https://jobs.compunnel.com/jobs/6317290) | Compunnel | Des Plaines, Illinois, United States | 2026-12-15 |
-| [Duck Creek Developer](https://jobs.compunnel.com/jobs/6339840) | Compunnel | Des Plaines, Illinois, United States | 2026-12-15 |
-| [ServiceNow Moveworks Developer](https://jobs.compunnel.com/jobs/6298586) | Compunnel | Burbank, California, United States | 2026-12-15 |
-| [Senior Machine Learning Engineer](https://jobs.compunnel.com/jobs/6298728) | Compunnel | Raleigh, North Carolina, United States | 2026-12-15 |
-| [.NET Developer](https://jobs.compunnel.com/jobs/6298601) | Compunnel | Southlake, Texas, United States | 2026-12-15 |
-| [SENIOR DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-database-engineer-arlington-virginia/) | Harnham | Arlington, Virginia | 2026-12-15 |
-| [AI Applications Implementation Engineer](https://scionstaffing.com/job/16319/ai-applications-implementation-engineer-casper-wyoming/) | Scion Staffing | Location: Casper, Wyoming | 2026-12-15 |
-| [Remote-Sr Data Engineer \| Databricks & PySpark](https://bhsg.com/jobs/job/ns-ded-ns_1797278717-remote-sr-data-engineer-databricks-pyspark-los-angeles-california/) | Beacon Hill | — | 2026-12-15 |
+| [Data Scientist III](http://www.kforce.com/Jobs/1696~WQG~2196758T1~99/) | Kforce | San Diego, CA | 2026-12-16 |
+| [Goldengate Cloud Engineer](http://www.kforce.com/Jobs/1696~AQG~2196609T1~99/) | Kforce | Westlake, TX | 2026-12-16 |
+| [Adobe Multi-Solution Developer](http://www.kforce.com/Jobs/1696~EQG~2196760T1~99/) | Kforce | Saint Louis, UT | 2026-12-16 |
+| [Software Development Engineer - Cellular](https://careers.teksystems.com/us/en/job/JP-006481034/Software-Development-Engineer-Cellular) | TEKsystems | Cupertino, California | 2026-12-16 |
+| [Software Engineer 3](https://careers.teksystems.com/us/en/job/JP-006482245/Software-Engineer-3) | TEKsystems | Irvine, California | 2026-12-16 |
+| [Software Engineer 3](https://careers.teksystems.com/us/en/job/JP-006481063/Software-Engineer-3) | TEKsystems | Irvine, California | 2026-12-16 |
+| [Data Engineer](https://careers.teksystems.com/us/en/job/JP-006481457/Data-Engineer) | TEKsystems | New Brighton, Minnesota | 2026-12-16 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/englewood-co/data-scientist/00610-0013543625-usen) | Robert Half | Englewood, CO | 2026-12-16 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/memphis-tn/data-engineer/03900-9504440540-usen) | Robert Half | Memphis, TN | 2026-12-16 |
+| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/memphis-tn/cyber-security-engineer/03900-9504440565-usen) | Robert Half | Memphis, TN | 2026-12-16 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/memphis-tn/cloud-engineer/03900-9504440548-usen) | Robert Half | Memphis, TN | 2026-12-16 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/buford-ga/data-engineer/00920-9504440672-usen) | Robert Half | Buford, GA | 2026-12-16 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/little-rock-ar/data-engineer/03900-9504440542-usen) | Robert Half | Little Rock, AR | 2026-12-16 |
+| [Syteline Developer](https://www.roberthalf.com/us/en/job/sandusky-oh/syteline-developer/03340-0013548471-usen) | Robert Half | Sandusky, OH | 2026-12-16 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/houston-tx/software-developer/04130-0013549053-usen) | Robert Half | Houston, TX | 2026-12-16 |
+| [Security Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/security-engineer/00320-0013425689-usen) | Robert Half | Los Angeles, CA | 2026-12-16 |
+| [Process Applications Engineer](https://jobs.cornerstonetechtalent.com/jb/Process-Applications-Engineer-Jobs-in-Raleigh-North-Carolina/14467042) | CornerStone TTS | Raleigh North Carolina | 2026-12-16 |
+| [Sr AI Architect (UNICORN STARTUP)](https://motionrecruitment.com/tech-jobs/chicago/direct-hire/sr-ai-architect-unicorn-startup/896672) | Motion Recruitment | Chicago, Illinois | 2026-12-16 |
+| [Databricks Engineer Big Data Engineer 2](https://jobs.compunnel.com/jobs/6305628) | Compunnel | Austin, Texas, United States | 2026-12-16 |
+| [ML Engineer Big Data Engineer 2](https://jobs.compunnel.com/jobs/6305617) | Compunnel | Austin, Texas, United States | 2026-12-16 |
+| [Senior Full Stack Developer React/Node.js](https://jobs.compunnel.com/jobs/6305721) | Compunnel | Florham Park, New Jersey, United States | 2026-12-16 |
+| [Senior Full Stack Developer React/Node.js](https://jobs.compunnel.com/jobs/6305722) | Compunnel | Florham Park, New Jersey, United States | 2026-12-16 |
+| [IOS Mobile Developer](https://jobs.compunnel.com/jobs/6306250) | Compunnel | Westlake, Texas, United States | 2026-12-16 |
+| [Snowflake ETL Developer](https://jobs.compunnel.com/jobs/6305728) | Compunnel | Richmond, Virginia, United States | 2026-12-16 |
+| [SENIOR DATA ANALYTICS MANAGER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-senior-data-analytics-manager-east-midlands/) | Harnham | East Midlands | 2026-12-16 |
+| [Senior .Net Developer](https://bhsg.com/jobs/job/t1484823-phi_1797344226-senior-net-developer-princeton-new-jersey/) | Beacon Hill | — | 2026-12-16 |
+| [AI/ML Engineer](https://bhsg.com/jobs/job/t1481756-phi_1797343934-ai-ml-engineer-king-of-prussia-pennsylvania/) | Beacon Hill | — | 2026-12-16 |
 <!-- JOBS:END -->
 
 ## How it works
