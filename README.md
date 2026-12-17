@@ -27,38 +27,21 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 20 new roles this update · 2524 tracked total · updated `2026-12-16T23:59:38+00:00`
+### 🆕 5 new roles this update · 2519 tracked total · updated `2026-12-17T05:15:32+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 11 |
-| Kforce | 4 |
-| Brooksource | 3 |
-| TEKsystems | 1 |
-| Motion Recruitment | 1 |
+| Compunnel | 3 |
+| Robert Half | 1 |
+| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Engineer](http://www.kforce.com/Jobs/1696~NRC~2196780T1~99/) | Kforce | New York, NY | 2026-12-16 |
-| [Data Architect](http://www.kforce.com/Jobs/1696~AQG~2196837T1~99/) | Kforce | Jersey City, NJ | 2026-12-16 |
-| [Senior AI/ML Data Engineer](http://www.kforce.com/Jobs/1696~WQG~2191035P1~99/) | Kforce | Frisco, TX | 2026-12-16 |
-| [Senior Principal Software Engineer](http://www.kforce.com/Jobs/1696~AQG~2175722P1~99/) | Kforce | New York, NY | 2026-12-16 |
-| [Full Stack Software Developer](https://careers.teksystems.com/us/en/job/JP-006483949/Full-Stack-Software-Developer) | TEKsystems | Cincinnati, Ohio | 2026-12-16 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/software-engineer/03930-9504441437-usen) | Robert Half | Nashville, TN | 2026-12-16 |
-| [Cybersecurity Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/cybersecurity-engineer/03930-9504441417-usen) | Robert Half | Nashville, TN | 2026-12-16 |
-| [Platform Engineer](https://www.roberthalf.com/us/en/job/glendale-ca/platform-engineer/00320-9504441606-usen) | Robert Half | Glendale, CA | 2026-12-16 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/jacksonville-fl/software-engineer/01120-9504441171-usen) | Robert Half | Jacksonville, FL | 2026-12-16 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/data-engineer/03930-9504441422-usen) | Robert Half | Nashville, TN | 2026-12-16 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/nashville-tn/data-analyst/03930-9504441429-usen) | Robert Half | Nashville, TN | 2026-12-16 |
-| [Ai Software Engineer](https://www.roberthalf.com/us/en/job/nashville-tn/ai-software-engineer/03930-9504441416-usen) | Robert Half | Nashville, TN | 2026-12-16 |
-| [Security Engineer](https://www.roberthalf.com/us/en/job/north-hollywood-ca/security-engineer/00320-9504441472-usen) | Robert Half | North Hollywood, CA | 2026-12-16 |
-| [Nnet Et Developer](https://www.roberthalf.com/us/en/job/nashville-tn/nnet-et-developer/03930-9504441440-usen) | Robert Half | Nashville, TN | 2026-12-16 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/data-engineer/00320-9504441548-usen) | Robert Half | Los Angeles, CA | 2026-12-16 |
-| [Ai Operations Engineer](https://www.roberthalf.com/us/en/job/austin-tx/ai-operations-engineer/04160-9504441604-usen) | Robert Half | Austin, TX | 2026-12-16 |
-| [Senior Software Engineer / Law Firm / Remote](https://motionrecruitment.com/tech-jobs/new-york/direct-hire/senior-software-engineer-law-firm-remote/896775) | Motion Recruitment | New York, New York | 2026-12-16 |
-| [Senior Data Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001ultxeak-senior-data-engineer-atlanta-georgia/) | Brooksource | Atlanta, Georgia | 2026-12-16 |
-| [Snowflake Data Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001taifeac-snowflake-data-engineer-washington-dc/) | Brooksource | Washington, DC | 2026-12-16 |
-| [Software Engineer – Enterprise Architecture](https://jobs.brooksource.com/jobs/job/a1wcv000001ugxvea0-software-engineer-enterprise-architecture-charlotte-north-carolina/) | Brooksource | Charlotte, North Carolina | 2026-12-16 |
+| [Platform Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/platform-engineer/00400-9504441680-usen) | Robert Half | Los Angeles, CA | 2026-12-17 |
+| [ML/AI Engineer](https://jobs.compunnel.com/jobs/6314446) | Compunnel | Raleigh, North Carolina, United States | 2026-12-17 |
+| [Full Stack Developer - Web](https://jobs.compunnel.com/jobs/6315400) | Compunnel | Spring, Texas, United States | 2026-12-17 |
+| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6411033) | Compunnel | Aliso Viejo, California, United States | 2026-12-17 |
+| [SENIOR DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-database-engineer-dallas-texas/) | Harnham | Dallas, Texas | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
