@@ -27,19 +27,26 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 2523 tracked total · updated `2026-12-17T12:42:53+00:00`
+### 🆕 9 new roles this update · 2528 tracked total · updated `2026-12-17T19:40:24+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| TEKsystems | 3 |
-| Harnham | 1 |
+| Robert Half | 6 |
+| Kforce | 1 |
+| Alldus | 1 |
+| Motion Recruitment | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [FHIR Java Developer](https://careers.teksystems.com/us/en/job/JP-006484015/FHIR-Java-Developer) | TEKsystems | Salt Lake City, Utah | 2026-12-17 |
-| [Research Engineer](https://careers.teksystems.com/us/en/job/JP-006483283/Research-Engineer) | TEKsystems | Menlo Park, California | 2026-12-17 |
-| [Sr. IAM Security (AI Engineer)](https://careers.teksystems.com/us/en/job/JP-006483341/Sr-IAM-Security-AI-Engineer) | TEKsystems | Draper, Utah | 2026-12-17 |
-| [SENIOR DATA ANALYTICS MANAGER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-senior-data-analytics-manager-leicester-leicestershire-4/) | Harnham | Leicester, Leicestershire | 2026-12-17 |
+| [AI Automation Engineer (Remote)](http://www.kforce.com/Jobs/1696~WQG~2196973T1~99/) | Kforce | Los Angeles, CA | 2026-12-17 |
+| [Sr Automation Developer](https://www.roberthalf.com/us/en/job/fairfield-nj/sr-automation-developer/02720-0013503901-usen) | Robert Half | Fairfield, NJ | 2026-12-17 |
+| [Servicenow Developer](https://www.roberthalf.com/us/en/job/miramar-fl/servicenow-developer/01000-9504441718-usen) | Robert Half | Miramar, FL | 2026-12-17 |
+| [Sfmc Email Developer](https://www.roberthalf.com/us/en/job/cottage-grove-mn/sfmc-email-developer/02310-0013554372-usen) | Robert Half | Cottage Grove, MN | 2026-12-17 |
+| [Data Analyst Fully Remote](https://www.roberthalf.com/us/en/job/albany-ny/data-analyst-fully-remote/00700-0013554950-usen) | Robert Half | Albany, NY | 2026-12-17 |
+| [Azure Platform Engineer](https://www.roberthalf.com/us/en/job/minneapolis-mn/azure-platform-engineer/02310-0013553789-usen) | Robert Half | Minneapolis, MN | 2026-12-17 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/bethany-ok/software-developer/03500-0013554615-usen) | Robert Half | Bethany, OK | 2026-12-17 |
+| [Founding Software Engineer New York New York](https://alldus.com/job/59146-founding-software-engineer-new-york-new-york/) | Alldus | New York, New York | 2026-12-17 |
+| [Staff Data Scientist (Remote EST)](https://motionrecruitment.com/tech-jobs/boston/direct-hire/staff-data-scientist-remote-est/896830) | Motion Recruitment | Boston, MA | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
