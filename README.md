@@ -27,21 +27,19 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 2519 tracked total · updated `2026-12-17T05:15:32+00:00`
+### 🆕 4 new roles this update · 2523 tracked total · updated `2026-12-17T12:42:53+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 3 |
-| Robert Half | 1 |
+| TEKsystems | 3 |
 | Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Platform Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/platform-engineer/00400-9504441680-usen) | Robert Half | Los Angeles, CA | 2026-12-17 |
-| [ML/AI Engineer](https://jobs.compunnel.com/jobs/6314446) | Compunnel | Raleigh, North Carolina, United States | 2026-12-17 |
-| [Full Stack Developer - Web](https://jobs.compunnel.com/jobs/6315400) | Compunnel | Spring, Texas, United States | 2026-12-17 |
-| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6411033) | Compunnel | Aliso Viejo, California, United States | 2026-12-17 |
-| [SENIOR DATABASE ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-database-engineer-dallas-texas/) | Harnham | Dallas, Texas | 2026-12-17 |
+| [FHIR Java Developer](https://careers.teksystems.com/us/en/job/JP-006484015/FHIR-Java-Developer) | TEKsystems | Salt Lake City, Utah | 2026-12-17 |
+| [Research Engineer](https://careers.teksystems.com/us/en/job/JP-006483283/Research-Engineer) | TEKsystems | Menlo Park, California | 2026-12-17 |
+| [Sr. IAM Security (AI Engineer)](https://careers.teksystems.com/us/en/job/JP-006483341/Sr-IAM-Security-AI-Engineer) | TEKsystems | Draper, Utah | 2026-12-17 |
+| [SENIOR DATA ANALYTICS MANAGER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-senior-data-analytics-manager-leicester-leicestershire-4/) | Harnham | Leicester, Leicestershire | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
