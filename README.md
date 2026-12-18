@@ -27,26 +27,30 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 2528 tracked total · updated `2026-12-17T19:40:24+00:00`
+### 🆕 10 new roles this update · 2535 tracked total · updated `2026-12-18T00:21:57+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 6 |
-| Kforce | 1 |
-| Alldus | 1 |
+| Kforce | 3 |
+| Compunnel | 2 |
+| TEKsystems | 1 |
+| Robert Half | 1 |
+| CornerStone TTS | 1 |
 | Motion Recruitment | 1 |
+| Brooksource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI Automation Engineer (Remote)](http://www.kforce.com/Jobs/1696~WQG~2196973T1~99/) | Kforce | Los Angeles, CA | 2026-12-17 |
-| [Sr Automation Developer](https://www.roberthalf.com/us/en/job/fairfield-nj/sr-automation-developer/02720-0013503901-usen) | Robert Half | Fairfield, NJ | 2026-12-17 |
-| [Servicenow Developer](https://www.roberthalf.com/us/en/job/miramar-fl/servicenow-developer/01000-9504441718-usen) | Robert Half | Miramar, FL | 2026-12-17 |
-| [Sfmc Email Developer](https://www.roberthalf.com/us/en/job/cottage-grove-mn/sfmc-email-developer/02310-0013554372-usen) | Robert Half | Cottage Grove, MN | 2026-12-17 |
-| [Data Analyst Fully Remote](https://www.roberthalf.com/us/en/job/albany-ny/data-analyst-fully-remote/00700-0013554950-usen) | Robert Half | Albany, NY | 2026-12-17 |
-| [Azure Platform Engineer](https://www.roberthalf.com/us/en/job/minneapolis-mn/azure-platform-engineer/02310-0013553789-usen) | Robert Half | Minneapolis, MN | 2026-12-17 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/bethany-ok/software-developer/03500-0013554615-usen) | Robert Half | Bethany, OK | 2026-12-17 |
-| [Founding Software Engineer New York New York](https://alldus.com/job/59146-founding-software-engineer-new-york-new-york/) | Alldus | New York, New York | 2026-12-17 |
-| [Staff Data Scientist (Remote EST)](https://motionrecruitment.com/tech-jobs/boston/direct-hire/staff-data-scientist-remote-est/896830) | Motion Recruitment | Boston, MA | 2026-12-17 |
+| [Guidewire PC Data Analyst](http://www.kforce.com/Jobs/1696~EQG~2197018T1~99/) | Kforce | New York, NY | 2026-12-18 |
+| [SQL & Power BI Programmer](http://www.kforce.com/Jobs/1696~AQG~2196997T1~99/) | Kforce | New York, NY | 2026-12-18 |
+| [Forward Deployed Engineering - Financial Firm](http://www.kforce.com/Jobs/1696~AQG~2197035P1~99/) | Kforce | New York, NY | 2026-12-18 |
+| [Devops & Cloud Engineer](https://careers.teksystems.com/us/en/job/JP-006486404/Devops-Cloud-Engineer) | TEKsystems | Cupertino, California | 2026-12-18 |
+| [C Sr Software Engineer](https://www.roberthalf.com/us/en/job/lindon-ut/c-sr-software-engineer/04820-0013552647-usen) | Robert Half | Lindon, UT | 2026-12-18 |
+| [Senior Java Developer](https://jobs.cornerstonetechtalent.com/jb/Senior-Java-Developer-Jobs-in-Austin-Texas/14473719) | CornerStone TTS | Austin Texas | 2026-12-18 |
+| [Senior Python Developer](https://motionrecruitment.com/tech-jobs/jersey-city/contract/senior-python-developer/896813) | Motion Recruitment | Jersey City, New Jersey | 2026-12-18 |
+| [Principal Data Platform Engineer AI/Data Platform](https://jobs.compunnel.com/jobs/6338841) | Compunnel | Jersey City, New Jersey, United States | 2026-12-18 |
+| [Cybersecurity Engineer](https://jobs.compunnel.com/jobs/6341988) | Compunnel | Covington, Kentucky, United States | 2026-12-18 |
+| [Jr. DevOps Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001vslpeag-jr-devops-engineer-grand-rapids-michigan/) | Brooksource | Grand Rapids, Michigan | 2026-12-18 |
 <!-- JOBS:END -->
 
 ## How it works
