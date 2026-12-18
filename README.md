@@ -27,30 +27,17 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 10 new roles this update · 2535 tracked total · updated `2026-12-18T00:21:57+00:00`
+### 🆕 2 new roles this update · 2530 tracked total · updated `2026-12-18T09:21:53+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Kforce | 3 |
-| Compunnel | 2 |
 | TEKsystems | 1 |
-| Robert Half | 1 |
-| CornerStone TTS | 1 |
-| Motion Recruitment | 1 |
-| Brooksource | 1 |
+| Goodwin Recruiting | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Guidewire PC Data Analyst](http://www.kforce.com/Jobs/1696~EQG~2197018T1~99/) | Kforce | New York, NY | 2026-12-18 |
-| [SQL & Power BI Programmer](http://www.kforce.com/Jobs/1696~AQG~2196997T1~99/) | Kforce | New York, NY | 2026-12-18 |
-| [Forward Deployed Engineering - Financial Firm](http://www.kforce.com/Jobs/1696~AQG~2197035P1~99/) | Kforce | New York, NY | 2026-12-18 |
-| [Devops & Cloud Engineer](https://careers.teksystems.com/us/en/job/JP-006486404/Devops-Cloud-Engineer) | TEKsystems | Cupertino, California | 2026-12-18 |
-| [C Sr Software Engineer](https://www.roberthalf.com/us/en/job/lindon-ut/c-sr-software-engineer/04820-0013552647-usen) | Robert Half | Lindon, UT | 2026-12-18 |
-| [Senior Java Developer](https://jobs.cornerstonetechtalent.com/jb/Senior-Java-Developer-Jobs-in-Austin-Texas/14473719) | CornerStone TTS | Austin Texas | 2026-12-18 |
-| [Senior Python Developer](https://motionrecruitment.com/tech-jobs/jersey-city/contract/senior-python-developer/896813) | Motion Recruitment | Jersey City, New Jersey | 2026-12-18 |
-| [Principal Data Platform Engineer AI/Data Platform](https://jobs.compunnel.com/jobs/6338841) | Compunnel | Jersey City, New Jersey, United States | 2026-12-18 |
-| [Cybersecurity Engineer](https://jobs.compunnel.com/jobs/6341988) | Compunnel | Covington, Kentucky, United States | 2026-12-18 |
-| [Jr. DevOps Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001vslpeag-jr-devops-engineer-grand-rapids-michigan/) | Brooksource | Grand Rapids, Michigan | 2026-12-18 |
+| [.Net Full Stack Architect](https://careers.teksystems.com/us/en/job/JP-006486538/Net-Full-Stack-Architect) | TEKsystems | San Francisco, California | 2026-12-18 |
+| [Staff Data Engineer](https://www.goodwinrecruiting.com/job/a0wr7000003lva9mag-staff-data-engineer-atlanta-georgia) | Goodwin Recruiting | — | 2026-12-18 |
 <!-- JOBS:END -->
 
 ## How it works
