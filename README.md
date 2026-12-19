@@ -27,26 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 7 new roles this update · 2524 tracked total · updated `2026-12-19T04:34:17+00:00`
+### 🆕 1 new roles this update · 2525 tracked total · updated `2026-12-19T11:44:57+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 2 |
-| Kforce | 1 |
-| TEKsystems | 1 |
-| CornerStone TTS | 1 |
-| Goodwin Recruiting | 1 |
-| Nesco Resource | 1 |
+| Brooksource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Scientist - Predictive Analytics](http://www.kforce.com/Jobs/1696~EQG~2197148T1~99/) | Kforce | Palm Beach Gardens, FL | 2026-12-19 |
-| [Lead AI Content Engineer](https://careers.teksystems.com/us/en/job/JP-006480780/Lead-AI-Content-Engineer) | TEKsystems | Alpharetta, Georgia | 2026-12-19 |
-| [Aiml Engineer](https://www.roberthalf.com/us/en/job/phoenix-az/aiml-engineer/00210-9504442736-usen) | Robert Half | Phoenix, AZ | 2026-12-19 |
-| [Devops Engineer](https://www.roberthalf.com/us/en/job/phoenix-az/devops-engineer/00210-9504442738-usen) | Robert Half | Phoenix, AZ | 2026-12-19 |
-| [Senior .Net Developer](https://jobs.cornerstonetechtalent.com/jb/Senior-Net-Developer-Jobs-in-Fort-Worth-Texas/14475873) | CornerStone TTS | Fort Worth Texas | 2026-12-19 |
-| [AI Engineer](https://www.goodwinrecruiting.com/job/a0wr7000003lagtma0-ai-engineer-san-bruno-california) | Goodwin Recruiting | — | 2026-12-19 |
-| [Fulfillment Associate - 1st Shift](https://www.nescoresource.com/job-details/fulfillment-associate-1st-shift-in-jobs-1839363) | Nesco Resource | Phoenix, AZ | 2026-12-19 |
+| [Technical Lead – Cloud Data Engineering](https://jobs.brooksource.com/jobs/job/a1wcv000001res1eac-technical-lead-cloud-data-engineering-washington-dc/) | Brooksource | Washington, DC | 2026-12-19 |
 <!-- JOBS:END -->
 
 ## How it works
