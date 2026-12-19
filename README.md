@@ -27,15 +27,19 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2525 tracked total · updated `2026-12-19T11:44:57+00:00`
+### 🆕 5 new roles this update · 2530 tracked total · updated `2026-12-19T16:49:45+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Brooksource | 1 |
+| Agility Connect | 5 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Technical Lead – Cloud Data Engineering](https://jobs.brooksource.com/jobs/job/a1wcv000001res1eac-technical-lead-cloud-data-engineering-washington-dc/) | Brooksource | Washington, DC | 2026-12-19 |
+| [Full Stack Developer](https://agilityconnect.io/jobs/8726) | Agility Connect | Charlotte, NC | 2026-12-19 |
+| [Full Stack Software Engineer](https://agilityconnect.io/jobs/8724) | Agility Connect | Columbus, OH | 2026-12-19 |
+| [Platform Engineer](https://agilityconnect.io/jobs/8722) | Agility Connect | OH | 2026-12-19 |
+| [Agentic Commerce Data Analyst](https://agilityconnect.io/jobs/8727) | Agility Connect | Cincinnati, OH | 2026-12-19 |
+| [Backend Engineer, Apex - Scan & Pay](https://agilityconnect.io/jobs/8723) | Agility Connect | Cincinnati, OH | 2026-12-19 |
 <!-- JOBS:END -->
 
 ## How it works
