@@ -27,7 +27,7 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **2468** roles open total · updated `2026-12-20T17:05:07+00:00`
+### 🟢 No new roles this update · **2468** roles open total · updated `2026-12-20T21:19:50+00:00`
 
 Nothing new since the last run — [browse all 2468 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
