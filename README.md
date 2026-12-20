@@ -27,15 +27,9 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2468 tracked total · updated `2026-12-20T11:53:39+00:00`
+### 🟢 No new roles this update · **2468** roles open total · updated `2026-12-20T17:05:07+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Mondo | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Lead Full Stack Engineer, Enterprise AI Platform](https://mondo.com/jobs/job/lead-full-stack-engineer-enterprise-ai-platform-new-york-ny-10001-33187528/af2116b8-be6d-11f1-ab76-02420a6c7775) | Mondo | New York, NY, 10001 | 2026-12-20 |
+Nothing new since the last run — [browse all 2468 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
 
 ## How it works
