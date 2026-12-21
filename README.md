@@ -27,16 +27,29 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 2414 tracked total · updated `2026-12-21T04:50:18+00:00`
+### 🆕 12 new roles this update · 2426 tracked total · updated `2026-12-21T14:41:21+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 2 |
+| Motion Recruitment | 6 |
+| Compunnel | 4 |
+| Kforce | 1 |
+| Robert Half | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Full Stack Web Developer](https://jobs.compunnel.com/jobs/6358084) | Compunnel | Spring, Texas, United States | 2026-12-21 |
-| [IT Developer](https://jobs.compunnel.com/jobs/6357487) | Compunnel | Plain Dealing, Louisiana, United States | 2026-12-21 |
+| [Lead Software Engineer - Investment Platforms](http://www.kforce.com/Jobs/1696~AQG~2180206P1~99/) | Kforce | New York, NY | 2026-12-21 |
+| [Director Ai Data](https://www.roberthalf.com/us/en/job/edina-mn/director-ai-data/02310-0013552803-usen) | Robert Half | Edina, MN | 2026-12-21 |
+| [Data Engineer - Cambridge, MA](https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/data-engineer-cambridge-ma/896980) | Motion Recruitment | Cambridge, MA | 2026-12-21 |
+| [Full Stack Software Engineer (Python) - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/full-stack-software-engineer-python-boston-ma/896979) | Motion Recruitment | Boston, MA | 2026-12-21 |
+| [Backend Engineer (Python) - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/backend-engineer-python-boston-ma/896976) | Motion Recruitment | Boston, MA | 2026-12-21 |
+| [Network Security Engineer - Boston](https://motionrecruitment.com/tech-jobs/boston/direct-hire/network-security-engineer-boston/896970) | Motion Recruitment | Boston, MA | 2026-12-21 |
+| [Senior Offensive Security Engineer](https://motionrecruitment.com/tech-jobs/waltham/direct-hire/senior-offensive-security-engineer/896967) | Motion Recruitment | Waltham, MA | 2026-12-21 |
+| [Application Security Engineer - Somerville, MA](https://motionrecruitment.com/tech-jobs/somerville/direct-hire/application-security-engineer-somerville-ma/896966) | Motion Recruitment | Somerville, MA | 2026-12-21 |
+| [Senior Cloud Engineer](https://jobs.compunnel.com/jobs/6305698) | Compunnel | Hollywood, Florida, United States | 2026-12-21 |
+| [Automotive Digital Key & Vehicle Access Software Engineer](https://jobs.compunnel.com/jobs/6358589) | Compunnel | Mountain View, California, United States | 2026-12-21 |
+| [Senior EHR Instructional Designer and eLearning Developer](https://jobs.compunnel.com/jobs/6357878) | Compunnel | Oklahoma City, Oklahoma, United States | 2026-12-21 |
+| [DevOps Engineer](https://jobs.compunnel.com/jobs/6358607) | Compunnel | Lewisville, Texas, United States | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works
