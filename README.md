@@ -27,9 +27,16 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **2468** roles open total · updated `2026-12-20T21:19:50+00:00`
+### 🆕 2 new roles this update · 2414 tracked total · updated `2026-12-21T04:50:18+00:00`
 
-Nothing new since the last run — [browse all 2468 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
+| Firm | New roles |
+| --- | ---: |
+| Compunnel | 2 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Full Stack Web Developer](https://jobs.compunnel.com/jobs/6358084) | Compunnel | Spring, Texas, United States | 2026-12-21 |
+| [IT Developer](https://jobs.compunnel.com/jobs/6357487) | Compunnel | Plain Dealing, Louisiana, United States | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works
