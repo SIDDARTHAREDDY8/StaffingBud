@@ -27,29 +27,26 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 12 new roles this update · 2426 tracked total · updated `2026-12-21T14:41:21+00:00`
+### 🆕 8 new roles this update · 2434 tracked total · updated `2026-12-21T22:30:31+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Motion Recruitment | 6 |
-| Compunnel | 4 |
-| Kforce | 1 |
-| Robert Half | 1 |
+| Kforce | 3 |
+| Robert Half | 2 |
+| Motion Recruitment | 1 |
+| Compunnel | 1 |
+| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Lead Software Engineer - Investment Platforms](http://www.kforce.com/Jobs/1696~AQG~2180206P1~99/) | Kforce | New York, NY | 2026-12-21 |
-| [Director Ai Data](https://www.roberthalf.com/us/en/job/edina-mn/director-ai-data/02310-0013552803-usen) | Robert Half | Edina, MN | 2026-12-21 |
-| [Data Engineer - Cambridge, MA](https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/data-engineer-cambridge-ma/896980) | Motion Recruitment | Cambridge, MA | 2026-12-21 |
-| [Full Stack Software Engineer (Python) - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/full-stack-software-engineer-python-boston-ma/896979) | Motion Recruitment | Boston, MA | 2026-12-21 |
-| [Backend Engineer (Python) - Boston, MA](https://motionrecruitment.com/tech-jobs/boston/direct-hire/backend-engineer-python-boston-ma/896976) | Motion Recruitment | Boston, MA | 2026-12-21 |
-| [Network Security Engineer - Boston](https://motionrecruitment.com/tech-jobs/boston/direct-hire/network-security-engineer-boston/896970) | Motion Recruitment | Boston, MA | 2026-12-21 |
-| [Senior Offensive Security Engineer](https://motionrecruitment.com/tech-jobs/waltham/direct-hire/senior-offensive-security-engineer/896967) | Motion Recruitment | Waltham, MA | 2026-12-21 |
-| [Application Security Engineer - Somerville, MA](https://motionrecruitment.com/tech-jobs/somerville/direct-hire/application-security-engineer-somerville-ma/896966) | Motion Recruitment | Somerville, MA | 2026-12-21 |
-| [Senior Cloud Engineer](https://jobs.compunnel.com/jobs/6305698) | Compunnel | Hollywood, Florida, United States | 2026-12-21 |
-| [Automotive Digital Key & Vehicle Access Software Engineer](https://jobs.compunnel.com/jobs/6358589) | Compunnel | Mountain View, California, United States | 2026-12-21 |
-| [Senior EHR Instructional Designer and eLearning Developer](https://jobs.compunnel.com/jobs/6357878) | Compunnel | Oklahoma City, Oklahoma, United States | 2026-12-21 |
-| [DevOps Engineer](https://jobs.compunnel.com/jobs/6358607) | Compunnel | Lewisville, Texas, United States | 2026-12-21 |
+| [Data Analyst](http://www.kforce.com/Jobs/1696~AQG~2197249T1~99/) | Kforce | Westlake, TX | 2026-12-21 |
+| [Data Engineer - Predictive Analytics](http://www.kforce.com/Jobs/1696~EQG~2197163T1~99/) | Kforce | Palm Beach Gardens, FL | 2026-12-21 |
+| [Data Scientist III](http://www.kforce.com/Jobs/1696~WQG~2197253T1~99/) | Kforce | Mountain View, CA | 2026-12-21 |
+| [Full Stack Developer](https://www.roberthalf.com/us/en/job/phoenix-az/full-stack-developer/00210-9504442746-usen) | Robert Half | Phoenix, AZ | 2026-12-21 |
+| [Cybersecurity Engineer](https://www.roberthalf.com/us/en/job/phoenix-az/cybersecurity-engineer/00210-9504442749-usen) | Robert Half | Phoenix, AZ | 2026-12-21 |
+| [Senior Full Stack Software Engineer - Billerica, MA](https://motionrecruitment.com/tech-jobs/billerica/direct-hire/senior-full-stack-software-engineer-billerica-ma/897048) | Motion Recruitment | Billerica, MA | 2026-12-21 |
+| [Full Stack Engineer](https://jobs.compunnel.com/jobs/6358682) | Compunnel | Durham, North Carolina, United States | 2026-12-21 |
+| [PRICING DATA SCIENTIST](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-pricing-data-scientist-reading-berkshire/) | Harnham | Reading, Berkshire | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works
