@@ -27,29 +27,22 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 10 new roles this update · 2371 tracked total · updated `2026-12-22T06:03:39+00:00`
+### 🆕 5 new roles this update · 2376 tracked total · updated `2026-12-22T13:54:58+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 4 |
-| Motion Recruitment | 2 |
-| Kforce | 1 |
-| Talent Groups | 1 |
-| CRG | 1 |
-| Beacon Hill | 1 |
+| Agility Connect | 2 |
+| Alldus | 1 |
+| Compunnel | 1 |
+| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI Automation Engineer (Remote)(Hyderabad)](http://www.kforce.com/Jobs/1696~WQG~2197222T1~99/) | Kforce | Los Angeles, CA | 2026-12-22 |
-| [Senior Full Stack Developer](https://www.talentgroups.com/job-details/senior-full-stack-developer-in-full-stack-development-jobs-1841041) | Talent Groups | — | 2026-12-22 |
-| [MuleSoft RTF & AKS Infrastructure Engineer](https://jobs.getcrg.com/jobs/16945) | CRG | Salisbury, North Carolina | 2026-12-22 |
-| [Senior Firmware Engineer](https://motionrecruitment.com/tech-jobs/metheun/direct-hire/senior-firmware-engineer/896405) | Motion Recruitment | Metheun, Massachusetts | 2026-12-22 |
-| [Staff Software Engineer (Python, Agentic AI, Robotics) - Billerica, MA](https://motionrecruitment.com/tech-jobs/billerica/direct-hire/staff-software-engineer-python-agentic-ai-robotics-billerica-ma/897050) | Motion Recruitment | Billerica, MA | 2026-12-22 |
-| [Lead ServiceNow Developer](https://jobs.compunnel.com/jobs/6365236) | Compunnel | San Diego, California, United States | 2026-12-22 |
-| [Android Developer](https://jobs.compunnel.com/jobs/6366524) | Compunnel | Columbus, Ohio, United States | 2026-12-22 |
-| [Mainframe Developer](https://jobs.compunnel.com/jobs/6363885) | Compunnel | Chicago, Illinois, United States | 2026-12-22 |
-| [Microsoft Fabric Senior Developer](https://jobs.compunnel.com/jobs/6365263) | Compunnel | Chicago, Illinois, United States | 2026-12-22 |
-| [Network Infrastructure Engineer II](https://bhsg.com/jobs/job/mke1483456jr_1797893724-network-infrastructure-engineer-ii-milwaukee-wisconsin/) | Beacon Hill | — | 2026-12-22 |
+| [Servicenow Developer Nsapoly Maryland](https://alldus.com/job/59288-servicenow-developer-nsapoly-maryland/) | Alldus | Maryland | 2026-12-22 |
+| [Full Stack Data Engineering Developer](https://jobs.compunnel.com/jobs/5910947) | Compunnel | Dallas, Texas, United States | 2026-12-22 |
+| [Firmware Engineer 4](https://agilityconnect.io/jobs/8731) | Agility Connect | Redmond, WA | 2026-12-22 |
+| [Full Stack Developer](https://agilityconnect.io/jobs/8730) | Agility Connect | Charlotte, NC | 2026-12-22 |
+| [FORWARD DEPLOYED ENGINEER, AI PLATFORM](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-forward-deployed-engineer-ai-platform-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-22 |
 <!-- JOBS:END -->
 
 ## How it works
