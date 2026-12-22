@@ -27,22 +27,30 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 2376 tracked total · updated `2026-12-22T13:54:58+00:00`
+### 🆕 10 new roles this update · 2383 tracked total · updated `2026-12-22T20:46:31+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 2 |
+| Kforce | 3 |
+| TEKsystems | 2 |
+| Robert Half | 1 |
 | Alldus | 1 |
-| Compunnel | 1 |
-| Harnham | 1 |
+| Talent Groups | 1 |
+| CRG | 1 |
+| Beacon Hill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Servicenow Developer Nsapoly Maryland](https://alldus.com/job/59288-servicenow-developer-nsapoly-maryland/) | Alldus | Maryland | 2026-12-22 |
-| [Full Stack Data Engineering Developer](https://jobs.compunnel.com/jobs/5910947) | Compunnel | Dallas, Texas, United States | 2026-12-22 |
-| [Firmware Engineer 4](https://agilityconnect.io/jobs/8731) | Agility Connect | Redmond, WA | 2026-12-22 |
-| [Full Stack Developer](https://agilityconnect.io/jobs/8730) | Agility Connect | Charlotte, NC | 2026-12-22 |
-| [FORWARD DEPLOYED ENGINEER, AI PLATFORM](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-forward-deployed-engineer-ai-platform-san-francisco-california/) | Harnham | San Francisco, California | 2026-12-22 |
+| [Power BI Report Developer](http://www.kforce.com/Jobs/1696~EQG~2197333T1~99/) | Kforce | Saint Louis, MO | 2026-12-22 |
+| [Full Stack .NET/React Engineer (Remote)](http://www.kforce.com/Jobs/1696~WQG~2197316T1~99/) | Kforce | Birmingham, AL | 2026-12-22 |
+| [Sr. Embedded System Software Engineer (C++)](http://www.kforce.com/Jobs/1696~WQG~2197306P1~99/) | Kforce | Orem, UT | 2026-12-22 |
+| [Mid- Senior ServiceNow Developer](https://careers.teksystems.com/us/en/job/JP-006493050/Mid-Senior-ServiceNow-Developer) | TEKsystems | Fort Meade, Maryland | 2026-12-22 |
+| [Data Engineer](https://careers.teksystems.com/us/en/job/JP-006492233/Data-Engineer) | TEKsystems | Boston, Massachusetts | 2026-12-22 |
+| [Sr Site Reliability Engineer](https://www.roberthalf.com/us/en/job/clearfield-ut/sr-site-reliability-engineer/04820-0013553675-usen) | Robert Half | Clearfield, UT | 2026-12-22 |
+| [Servicenow Bcm Configuration Developer Flemish Brabant Province](https://alldus.com/job/60241-servicenow-bcm-configuration-developer-flemish-brabant-province/) | Alldus | Flemish Brabant Province | 2026-12-22 |
+| [Forward-Deployed AI Engineer](https://www.talentgroups.com/job-details/forward-deployed-ai-engineer-in-artificial-intelligence-and-machine-learning-jobs-1841703) | Talent Groups | Warwick, RI | 2026-12-22 |
+| [Manager of Embedded Software Engineering](https://jobs.getcrg.com/jobs/16948) | CRG | Wauwatosa, Wisconsin | 2026-12-22 |
+| [Power BI Developer](https://bhsg.com/jobs/job/1485510-klr_1797966555-power-bi-developer-indianapolis-indiana/) | Beacon Hill | — | 2026-12-22 |
 <!-- JOBS:END -->
 
 ## How it works
