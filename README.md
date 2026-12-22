@@ -27,26 +27,29 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 2434 tracked total · updated `2026-12-21T22:30:31+00:00`
+### 🆕 10 new roles this update · 2371 tracked total · updated `2026-12-22T06:03:39+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Kforce | 3 |
-| Robert Half | 2 |
-| Motion Recruitment | 1 |
-| Compunnel | 1 |
-| Harnham | 1 |
+| Compunnel | 4 |
+| Motion Recruitment | 2 |
+| Kforce | 1 |
+| Talent Groups | 1 |
+| CRG | 1 |
+| Beacon Hill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Analyst](http://www.kforce.com/Jobs/1696~AQG~2197249T1~99/) | Kforce | Westlake, TX | 2026-12-21 |
-| [Data Engineer - Predictive Analytics](http://www.kforce.com/Jobs/1696~EQG~2197163T1~99/) | Kforce | Palm Beach Gardens, FL | 2026-12-21 |
-| [Data Scientist III](http://www.kforce.com/Jobs/1696~WQG~2197253T1~99/) | Kforce | Mountain View, CA | 2026-12-21 |
-| [Full Stack Developer](https://www.roberthalf.com/us/en/job/phoenix-az/full-stack-developer/00210-9504442746-usen) | Robert Half | Phoenix, AZ | 2026-12-21 |
-| [Cybersecurity Engineer](https://www.roberthalf.com/us/en/job/phoenix-az/cybersecurity-engineer/00210-9504442749-usen) | Robert Half | Phoenix, AZ | 2026-12-21 |
-| [Senior Full Stack Software Engineer - Billerica, MA](https://motionrecruitment.com/tech-jobs/billerica/direct-hire/senior-full-stack-software-engineer-billerica-ma/897048) | Motion Recruitment | Billerica, MA | 2026-12-21 |
-| [Full Stack Engineer](https://jobs.compunnel.com/jobs/6358682) | Compunnel | Durham, North Carolina, United States | 2026-12-21 |
-| [PRICING DATA SCIENTIST](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-pricing-data-scientist-reading-berkshire/) | Harnham | Reading, Berkshire | 2026-12-21 |
+| [AI Automation Engineer (Remote)(Hyderabad)](http://www.kforce.com/Jobs/1696~WQG~2197222T1~99/) | Kforce | Los Angeles, CA | 2026-12-22 |
+| [Senior Full Stack Developer](https://www.talentgroups.com/job-details/senior-full-stack-developer-in-full-stack-development-jobs-1841041) | Talent Groups | — | 2026-12-22 |
+| [MuleSoft RTF & AKS Infrastructure Engineer](https://jobs.getcrg.com/jobs/16945) | CRG | Salisbury, North Carolina | 2026-12-22 |
+| [Senior Firmware Engineer](https://motionrecruitment.com/tech-jobs/metheun/direct-hire/senior-firmware-engineer/896405) | Motion Recruitment | Metheun, Massachusetts | 2026-12-22 |
+| [Staff Software Engineer (Python, Agentic AI, Robotics) - Billerica, MA](https://motionrecruitment.com/tech-jobs/billerica/direct-hire/staff-software-engineer-python-agentic-ai-robotics-billerica-ma/897050) | Motion Recruitment | Billerica, MA | 2026-12-22 |
+| [Lead ServiceNow Developer](https://jobs.compunnel.com/jobs/6365236) | Compunnel | San Diego, California, United States | 2026-12-22 |
+| [Android Developer](https://jobs.compunnel.com/jobs/6366524) | Compunnel | Columbus, Ohio, United States | 2026-12-22 |
+| [Mainframe Developer](https://jobs.compunnel.com/jobs/6363885) | Compunnel | Chicago, Illinois, United States | 2026-12-22 |
+| [Microsoft Fabric Senior Developer](https://jobs.compunnel.com/jobs/6365263) | Compunnel | Chicago, Illinois, United States | 2026-12-22 |
+| [Network Infrastructure Engineer II](https://bhsg.com/jobs/job/mke1483456jr_1797893724-network-infrastructure-engineer-ii-milwaukee-wisconsin/) | Beacon Hill | — | 2026-12-22 |
 <!-- JOBS:END -->
 
 ## How it works
