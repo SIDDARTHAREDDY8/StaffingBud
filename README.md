@@ -27,15 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2319 tracked total · updated `2026-12-23T01:11:50+00:00`
+### 🆕 1 new roles this update · 2320 tracked total · updated `2026-12-23T09:49:02+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 1 |
+| Robert Half | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Product SpecialistData Engineering](https://jobs.compunnel.com/jobs/6376972) | Compunnel | Columbus, Ohio, United States | 2026-12-23 |
+| [Platform Software Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/platform-software-engineer/00320-0013513826-usen) | Robert Half | Los Angeles, CA | 2026-12-23 |
 <!-- JOBS:END -->
 
 ## How it works
