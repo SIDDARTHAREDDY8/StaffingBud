@@ -27,15 +27,38 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2320 tracked total · updated `2026-12-23T09:49:02+00:00`
+### 🆕 19 new roles this update · 2335 tracked total · updated `2026-12-23T18:52:37+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
+| Robert Half | 11 |
+| Kforce | 3 |
+| Agility Connect | 2 |
+| TEKsystems | 1 |
+| Vernovis | 1 |
+| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Platform Software Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/platform-software-engineer/00320-0013513826-usen) | Robert Half | Los Angeles, CA | 2026-12-23 |
+| [Machine Learning / Data Scientist](http://www.kforce.com/Jobs/1696~AQG~2197376T1~99/) | Kforce | Long Island City, NY | 2026-12-23 |
+| [Software Engineer](http://www.kforce.com/Jobs/1696~EQG~2190213T1~99/) | Kforce | New York, NY | 2026-12-23 |
+| [AI Platform Engineer](http://www.kforce.com/Jobs/1696~WQG~2196235T1~99/) | Kforce | Irving, TX | 2026-12-23 |
+| [Data Scientist](https://careers.teksystems.com/us/en/job/JP-006492654/Data-Scientist) | TEKsystems | Cupertino, California | 2026-12-23 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/sr-software-engineer/00320-0013516451-usen) | Robert Half | Los Angeles, CA | 2026-12-23 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/mckinney-tx/software-engineer/04010-0013549908-usen) | Robert Half | Mckinney, TX | 2026-12-23 |
+| [Sr Mlops Engineer](https://www.roberthalf.com/us/en/job/king-prussia-pa/sr-mlops-engineer/03720-0013513388-usen) | Robert Half | King of Prussia, PA | 2026-12-23 |
+| [Snowflake Data Engineer](https://www.roberthalf.com/us/en/job/radnor-pa/snowflake-data-engineer/03720-0013512453-usen) | Robert Half | Radnor, PA | 2026-12-23 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/independence-oh/software-engineer/03340-0013555672-usen) | Robert Half | Independence, OH | 2026-12-23 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/exton-pa/sr-software-engineer/03720-0013429499-usen) | Robert Half | Exton, PA | 2026-12-23 |
+| [Devops Engineer](https://www.roberthalf.com/us/en/job/minneapolis-mn/devops-engineer/02310-0013555265-usen) | Robert Half | Minneapolis, MN | 2026-12-23 |
+| [Sr It Security Engineer](https://www.roberthalf.com/us/en/job/bensalem-pa/sr-it-security-engineer/03720-0013379975-usen) | Robert Half | Bensalem, PA | 2026-12-23 |
+| [Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/conshohocken-pa/artificial-intelligence-ai-engineer/03710-0013536902-usen) | Robert Half | Conshohocken, PA | 2026-12-23 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/princeton-nj/data-engineer/02720-0013509699-usen) | Robert Half | Princeton, NJ | 2026-12-23 |
+| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/albuquerque-nm/cyber-security-engineer/02800-0013558065-usen) | Robert Half | Albuquerque, NM | 2026-12-23 |
+| [Junior Analytics Engineer](https://agilityconnect.io/jobs/8733) | Agility Connect | Columbus, OH | 2026-12-23 |
+| [Software Engineer](https://agilityconnect.io/jobs/8732) | Agility Connect | Columbus, Ohio | 2026-12-23 |
+| [Data Engineer](https://vernovis.com/blog/jobs/12395/) | Vernovis | Cincinnati, | 2026-12-23 |
+| [AI ENGINEER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-ai-engineer-birmingham-west-midlands/) | Harnham | Birmingham, West Midlands | 2026-12-23 |
 <!-- JOBS:END -->
 
 ## How it works
