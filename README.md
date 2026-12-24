@@ -27,23 +27,19 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 2334 tracked total · updated `2026-12-24T01:17:36+00:00`
+### 🆕 3 new roles this update · 2337 tracked total · updated `2026-12-24T10:01:22+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Kforce | 1 |
-| Alldus | 1 |
-| Compunnel | 1 |
-| Brooksource | 1 |
-| Nesco Resource | 1 |
+| Robert Half | 1 |
+| Motion Recruitment | 1 |
+| Beacon Hill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI Solutions Architect](http://www.kforce.com/Jobs/1696~EQG~2197051T1~99/) | Kforce | Scottsdale, AZ | 2026-12-24 |
-| [Staff Backend Engineer Dover Delaware](https://alldus.com/job/59225-staff-backend-engineer-dover-delaware/) | Alldus | Dover, Delaware | 2026-12-24 |
-| [Data Engineer](https://jobs.compunnel.com/jobs/6385466) | Compunnel | Houston, Texas, United States | 2026-12-24 |
-| [Software Engineer](https://jobs.brooksource.com/jobs/job/a1wcv000001vpwveac-software-engineer-san-diego-california/) | Brooksource | San Diego, California | 2026-12-24 |
-| [Fulfillment Associate - 1st Shift](https://www.nescoresource.com/job-details/fulfillment-associate-1st-shift-in-jobs-1843397) | Nesco Resource | Phoenix, AZ | 2026-12-24 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013546897-usen) | Robert Half | St. Paul, MN | 2026-12-24 |
+| [Sr Software Engineer - .Net, Golang](https://motionrecruitment.com/tech-jobs/irving/contract/sr-software-engineer-dot-net-golang/897144) | Motion Recruitment | irving, Texas | 2026-12-24 |
+| [AI Engineer](https://bhsg.com/jobs/job/t1485175tpa-kab_1798055699-ai-engineer-tampa-florida/) | Beacon Hill | — | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
