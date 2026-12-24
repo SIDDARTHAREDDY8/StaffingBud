@@ -27,19 +27,26 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 2337 tracked total · updated `2026-12-24T10:01:22+00:00`
+### 🆕 9 new roles this update · 2346 tracked total · updated `2026-12-24T18:33:09+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
-| Motion Recruitment | 1 |
-| Beacon Hill | 1 |
+| Agility Connect | 4 |
+| Robert Half | 3 |
+| Kforce | 1 |
+| Compunnel | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013546897-usen) | Robert Half | St. Paul, MN | 2026-12-24 |
-| [Sr Software Engineer - .Net, Golang](https://motionrecruitment.com/tech-jobs/irving/contract/sr-software-engineer-dot-net-golang/897144) | Motion Recruitment | irving, Texas | 2026-12-24 |
-| [AI Engineer](https://bhsg.com/jobs/job/t1485175tpa-kab_1798055699-ai-engineer-tampa-florida/) | Beacon Hill | — | 2026-12-24 |
+| [ServiceNow Developer](http://www.kforce.com/Jobs/1696~EQG~2190874T1~99/) | Kforce | Orlando, FL | 2026-12-24 |
+| [Erpcrm Developer](https://www.roberthalf.com/us/en/job/asheville-nc/erpcrm-developer/03230-0013558034-usen) | Robert Half | Asheville, NC | 2026-12-24 |
+| [Principal Ai Software Architect Facilities](https://www.roberthalf.com/us/en/job/columbus-oh/principal-ai-software-architect-facilities/03410-0013546150-usen) | Robert Half | Columbus, OH | 2026-12-24 |
+| [Devops Engineer](https://www.roberthalf.com/us/en/job/santa-clara-ca/devops-engineer/00430-0013541407-usen) | Robert Half | Santa Clara, CA | 2026-12-24 |
+| [Full Stack Developer](https://jobs.compunnel.com/jobs/5912566) | Compunnel | Dallas, Texas, United States | 2026-12-24 |
+| [ETL Developer](https://agilityconnect.io/jobs/8735) | Agility Connect | OH | 2026-12-24 |
+| [Senior Analytics Engineer](https://agilityconnect.io/jobs/8738) | Agility Connect | Columbus, OH | 2026-12-24 |
+| [Senior Data Engineer](https://agilityconnect.io/jobs/8739) | Agility Connect | Cincinnati, OH | 2026-12-24 |
+| [Senior DevOps Engineer](https://agilityconnect.io/jobs/8737) | Agility Connect | Cincinnati, Ohio | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
