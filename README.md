@@ -27,26 +27,27 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 9 new roles this update · 2346 tracked total · updated `2026-12-24T18:33:09+00:00`
+### 🆕 9 new roles this update · 2347 tracked total · updated `2026-12-25T01:11:48+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Agility Connect | 4 |
 | Robert Half | 3 |
-| Kforce | 1 |
-| Compunnel | 1 |
+| Compunnel | 3 |
+| Motion Recruitment | 1 |
+| Harnham | 1 |
+| Nesco Resource | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [ServiceNow Developer](http://www.kforce.com/Jobs/1696~EQG~2190874T1~99/) | Kforce | Orlando, FL | 2026-12-24 |
-| [Erpcrm Developer](https://www.roberthalf.com/us/en/job/asheville-nc/erpcrm-developer/03230-0013558034-usen) | Robert Half | Asheville, NC | 2026-12-24 |
-| [Principal Ai Software Architect Facilities](https://www.roberthalf.com/us/en/job/columbus-oh/principal-ai-software-architect-facilities/03410-0013546150-usen) | Robert Half | Columbus, OH | 2026-12-24 |
-| [Devops Engineer](https://www.roberthalf.com/us/en/job/santa-clara-ca/devops-engineer/00430-0013541407-usen) | Robert Half | Santa Clara, CA | 2026-12-24 |
-| [Full Stack Developer](https://jobs.compunnel.com/jobs/5912566) | Compunnel | Dallas, Texas, United States | 2026-12-24 |
-| [ETL Developer](https://agilityconnect.io/jobs/8735) | Agility Connect | OH | 2026-12-24 |
-| [Senior Analytics Engineer](https://agilityconnect.io/jobs/8738) | Agility Connect | Columbus, OH | 2026-12-24 |
-| [Senior Data Engineer](https://agilityconnect.io/jobs/8739) | Agility Connect | Cincinnati, OH | 2026-12-24 |
-| [Senior DevOps Engineer](https://agilityconnect.io/jobs/8737) | Agility Connect | Cincinnati, Ohio | 2026-12-24 |
+| [Softwaredata Developer](https://www.roberthalf.com/us/en/job/san-antonio-tx/softwaredata-developer/04080-0013556140-usen) | Robert Half | San Antonio, TX | 2026-12-25 |
+| [Sr Java Developer](https://www.roberthalf.com/us/en/job/des-moines-ia/sr-java-developer/01500-0013538579-usen) | Robert Half | Des Moines, IA | 2026-12-25 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/murray-ut/sr-software-engineer/04820-0013556538-usen) | Robert Half | Murray, UT | 2026-12-25 |
+| [Senior C# .NET developer // Must be near Boston](https://motionrecruitment.com/tech-jobs/boston/direct-hire/senior-c-sharp-dot-net-developer-must-be-near-boston/897154) | Motion Recruitment | Boston, Massachusetts | 2026-12-25 |
+| [Data Site Reliability Engineer](https://jobs.compunnel.com/jobs/6411286) | Compunnel | Minneapolis, Minnesota, United States | 2026-12-25 |
+| [.NET Fullstack Developer](https://jobs.compunnel.com/jobs/6411367) | Compunnel | Dallas, Texas, United States | 2026-12-25 |
+| [Frontend Developer - Mid Level](https://jobs.compunnel.com/jobs/6410819) | Compunnel | New York, New York, United States | 2026-12-25 |
+| [SENIOR AWS CLOUD ENGINEER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-senior-aws-cloud-engineer-oxford-oxfordshire-4/) | Harnham | Oxford, Oxfordshire | 2026-12-25 |
+| [Data Scientist - II (Associate)](https://www.nescoresource.com/job-details/data-scientist-ii-associate-in-jobs-1843932) | Nesco Resource | Cambridge, MA | 2026-12-25 |
 <!-- JOBS:END -->
 
 ## How it works
