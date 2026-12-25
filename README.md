@@ -27,15 +27,36 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2344 tracked total · updated `2026-12-25T10:05:18+00:00`
+### 🆕 22 new roles this update · 2352 tracked total · updated `2026-12-25T18:34:07+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 1 |
+| Robert Half | 22 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Site Reliability Engineer Sre](https://www.roberthalf.com/us/en/job/maumee-oh/site-reliability-engineer-sre/03340-0013519435-usen) | Robert Half | Maumee, OH | 2026-12-25 |
+| [Information Security Engineering Manager](https://www.roberthalf.com/us/en/job/silver-spring-md/information-security-engineering-manager/04510-0013498114-usen) | Robert Half | Silver Spring, MD | 2026-12-25 |
+| [Sr Aws Aiml Engineer](https://www.roberthalf.com/us/en/job/minneapolis-mn/sr-aws-aiml-engineer/02310-0013558155-usen) | Robert Half | Minneapolis, MN | 2026-12-25 |
+| [Data Scientist](https://www.roberthalf.com/us/en/job/lockbourne-oh/data-scientist/03410-0013556855-usen) | Robert Half | Lockbourne, OH | 2026-12-25 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/middletown-pa/software-developer/03710-0013554911-usen) | Robert Half | Middletown, PA | 2026-12-25 |
+| [Information Security Engineer](https://www.roberthalf.com/us/en/job/solon-oh/information-security-engineer/03340-0013556072-usen) | Robert Half | Solon, OH | 2026-12-25 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/glendale-ca/data-engineer/04838-0013556228-usen) | Robert Half | Glendale, CA | 2026-12-25 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/reading-pa/front-end-developer/03720-0013557866-usen) | Robert Half | Reading, PA | 2026-12-25 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/columbus-oh/software-developer/03410-0013543043-usen) | Robert Half | Columbus, OH | 2026-12-25 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/auburn-wa/data-analyst/04410-0013541045-usen) | Robert Half | Auburn, WA | 2026-12-25 |
+| [Ml Data Scientist X2](https://www.roberthalf.com/us/en/job/farmers-branch-tx/ml-data-scientist-x2/04010-0013557557-usen) | Robert Half | Farmers Branch, TX | 2026-12-25 |
+| [Front End Developer](https://www.roberthalf.com/us/en/job/columbus-oh/front-end-developer/03410-0013543038-usen) | Robert Half | Columbus, OH | 2026-12-25 |
+| [Fulfillment Specialist Tier Ii](https://www.roberthalf.com/us/en/job/rocky-hill-ct/fulfillment-specialist-tier-ii/04860-0013558422-usen) | Robert Half | Rocky Hill, CT | 2026-12-25 |
+| [Lead Artificial Intelligence Ai Engineer](https://www.roberthalf.com/us/en/job/avon-mn/lead-artificial-intelligence-ai-engineer/02310-0013555953-usen) | Robert Half | Avon, MN | 2026-12-25 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/data-engineer/02310-0013511415-usen) | Robert Half | St. Paul, MN | 2026-12-25 |
+| [Report Developer](https://www.roberthalf.com/us/en/job/fort-worth-tx/report-developer/04010-0013545466-usen) | Robert Half | Fort Worth, TX | 2026-12-25 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/marina-del-rey-ca/data-engineer/00320-0013558442-usen) | Robert Half | Marina Del Rey, CA | 2026-12-25 |
+| [Full Stack Developer Remote](https://www.roberthalf.com/us/en/job/new-haven-ct/full-stack-developer-remote/00700-0013537270-usen) | Robert Half | New Haven, CT | 2026-12-25 |
+| [Software Engineer 2](https://www.roberthalf.com/us/en/job/kansas-city-ks/software-engineer-2/02380-0013538564-usen) | Robert Half | Kansas City, KS | 2026-12-25 |
+| [Data Ai Solutions Architect](https://www.roberthalf.com/us/en/job/wichita-ks/data-ai-solutions-architect/01500-0013556427-usen) | Robert Half | Wichita, KS | 2026-12-25 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/jacksonville-fl/software-developer/01120-0013525596-usen) | Robert Half | Jacksonville, FL | 2026-12-25 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/greenville-sc/cloud-engineer/03230-0013558603-usen) | Robert Half | Greenville, SC | 2026-12-25 |
+| [Senior Cloud Data Platform Engineer Aws](https://www.roberthalf.com/us/en/job/pittsfield-ma/senior-cloud-data-platform-engineer-aws/00700-0013557117-usen) | Robert Half | Pittsfield, MA | 2026-12-25 |
 <!-- JOBS:END -->
 
 ## How it works
