@@ -27,9 +27,16 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **2275** roles open total · updated `2026-12-26T09:37:55+00:00`
+### 🆕 2 new roles this update · 2277 tracked total · updated `2026-12-26T17:34:00+00:00`
 
-Nothing new since the last run — [browse all 2275 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
+| Firm | New roles |
+| --- | ---: |
+| Agility Connect | 2 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [MDM Data Engineer](https://agilityconnect.io/jobs/8744) | Agility Connect | Charlotte, NC | 2026-12-26 |
+| [Sr. Network Security Engineer](https://agilityconnect.io/jobs/8742) | Agility Connect | Charlotte, NC | 2026-12-26 |
 <!-- JOBS:END -->
 
 ## How it works
