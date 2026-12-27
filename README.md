@@ -27,15 +27,9 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2234 tracked total · updated `2026-12-27T12:55:09+00:00`
+### 🟢 No new roles this update · **2234** roles open total · updated `2026-12-27T19:32:26+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Alldus | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Forward Deployed Engineer Ai New York](https://alldus.com/job/59382-forward-deployed-engineer-ai-new-york/) | Alldus | New York | 2026-12-27 |
+Nothing new since the last run — [browse all 2234 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
 <!-- JOBS:END -->
 
 ## How it works
