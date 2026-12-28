@@ -27,15 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2218 tracked total · updated `2026-12-28T00:48:56+00:00`
+### 🆕 1 new roles this update · 2219 tracked total · updated `2026-12-28T11:02:54+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Brooksource | 1 |
+| Compunnel | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Full Stack Developer](https://jobs.brooksource.com/jobs/job/a1wcv000001txwhea4-full-stack-developer-newton-massachusetts/) | Brooksource | Newton, Massachusetts | 2026-12-28 |
+| [Full Stack Engineer](https://jobs.compunnel.com/jobs/6420605) | Compunnel | Durham, North Carolina, United States | 2026-12-28 |
 <!-- JOBS:END -->
 
 ## How it works
