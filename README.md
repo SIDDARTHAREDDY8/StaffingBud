@@ -27,9 +27,15 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **2234** roles open total · updated `2026-12-27T19:32:26+00:00`
+### 🆕 1 new roles this update · 2218 tracked total · updated `2026-12-28T00:48:56+00:00`
 
-Nothing new since the last run — [browse all 2234 open roles on the board »](https://siddarthareddy8.github.io/StaffingBud/)
+| Firm | New roles |
+| --- | ---: |
+| Brooksource | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Full Stack Developer](https://jobs.brooksource.com/jobs/job/a1wcv000001txwhea4-full-stack-developer-newton-massachusetts/) | Brooksource | Newton, Massachusetts | 2026-12-28 |
 <!-- JOBS:END -->
 
 ## How it works
