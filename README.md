@@ -27,15 +27,21 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 2219 tracked total · updated `2026-12-28T11:02:54+00:00`
+### 🆕 5 new roles this update · 2224 tracked total · updated `2026-12-28T22:12:22+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 1 |
+| Robert Half | 3 |
+| Talent Groups | 1 |
+| Beacon Hill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Full Stack Engineer](https://jobs.compunnel.com/jobs/6420605) | Compunnel | Durham, North Carolina, United States | 2026-12-28 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/knoxville-tn/sr-software-engineer/03230-0013550451-usen) | Robert Half | Knoxville, TN | 2026-12-28 |
+| [Senior Consultant Genai](https://www.roberthalf.com/us/en/job/boston-ma/senior-consultant-genai/02100-0013529802-usen) | Robert Half | Boston, MA | 2026-12-28 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/moraine-oh/software-developer/03410-0013546093-usen) | Robert Half | Moraine, OH | 2026-12-28 |
+| [Cloud Site Reliability Engineer](https://www.talentgroups.com/job-details/cloud-site-reliability-engineer-in-cloud-computing-jobs-1844957) | Talent Groups | Providence, RI | 2026-12-28 |
+| [Legal AI Implementation & Training Specialist](https://bhsg.com/jobs/job/1485551phl-bs_1798477959-legal-ai-implementation-training-specialist-philadelphia-pennsylvania/) | Beacon Hill | — | 2026-12-28 |
 <!-- JOBS:END -->
 
 ## How it works
