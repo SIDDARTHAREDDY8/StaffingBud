@@ -27,25 +27,16 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 8 new roles this update · 2204 tracked total · updated `2026-12-29T06:34:03+00:00`
+### 🆕 2 new roles this update · 2206 tracked total · updated `2026-12-29T17:03:26+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 5 |
-| TEKsystems | 1 |
-| Robert Half | 1 |
-| Nesco Resource | 1 |
+| Robert Half | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI And Azure Integration Developer](https://careers.teksystems.com/us/en/job/JP-006496864/AI-And-Azure-Integration-Developer) | TEKsystems | Fort Collins, Colorado | 2026-12-29 |
-| [Java Software Developer Perm Fte](https://www.roberthalf.com/us/en/job/west-des-moines-ia/java-software-developer-perm-fte/01500-0013559498-usen) | Robert Half | West Des Moines, IA | 2026-12-29 |
-| [Java API developer](https://jobs.compunnel.com/jobs/6075739) | Compunnel | Charlotte, North Carolina, United States | 2026-12-29 |
-| [Senior Java AI Developer](https://jobs.compunnel.com/jobs/6424523) | Compunnel | Southlake, Texas, United States | 2026-12-29 |
-| [AI Security Engineer TROJ AI](https://jobs.compunnel.com/jobs/6424583) | Compunnel | Sunrise, Florida, United States | 2026-12-29 |
-| [Senior Software Engineer Loyalty Platform](https://jobs.compunnel.com/jobs/6424526) | Compunnel | Irving, Texas, United States | 2026-12-29 |
-| [Site Reliability Engineer, Data & Caching Systems](https://jobs.compunnel.com/jobs/6424987) | Compunnel | Foster City, California, United States | 2026-12-29 |
-| [Fulfillment - 1st](https://www.nescoresource.com/job-details/fulfillment-1st-in-jobs-1845186) | Nesco Resource | Danville, KY | 2026-12-29 |
+| [Databricks Solutions Architect](https://www.roberthalf.com/us/en/job/minneapolis-mn/databricks-solutions-architect/02310-0013558934-usen) | Robert Half | Minneapolis, MN | 2026-12-29 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/independence-oh/data-analyst/03340-0013559040-usen) | Robert Half | Independence, OH | 2026-12-29 |
 <!-- JOBS:END -->
 
 ## How it works
