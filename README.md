@@ -27,16 +27,22 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 2206 tracked total · updated `2026-12-29T17:03:26+00:00`
+### 🆕 6 new roles this update · 2212 tracked total · updated `2026-12-29T23:19:35+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 2 |
+| Motion Recruitment | 3 |
+| Vernovis | 2 |
+| CRG | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Databricks Solutions Architect](https://www.roberthalf.com/us/en/job/minneapolis-mn/databricks-solutions-architect/02310-0013558934-usen) | Robert Half | Minneapolis, MN | 2026-12-29 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/independence-oh/data-analyst/03340-0013559040-usen) | Robert Half | Independence, OH | 2026-12-29 |
+| [Senior Network Security Engineer](https://jobs.getcrg.com/jobs/16949) | CRG | Charlotte, North Carolina | 2026-12-29 |
+| [Senior Software Platform Engineer - MLOps/Distributed Systems - Cambridge, MA](https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/senior-software-platform-engineer-mlops-distributed-systems-cambridge-ma/897214) | Motion Recruitment | Cambridge, MA | 2026-12-29 |
+| [Staff Software Platform Engineer - MLOps/Distributed Systems - Cambridge, MA](https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/staff-software-platform-engineer-mlops-distributed-systems-cambridge-ma/897213) | Motion Recruitment | Cambridge, MA | 2026-12-29 |
+| [DevOps Engineer / AWS / On-Site / Alpharetta, GA](https://motionrecruitment.com/tech-jobs/alpharetta/direct-hire/devops-engineer-aws-on-site-alpharetta-ga/896913) | Motion Recruitment | Alpharetta, Georgia | 2026-12-29 |
+| [Application Security Engineer](https://vernovis.com/blog/jobs/12407/) | Vernovis | Mason, | 2026-12-29 |
+| [Infrastructure Security Engineer (Windows & Microsoft 365)](https://vernovis.com/blog/jobs/12408/) | Vernovis | Mason, | 2026-12-29 |
 <!-- JOBS:END -->
 
 ## How it works
