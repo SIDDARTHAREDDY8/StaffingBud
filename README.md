@@ -27,19 +27,16 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 2183 tracked total · updated `2026-12-30T05:40:00+00:00`
+### 🆕 2 new roles this update · 2185 tracked total · updated `2026-12-30T13:55:55+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| TEKsystems | 1 |
-| Compunnel | 1 |
-| KellyMitchell | 1 |
+| Harnham | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [IAM Cloud Engineer](https://careers.teksystems.com/us/en/job/JP-006498248/IAM-Cloud-Engineer) | TEKsystems | Washington, District of Columbia | 2026-12-30 |
-| [Senior Data Engineer / Database Developer](https://jobs.compunnel.com/jobs/6433883) | Compunnel | Hudson, New York, United States | 2026-12-30 |
-| [Data Engineer – MarTech (143838)](https://www.careers.kellymitchell.com/jobs/143838) | KellyMitchell | Irving, Texas, 75063 | 2026-12-30 |
+| [SENIOR SOFTWARE ENGINEER (C#/.NET)](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-senior-software-engineer-c-net-oxford-oxfordshire-2/) | Harnham | Oxford, Oxfordshire | 2026-12-30 |
+| [DEEP LEARNING ENGINEER/LLM](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-deep-learning-engineer-llm-new-york/) | Harnham | New York | 2026-12-30 |
 <!-- JOBS:END -->
 
 ## How it works
