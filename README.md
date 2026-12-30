@@ -27,22 +27,19 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 6 new roles this update · 2212 tracked total · updated `2026-12-29T23:19:35+00:00`
+### 🆕 3 new roles this update · 2183 tracked total · updated `2026-12-30T05:40:00+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Motion Recruitment | 3 |
-| Vernovis | 2 |
-| CRG | 1 |
+| TEKsystems | 1 |
+| Compunnel | 1 |
+| KellyMitchell | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Senior Network Security Engineer](https://jobs.getcrg.com/jobs/16949) | CRG | Charlotte, North Carolina | 2026-12-29 |
-| [Senior Software Platform Engineer - MLOps/Distributed Systems - Cambridge, MA](https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/senior-software-platform-engineer-mlops-distributed-systems-cambridge-ma/897214) | Motion Recruitment | Cambridge, MA | 2026-12-29 |
-| [Staff Software Platform Engineer - MLOps/Distributed Systems - Cambridge, MA](https://motionrecruitment.com/tech-jobs/cambridge/direct-hire/staff-software-platform-engineer-mlops-distributed-systems-cambridge-ma/897213) | Motion Recruitment | Cambridge, MA | 2026-12-29 |
-| [DevOps Engineer / AWS / On-Site / Alpharetta, GA](https://motionrecruitment.com/tech-jobs/alpharetta/direct-hire/devops-engineer-aws-on-site-alpharetta-ga/896913) | Motion Recruitment | Alpharetta, Georgia | 2026-12-29 |
-| [Application Security Engineer](https://vernovis.com/blog/jobs/12407/) | Vernovis | Mason, | 2026-12-29 |
-| [Infrastructure Security Engineer (Windows & Microsoft 365)](https://vernovis.com/blog/jobs/12408/) | Vernovis | Mason, | 2026-12-29 |
+| [IAM Cloud Engineer](https://careers.teksystems.com/us/en/job/JP-006498248/IAM-Cloud-Engineer) | TEKsystems | Washington, District of Columbia | 2026-12-30 |
+| [Senior Data Engineer / Database Developer](https://jobs.compunnel.com/jobs/6433883) | Compunnel | Hudson, New York, United States | 2026-12-30 |
+| [Data Engineer – MarTech (143838)](https://www.careers.kellymitchell.com/jobs/143838) | KellyMitchell | Irving, Texas, 75063 | 2026-12-30 |
 <!-- JOBS:END -->
 
 ## How it works
