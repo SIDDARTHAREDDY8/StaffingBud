@@ -27,21 +27,21 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 2189 tracked total · updated `2026-12-31T14:08:55+00:00`
+### 🆕 5 new roles this update · 2193 tracked total · updated `2026-12-31T21:17:49+00:00`
 
 | Firm | New roles |
 | --- | ---: |
+| Robert Half | 3 |
 | TEKsystems | 1 |
-| Robert Half | 1 |
-| Mondo | 1 |
 | Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Engineer](https://careers.teksystems.com/us/en/job/JP-006499083/Data-Engineer) | TEKsystems | Westmont, Illinois | 2026-12-31 |
-| [Sfmc Email Developer](https://www.roberthalf.com/us/en/job/cottage-grove-mn/sfmc-email-developer/02310-0013554372-usen) | Robert Half | Cottage Grove, MN | 2026-12-31 |
-| [GTM AI Solutions Engineer](https://mondo.com/jobs/job/gtm-ai-solutions-engineer-boston-ma-02110-33599108/24b9dc1d-d94f-11f1-9170-0242db9b5dbc) | Mondo | Boston, MA, 02110 | 2026-12-31 |
-| [SENIOR AI DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-ai-data-engineer-virginia-beach-virginia/) | Harnham | Virginia Beach, Virginia | 2026-12-31 |
+| [Lead Java Developer](https://careers.teksystems.com/us/en/job/JP-006500337/Lead-Java-Developer) | TEKsystems | Sioux Falls, South Dakota | 2026-12-31 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/fort-lauderdale-fl/data-engineer/01000-9504445439-usen) | Robert Half | Fort Lauderdale, FL | 2026-12-31 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/boston-ma/data-engineer/02100-0013559631-usen) | Robert Half | Boston, MA | 2026-12-31 |
+| [Etl Informatica Analystdeveloper](https://www.roberthalf.com/us/en/job/torrance-ca/etl-informatica-analystdeveloper/04837-0013560212-usen) | Robert Half | Torrance, CA | 2026-12-31 |
+| [FORWARD DEPLOYED ENGINEER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-forward-deployed-engineer-nederland/) | Harnham | Nederland | 2026-12-31 |
 <!-- JOBS:END -->
 
 ## How it works
