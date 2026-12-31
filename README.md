@@ -27,16 +27,21 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 2185 tracked total · updated `2026-12-31T05:42:04+00:00`
+### 🆕 4 new roles this update · 2189 tracked total · updated `2026-12-31T14:08:55+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 2 |
+| TEKsystems | 1 |
+| Robert Half | 1 |
+| Mondo | 1 |
+| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Gen AI Architect](https://jobs.compunnel.com/jobs/6436333) | Compunnel | Plano, Texas, United States | 2026-12-31 |
-| [ETL Developer](https://jobs.compunnel.com/jobs/6435797) | Compunnel | Columbus, Ohio, United States | 2026-12-31 |
+| [Data Engineer](https://careers.teksystems.com/us/en/job/JP-006499083/Data-Engineer) | TEKsystems | Westmont, Illinois | 2026-12-31 |
+| [Sfmc Email Developer](https://www.roberthalf.com/us/en/job/cottage-grove-mn/sfmc-email-developer/02310-0013554372-usen) | Robert Half | Cottage Grove, MN | 2026-12-31 |
+| [GTM AI Solutions Engineer](https://mondo.com/jobs/job/gtm-ai-solutions-engineer-boston-ma-02110-33599108/24b9dc1d-d94f-11f1-9170-0242db9b5dbc) | Mondo | Boston, MA, 02110 | 2026-12-31 |
+| [SENIOR AI DATA ENGINEER](https://www.harnham.com/job/eb8cdd1a-d1d1-4f13-3bd8-08d5dc096ea6-senior-ai-data-engineer-virginia-beach-virginia/) | Harnham | Virginia Beach, Virginia | 2026-12-31 |
 <!-- JOBS:END -->
 
 ## How it works
