@@ -27,29 +27,16 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 13 new roles this update · 2197 tracked total · updated `2026-12-30T21:10:24+00:00`
+### 🆕 2 new roles this update · 2185 tracked total · updated `2026-12-31T05:42:04+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 11 |
-| CRG | 1 |
-| Beacon Hill | 1 |
+| Compunnel | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/delray-beach-fl/software-engineer/01000-9504445248-usen) | Robert Half | Delray Beach, FL | 2026-12-30 |
-| [Security Engineer](https://www.roberthalf.com/us/en/job/west-palm-beach-fl/security-engineer/01000-9504445259-usen) | Robert Half | West Palm Beach, FL | 2026-12-30 |
-| [Site Reliability Engineer Iii](https://www.roberthalf.com/us/en/job/boca-raton-fl/site-reliability-engineer-iii/04838-0013559378-usen) | Robert Half | Boca Raton, FL | 2026-12-30 |
-| [Supply Chain Data Analyst](https://www.roberthalf.com/us/en/job/palo-alto-ca/supply-chain-data-analyst/04860-0013559344-usen) | Robert Half | Palo Alto, CA | 2026-12-30 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/houston-tx/software-developer/04130-0013557128-usen) | Robert Half | Houston, TX | 2026-12-30 |
-| [Fulfillment Specialist Tier I](https://www.roberthalf.com/us/en/job/orlando-fl/fulfillment-specialist-tier-i/04860-0013559038-usen) | Robert Half | Orlando, FL | 2026-12-30 |
-| [Principal Software Engineer](https://www.roberthalf.com/us/en/job/knoxville-tn/principal-software-engineer/03230-0013541571-usen) | Robert Half | Knoxville, TN | 2026-12-30 |
-| [Senior Data Engineer](https://www.roberthalf.com/us/en/job/seattle-wa/senior-data-engineer/04410-0013558931-usen) | Robert Half | Seattle, WA | 2026-12-30 |
-| [Senior Data Engineer Ms Fabric Integrations](https://www.roberthalf.com/us/en/job/seattle-wa/senior-data-engineer-ms-fabric-integrations/04410-0013558936-usen) | Robert Half | Seattle, WA | 2026-12-30 |
-| [Jr It Security Engineer](https://www.roberthalf.com/us/en/job/bensalem-pa/jr-it-security-engineer/03720-0013559070-usen) | Robert Half | Bensalem, PA | 2026-12-30 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/bridgewater-nj/data-engineer/02720-0013525415-usen) | Robert Half | Bridgewater, NJ | 2026-12-30 |
-| [Java Developer](https://jobs.getcrg.com/jobs/16890) | CRG | Charlotte, North Carolina | 2026-12-30 |
-| [Insectary Technician. Research Scientist](https://bhsg.com/jobs/job/545645_1798662677-insectary-technician-research-scientist-dover-delaware/) | Beacon Hill | — | 2026-12-30 |
+| [Gen AI Architect](https://jobs.compunnel.com/jobs/6436333) | Compunnel | Plano, Texas, United States | 2026-12-31 |
+| [ETL Developer](https://jobs.compunnel.com/jobs/6435797) | Compunnel | Columbus, Ohio, United States | 2026-12-31 |
 <!-- JOBS:END -->
 
 ## How it works
