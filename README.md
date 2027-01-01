@@ -27,21 +27,27 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 2193 tracked total · updated `2026-12-31T21:17:49+00:00`
+### 🆕 12 new roles this update · 2183 tracked total · updated `2027-01-01T06:01:37+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 3 |
+| Compunnel | 11 |
 | TEKsystems | 1 |
-| Harnham | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Lead Java Developer](https://careers.teksystems.com/us/en/job/JP-006500337/Lead-Java-Developer) | TEKsystems | Sioux Falls, South Dakota | 2026-12-31 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/fort-lauderdale-fl/data-engineer/01000-9504445439-usen) | Robert Half | Fort Lauderdale, FL | 2026-12-31 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/boston-ma/data-engineer/02100-0013559631-usen) | Robert Half | Boston, MA | 2026-12-31 |
-| [Etl Informatica Analystdeveloper](https://www.roberthalf.com/us/en/job/torrance-ca/etl-informatica-analystdeveloper/04837-0013560212-usen) | Robert Half | Torrance, CA | 2026-12-31 |
-| [FORWARD DEPLOYED ENGINEER](https://www.harnham.com/job/e1aeb1da-8723-4ba1-d23d-08d5948a7341-forward-deployed-engineer-nederland/) | Harnham | Nederland | 2026-12-31 |
+| [AI/ML Engineer](https://careers.teksystems.com/us/en/job/JP-006499971/AI-ML-Engineer) | TEKsystems | Chicago, Illinois | 2027-01-01 |
+| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6305533) | Compunnel | Mountlake Terrace, Washington, United States | 2027-01-01 |
+| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6342436) | Compunnel | Aliso Viejo, California, United States | 2027-01-01 |
+| [Senior Product Software Engineer](https://jobs.compunnel.com/jobs/6277913) | Compunnel | Aliso Viejo, California, United States | 2027-01-01 |
+| [Duck Creek Developer](https://jobs.compunnel.com/jobs/6365593) | Compunnel | Des Plaines, Illinois, United States | 2027-01-01 |
+| [Data Engineer Lead Data Build Tool - DBT](https://jobs.compunnel.com/jobs/6442751) | Compunnel | Cincinnati, Ohio, United States | 2027-01-01 |
+| [```Senior Cloud Infrastructure Engineer```](https://jobs.compunnel.com/jobs/6377277) | Compunnel | Denver, Colorado, United States | 2027-01-01 |
+| [ML Engineer II](https://jobs.compunnel.com/jobs/6376929) | Compunnel | Aliso Viejo, California, United States | 2027-01-01 |
+| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6233669) | Compunnel | Mountlake Terrace, Washington, United States | 2027-01-01 |
+| [Data engineer L3](https://jobs.compunnel.com/jobs/6444898) | Compunnel | Covington, Kentucky, United States | 2027-01-01 |
+| [Software Developer](https://jobs.compunnel.com/jobs/6443684) | Compunnel | Austin, Texas, United States | 2027-01-01 |
+| [Fullstack Technical Lead](https://jobs.compunnel.com/jobs/6456727) | Compunnel | Des Plaines, Illinois, United States | 2027-01-01 |
 <!-- JOBS:END -->
 
 ## How it works
