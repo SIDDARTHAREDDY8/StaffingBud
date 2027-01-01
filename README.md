@@ -27,41 +27,28 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 27 new roles this update · 2191 tracked total · updated `2027-01-01T14:53:50+00:00`
+### 🆕 13 new roles this update · 2203 tracked total · updated `2027-01-01T21:41:35+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Robert Half | 27 |
+| Next Step Systems | 7 |
+| Gina's Tech Jobs | 6 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/detroit-mi/data-analyst/02210-0013554163-usen) | Robert Half | Detroit, MI | 2027-01-01 |
-| [Full Stack Ai Engineerarchitect](https://www.roberthalf.com/us/en/job/torrance-ca/full-stack-ai-engineerarchitect/04837-0013559647-usen) | Robert Half | Torrance, CA | 2027-01-01 |
-| [Web Developer](https://www.roberthalf.com/us/en/job/minneapolis-mn/web-developer/02310-0013560577-usen) | Robert Half | Minneapolis, MN | 2027-01-01 |
-| [Data Architect](https://www.roberthalf.com/us/en/job/torrance-ca/data-architect/04837-0013559989-usen) | Robert Half | Torrance, CA | 2027-01-01 |
-| [Data Engineer Cdp Developer](https://www.roberthalf.com/us/en/job/torrance-ca/data-engineer-cdp-developer/04837-0013560198-usen) | Robert Half | Torrance, CA | 2027-01-01 |
-| [Cloud Engineer](https://www.roberthalf.com/us/en/job/draper-ut/cloud-engineer/04820-0013559778-usen) | Robert Half | Draper, UT | 2027-01-01 |
-| [Aidata Driven Software Engineering Manager](https://www.roberthalf.com/us/en/job/saint-petersburg-fl/aidata-driven-software-engineering-manager/01070-0013535852-usen) | Robert Half | Saint Petersburg, FL | 2027-01-01 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/edison-nj/data-analyst/02720-0013559722-usen) | Robert Half | Edison, NJ | 2027-01-01 |
-| [Technical Architect Digital Platform Engineer](https://www.roberthalf.com/us/en/job/minneapolis-mn/technical-architect-digital-platform-engineer/02310-0013561241-usen) | Robert Half | Minneapolis, MN | 2027-01-01 |
-| [Forward Deployed Engineer Ai Security](https://www.roberthalf.com/us/en/job/boston-ma/forward-deployed-engineer-ai-security/02100-0013559611-usen) | Robert Half | Boston, MA | 2027-01-01 |
-| [Fulfillment Specialist](https://www.roberthalf.com/us/en/job/costa-mesa-ca/fulfillment-specialist/04860-0013559294-usen) | Robert Half | Costa Mesa, CA | 2027-01-01 |
-| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/oklahoma-city-ok/sr-software-engineer/03500-0013561129-usen) | Robert Half | Oklahoma City, OK | 2027-01-01 |
-| [Hris Data Analyst Oracle Hcm](https://www.roberthalf.com/us/en/job/brentwood-tn/hris-data-analyst-oracle-hcm/03930-0013560068-usen) | Robert Half | Brentwood, TN | 2027-01-01 |
-| [Software Developer](https://www.roberthalf.com/us/en/job/torrance-ca/software-developer/04837-0013560209-usen) | Robert Half | Torrance, CA | 2027-01-01 |
-| [Data Engineer](https://www.roberthalf.com/us/en/job/boston-ma/data-engineer/02100-0013553822-usen) | Robert Half | Boston, MA | 2027-01-01 |
-| [Software Engineer](https://www.roberthalf.com/us/en/job/edina-mn/software-engineer/02310-0013560706-usen) | Robert Half | Edina, MN | 2027-01-01 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/cambridge-ma/data-analyst/02100-0013561696-usen) | Robert Half | Cambridge, MA | 2027-01-01 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/grand-rapids-mi/data-analyst/02220-0013560791-usen) | Robert Half | Grand Rapids, MI | 2027-01-01 |
-| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/cyber-security-engineer/00320-0013560076-usen) | Robert Half | Los Angeles, CA | 2027-01-01 |
-| [Solutions Architect Iv Ati](https://www.roberthalf.com/us/en/job/san-ramon-ca/solutions-architect-iv-ati/04692-0013559916-usen) | Robert Half | San Ramon, CA | 2027-01-01 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/grand-rapids-mi/data-analyst/02220-0013560047-usen) | Robert Half | Grand Rapids, MI | 2027-01-01 |
-| [Systems Security Engineer](https://www.roberthalf.com/us/en/job/west-valley-city-ut/systems-security-engineer/04820-0013517448-usen) | Robert Half | West Valley City, UT | 2027-01-01 |
-| [Data Analyst Epic Or Cerner Emr Ehr](https://www.roberthalf.com/us/en/job/omaha-ne/data-analyst-epic-or-cerner-emr-ehr/01500-0013553652-usen) | Robert Half | Omaha, NE | 2027-01-01 |
-| [Sr Security Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/sr-security-engineer/02310-0013542461-usen) | Robert Half | St. Paul, MN | 2027-01-01 |
-| [Staff Data Engineer](https://www.roberthalf.com/us/en/job/brookfield-wi/staff-data-engineer/04600-0013541184-usen) | Robert Half | Brookfield, WI | 2027-01-01 |
-| [Ai Devops Engineer](https://www.roberthalf.com/us/en/job/jacksonville-fl/ai-devops-engineer/01120-0013542200-usen) | Robert Half | Jacksonville, FL | 2027-01-01 |
-| [Data Analyst](https://www.roberthalf.com/us/en/job/milwaukee-wi/data-analyst/04600-0013495125-usen) | Robert Half | Milwaukee, WI | 2027-01-01 |
+| [BI Developer, Construction or Electrical Industry Required](https://www.ginastechjobs.com/job/bi-developer-construction-or-electrical-industry-required/) | Gina's Tech Jobs | St. Augustine, FL, USA | 2027-01-01 |
+| [Data Analyst, Python Programming – Work From Home](https://www.ginastechjobs.com/job/data-analyst-work-from-home/) | Gina's Tech Jobs | Washington D.C., DC, USA (Remote) | 2027-01-01 |
+| [Senior C++ Software Engineer](https://www.ginastechjobs.com/job/senior-c-software-engineer-2/) | Gina's Tech Jobs | Chicago IL, USA | 2027-01-01 |
+| [Senior Software Developer](https://www.ginastechjobs.com/job/senior-software-developer-2/) | Gina's Tech Jobs | Chicago IL, USA | 2027-01-01 |
+| [SQL Developer](https://www.ginastechjobs.com/job/sql-developer/) | Gina's Tech Jobs | Fort Lauderdale, FL, USA | 2027-01-01 |
+| [Software Developer – Work From Home](https://www.ginastechjobs.com/job/software-developer-work-from-home/) | Gina's Tech Jobs | New Orleans, LA, USA | 2027-01-01 |
+| [Senior C++ Software Engineer](https://www.nextstepsystems.com/job/senior-c-software-engineer-2/) | Next Step Systems | Chicago IL, USA | 2027-01-01 |
+| [C++ Software Developer, Fintech, Onsite](https://www.nextstepsystems.com/job/c-software-developer-fintech-onsite/) | Next Step Systems | Fairfield, NJ, USA | 2027-01-01 |
+| [Software Engineer, Python](https://www.nextstepsystems.com/job/software-engineer-python/) | Next Step Systems | Chicago, IL, USA | 2027-01-01 |
+| [JD Edwards E1 Programmer, Onsite](https://www.nextstepsystems.com/job/jd-edwards-e1-programmer-onsite/) | Next Step Systems | Phoenix, AZ, USA | 2027-01-01 |
+| [JD Edwards EnterpriseOne Programmer, Onsite](https://www.nextstepsystems.com/job/jd-edwards-enterpriseone-programmer-onsite/) | Next Step Systems | Phoenix, AZ, USA | 2027-01-01 |
+| [C++ Software Developer](https://www.nextstepsystems.com/job/c-software-developer-2/) | Next Step Systems | Chicago IL, USA | 2027-01-01 |
+| [Application Architect](https://www.nextstepsystems.com/job/application-architect-4/) | Next Step Systems | Farmington Hills, MI, USA | 2027-01-01 |
 <!-- JOBS:END -->
 
 ## How it works
