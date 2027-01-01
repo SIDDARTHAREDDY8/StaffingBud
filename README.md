@@ -27,27 +27,41 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 12 new roles this update · 2183 tracked total · updated `2027-01-01T06:01:37+00:00`
+### 🆕 27 new roles this update · 2191 tracked total · updated `2027-01-01T14:53:50+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Compunnel | 11 |
-| TEKsystems | 1 |
+| Robert Half | 27 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI/ML Engineer](https://careers.teksystems.com/us/en/job/JP-006499971/AI-ML-Engineer) | TEKsystems | Chicago, Illinois | 2027-01-01 |
-| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6305533) | Compunnel | Mountlake Terrace, Washington, United States | 2027-01-01 |
-| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6342436) | Compunnel | Aliso Viejo, California, United States | 2027-01-01 |
-| [Senior Product Software Engineer](https://jobs.compunnel.com/jobs/6277913) | Compunnel | Aliso Viejo, California, United States | 2027-01-01 |
-| [Duck Creek Developer](https://jobs.compunnel.com/jobs/6365593) | Compunnel | Des Plaines, Illinois, United States | 2027-01-01 |
-| [Data Engineer Lead Data Build Tool - DBT](https://jobs.compunnel.com/jobs/6442751) | Compunnel | Cincinnati, Ohio, United States | 2027-01-01 |
-| [```Senior Cloud Infrastructure Engineer```](https://jobs.compunnel.com/jobs/6377277) | Compunnel | Denver, Colorado, United States | 2027-01-01 |
-| [ML Engineer II](https://jobs.compunnel.com/jobs/6376929) | Compunnel | Aliso Viejo, California, United States | 2027-01-01 |
-| [Lead Software Engineer](https://jobs.compunnel.com/jobs/6233669) | Compunnel | Mountlake Terrace, Washington, United States | 2027-01-01 |
-| [Data engineer L3](https://jobs.compunnel.com/jobs/6444898) | Compunnel | Covington, Kentucky, United States | 2027-01-01 |
-| [Software Developer](https://jobs.compunnel.com/jobs/6443684) | Compunnel | Austin, Texas, United States | 2027-01-01 |
-| [Fullstack Technical Lead](https://jobs.compunnel.com/jobs/6456727) | Compunnel | Des Plaines, Illinois, United States | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/detroit-mi/data-analyst/02210-0013554163-usen) | Robert Half | Detroit, MI | 2027-01-01 |
+| [Full Stack Ai Engineerarchitect](https://www.roberthalf.com/us/en/job/torrance-ca/full-stack-ai-engineerarchitect/04837-0013559647-usen) | Robert Half | Torrance, CA | 2027-01-01 |
+| [Web Developer](https://www.roberthalf.com/us/en/job/minneapolis-mn/web-developer/02310-0013560577-usen) | Robert Half | Minneapolis, MN | 2027-01-01 |
+| [Data Architect](https://www.roberthalf.com/us/en/job/torrance-ca/data-architect/04837-0013559989-usen) | Robert Half | Torrance, CA | 2027-01-01 |
+| [Data Engineer Cdp Developer](https://www.roberthalf.com/us/en/job/torrance-ca/data-engineer-cdp-developer/04837-0013560198-usen) | Robert Half | Torrance, CA | 2027-01-01 |
+| [Cloud Engineer](https://www.roberthalf.com/us/en/job/draper-ut/cloud-engineer/04820-0013559778-usen) | Robert Half | Draper, UT | 2027-01-01 |
+| [Aidata Driven Software Engineering Manager](https://www.roberthalf.com/us/en/job/saint-petersburg-fl/aidata-driven-software-engineering-manager/01070-0013535852-usen) | Robert Half | Saint Petersburg, FL | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/edison-nj/data-analyst/02720-0013559722-usen) | Robert Half | Edison, NJ | 2027-01-01 |
+| [Technical Architect Digital Platform Engineer](https://www.roberthalf.com/us/en/job/minneapolis-mn/technical-architect-digital-platform-engineer/02310-0013561241-usen) | Robert Half | Minneapolis, MN | 2027-01-01 |
+| [Forward Deployed Engineer Ai Security](https://www.roberthalf.com/us/en/job/boston-ma/forward-deployed-engineer-ai-security/02100-0013559611-usen) | Robert Half | Boston, MA | 2027-01-01 |
+| [Fulfillment Specialist](https://www.roberthalf.com/us/en/job/costa-mesa-ca/fulfillment-specialist/04860-0013559294-usen) | Robert Half | Costa Mesa, CA | 2027-01-01 |
+| [Sr Software Engineer](https://www.roberthalf.com/us/en/job/oklahoma-city-ok/sr-software-engineer/03500-0013561129-usen) | Robert Half | Oklahoma City, OK | 2027-01-01 |
+| [Hris Data Analyst Oracle Hcm](https://www.roberthalf.com/us/en/job/brentwood-tn/hris-data-analyst-oracle-hcm/03930-0013560068-usen) | Robert Half | Brentwood, TN | 2027-01-01 |
+| [Software Developer](https://www.roberthalf.com/us/en/job/torrance-ca/software-developer/04837-0013560209-usen) | Robert Half | Torrance, CA | 2027-01-01 |
+| [Data Engineer](https://www.roberthalf.com/us/en/job/boston-ma/data-engineer/02100-0013553822-usen) | Robert Half | Boston, MA | 2027-01-01 |
+| [Software Engineer](https://www.roberthalf.com/us/en/job/edina-mn/software-engineer/02310-0013560706-usen) | Robert Half | Edina, MN | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/cambridge-ma/data-analyst/02100-0013561696-usen) | Robert Half | Cambridge, MA | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/grand-rapids-mi/data-analyst/02220-0013560791-usen) | Robert Half | Grand Rapids, MI | 2027-01-01 |
+| [Cyber Security Engineer](https://www.roberthalf.com/us/en/job/los-angeles-ca/cyber-security-engineer/00320-0013560076-usen) | Robert Half | Los Angeles, CA | 2027-01-01 |
+| [Solutions Architect Iv Ati](https://www.roberthalf.com/us/en/job/san-ramon-ca/solutions-architect-iv-ati/04692-0013559916-usen) | Robert Half | San Ramon, CA | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/grand-rapids-mi/data-analyst/02220-0013560047-usen) | Robert Half | Grand Rapids, MI | 2027-01-01 |
+| [Systems Security Engineer](https://www.roberthalf.com/us/en/job/west-valley-city-ut/systems-security-engineer/04820-0013517448-usen) | Robert Half | West Valley City, UT | 2027-01-01 |
+| [Data Analyst Epic Or Cerner Emr Ehr](https://www.roberthalf.com/us/en/job/omaha-ne/data-analyst-epic-or-cerner-emr-ehr/01500-0013553652-usen) | Robert Half | Omaha, NE | 2027-01-01 |
+| [Sr Security Engineer](https://www.roberthalf.com/us/en/job/st-paul-mn/sr-security-engineer/02310-0013542461-usen) | Robert Half | St. Paul, MN | 2027-01-01 |
+| [Staff Data Engineer](https://www.roberthalf.com/us/en/job/brookfield-wi/staff-data-engineer/04600-0013541184-usen) | Robert Half | Brookfield, WI | 2027-01-01 |
+| [Ai Devops Engineer](https://www.roberthalf.com/us/en/job/jacksonville-fl/ai-devops-engineer/01120-0013542200-usen) | Robert Half | Jacksonville, FL | 2027-01-01 |
+| [Data Analyst](https://www.roberthalf.com/us/en/job/milwaukee-wi/data-analyst/04600-0013495125-usen) | Robert Half | Milwaukee, WI | 2027-01-01 |
 <!-- JOBS:END -->
 
 ## How it works
