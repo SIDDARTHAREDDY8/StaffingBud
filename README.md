@@ -27,28 +27,16 @@ direct apply link, so you only ever see what's new since you last looked.
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 13 new roles this update · 2203 tracked total · updated `2027-01-01T21:41:35+00:00`
+### 🆕 2 new roles this update · 2169 tracked total · updated `2027-01-02T05:31:15+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Next Step Systems | 7 |
-| Gina's Tech Jobs | 6 |
+| TEKsystems | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [BI Developer, Construction or Electrical Industry Required](https://www.ginastechjobs.com/job/bi-developer-construction-or-electrical-industry-required/) | Gina's Tech Jobs | St. Augustine, FL, USA | 2027-01-01 |
-| [Data Analyst, Python Programming – Work From Home](https://www.ginastechjobs.com/job/data-analyst-work-from-home/) | Gina's Tech Jobs | Washington D.C., DC, USA (Remote) | 2027-01-01 |
-| [Senior C++ Software Engineer](https://www.ginastechjobs.com/job/senior-c-software-engineer-2/) | Gina's Tech Jobs | Chicago IL, USA | 2027-01-01 |
-| [Senior Software Developer](https://www.ginastechjobs.com/job/senior-software-developer-2/) | Gina's Tech Jobs | Chicago IL, USA | 2027-01-01 |
-| [SQL Developer](https://www.ginastechjobs.com/job/sql-developer/) | Gina's Tech Jobs | Fort Lauderdale, FL, USA | 2027-01-01 |
-| [Software Developer – Work From Home](https://www.ginastechjobs.com/job/software-developer-work-from-home/) | Gina's Tech Jobs | New Orleans, LA, USA | 2027-01-01 |
-| [Senior C++ Software Engineer](https://www.nextstepsystems.com/job/senior-c-software-engineer-2/) | Next Step Systems | Chicago IL, USA | 2027-01-01 |
-| [C++ Software Developer, Fintech, Onsite](https://www.nextstepsystems.com/job/c-software-developer-fintech-onsite/) | Next Step Systems | Fairfield, NJ, USA | 2027-01-01 |
-| [Software Engineer, Python](https://www.nextstepsystems.com/job/software-engineer-python/) | Next Step Systems | Chicago, IL, USA | 2027-01-01 |
-| [JD Edwards E1 Programmer, Onsite](https://www.nextstepsystems.com/job/jd-edwards-e1-programmer-onsite/) | Next Step Systems | Phoenix, AZ, USA | 2027-01-01 |
-| [JD Edwards EnterpriseOne Programmer, Onsite](https://www.nextstepsystems.com/job/jd-edwards-enterpriseone-programmer-onsite/) | Next Step Systems | Phoenix, AZ, USA | 2027-01-01 |
-| [C++ Software Developer](https://www.nextstepsystems.com/job/c-software-developer-2/) | Next Step Systems | Chicago IL, USA | 2027-01-01 |
-| [Application Architect](https://www.nextstepsystems.com/job/application-architect-4/) | Next Step Systems | Farmington Hills, MI, USA | 2027-01-01 |
+| [Lead Application Architect - GCP](https://careers.teksystems.com/us/en/job/JP-006500646/Lead-Application-Architect-GCP) | TEKsystems | Chicago, Illinois | 2027-01-02 |
+| [Senior Software Developer-Python](https://careers.teksystems.com/us/en/job/JP-006500645/Senior-Software-Developer-Python) | TEKsystems | Chicago, Illinois | 2027-01-02 |
 <!-- JOBS:END -->
 
 ## How it works
